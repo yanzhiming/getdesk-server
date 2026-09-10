@@ -24,6 +24,10 @@
             "arch": "x86_64",
             "mirrors": [
               {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/cachyos/ISO/desktop/260809/cachyos-desktop-linux-260809.iso"
+              },
+              {
                 "name": "南京大学镜像",
                 "url": "https://mirror.nju.edu.cn/cachyos/ISO/desktop/260809/cachyos-desktop-linux-260809.iso"
               },
@@ -39,6 +43,10 @@
             "variant": "Handheld（掌机版）",
             "arch": "x86_64",
             "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/cachyos/ISO/handheld/260628/cachyos-handheld-linux-260628.iso"
+              },
               {
                 "name": "南京大学镜像",
                 "url": "https://mirror.nju.edu.cn/cachyos/ISO/handheld/260628/cachyos-handheld-linux-260628.iso"
@@ -2726,10 +2734,10 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://sgp1.dl.elementary.io/download/MTc4OTA0MjUzNg==/elementaryos-8.1-stable-arm64.20260219.iso"
+                "url": "https://sgp1.dl.elementary.io/download/MTc4OTA0NTU0NQ==/elementaryos-8.1-stable-arm64.20260219.iso"
               }
             ],
-            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Fashrise.com%3A443%2Fphoenix%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&ws=http%3A%2F%2Fsgp1.dl.elementary.io%2Fdownload%2FMTc4OTA0MjUzNg%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso",
+            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Fashrise.com%3A443%2Fphoenix%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&ws=http%3A%2F%2Fsgp1.dl.elementary.io%2Fdownload%2FMTc4OTA0NTU0NQ%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso",
             "checksumUrl": null
           },
           {
@@ -2738,10 +2746,10 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://sgp1.dl.elementary.io/download/MTc4OTA0MjUzNg==/elementaryos-8.1-stable-amd64.20260219.iso"
+                "url": "https://sgp1.dl.elementary.io/download/MTc4OTA0NTU0NQ==/elementaryos-8.1-stable-amd64.20260219.iso"
               }
             ],
-            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Fashrise.com%3A443%2Fphoenix%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&ws=http%3A%2F%2Fsgp1.dl.elementary.io%2Fdownload%2FMTc4OTA0MjUzNg%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso",
+            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Fashrise.com%3A443%2Fphoenix%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&ws=http%3A%2F%2Fsgp1.dl.elementary.io%2Fdownload%2FMTc4OTA0NTU0NQ%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso",
             "checksumUrl": null
           }
         ]
@@ -3358,7 +3366,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirrors.163.com/openkylin-cd/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-x86_64.iso"
+                "url": "https://mirrors.dotsrc.org/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-x86_64.iso"
               }
             ],
             "torrent": null,
@@ -3884,5 +3892,284 @@
       }
     ],
     "logo": "/logos/bazzite.svg"
+  },
+  {
+    "slug": "ghostbsd",
+    "name": "GhostBSD",
+    "country": "加拿大",
+    "homepage": "https://www.ghostbsd.org/",
+    "description": "基于 FreeBSD 的桌面操作系统，图形安装器开箱即用，提供 MATE / XFCE / Gershwin 三种桌面。",
+    "releaseModel": "随 FreeBSD 基座跟进，每年数个版本",
+    "tags": [
+      "desktop",
+      "beginner"
+    ],
+    "versions": [
+      {
+        "version": "26.1-R15.0p2",
+        "lts": false,
+        "files": [
+          {
+            "variant": "MATE 桌面",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://download.ghostbsd.org/releases/amd64/26.1-R15.0p2/GhostBSD-26.1-R15.0p2.iso"
+              },
+              {
+                "name": "官方镜像（法国）",
+                "url": "https://download.fr.ghostbsd.org/releases/amd64/26.1-R15.0p2/GhostBSD-26.1-R15.0p2.iso"
+              }
+            ],
+            "torrent": "https://download.ghostbsd.org/releases/amd64/26.1-R15.0p2/GhostBSD-26.1-R15.0p2.iso.torrent",
+            "checksumUrl": "https://download.ghostbsd.org/releases/amd64/26.1-R15.0p2/GhostBSD-26.1-R15.0p2.iso.sha256"
+          },
+          {
+            "variant": "XFCE 桌面",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://download.ghostbsd.org/releases/amd64/26.1-R15.0p2/GhostBSD-26.1-R15.0p2-XFCE.iso"
+              },
+              {
+                "name": "官方镜像（法国）",
+                "url": "https://download.fr.ghostbsd.org/releases/amd64/26.1-R15.0p2/GhostBSD-26.1-R15.0p2-XFCE.iso"
+              }
+            ],
+            "torrent": "https://download.ghostbsd.org/releases/amd64/26.1-R15.0p2/GhostBSD-26.1-R15.0p2-XFCE.iso.torrent",
+            "checksumUrl": "https://download.ghostbsd.org/releases/amd64/26.1-R15.0p2/GhostBSD-26.1-R15.0p2-XFCE.iso.sha256"
+          },
+          {
+            "variant": "Gershwin 桌面",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://download.ghostbsd.org/releases/amd64/26.1-R15.0p2/GhostBSD-26.1-R15.0p2-GERSHWIN.iso"
+              },
+              {
+                "name": "官方镜像（法国）",
+                "url": "https://download.fr.ghostbsd.org/releases/amd64/26.1-R15.0p2/GhostBSD-26.1-R15.0p2-GERSHWIN.iso"
+              }
+            ],
+            "torrent": "https://download.ghostbsd.org/releases/amd64/26.1-R15.0p2/GhostBSD-26.1-R15.0p2-GERSHWIN.iso.torrent",
+            "checksumUrl": "https://download.ghostbsd.org/releases/amd64/26.1-R15.0p2/GhostBSD-26.1-R15.0p2-GERSHWIN.iso.sha256"
+          }
+        ]
+      },
+      {
+        "version": "25.02-R14.3p2",
+        "lts": false,
+        "files": [
+          {
+            "variant": "MATE 桌面",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://download.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2.iso"
+              },
+              {
+                "name": "官方镜像（法国）",
+                "url": "https://download.fr.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2.iso"
+              }
+            ],
+            "torrent": "https://download.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2.iso.torrent",
+            "checksumUrl": "https://download.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2.iso.sha256"
+          },
+          {
+            "variant": "XFCE 桌面",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://download.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2-XFCE.iso"
+              },
+              {
+                "name": "官方镜像（法国）",
+                "url": "https://download.fr.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2-XFCE.iso"
+              }
+            ],
+            "torrent": "https://download.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2-XFCE.iso.torrent",
+            "checksumUrl": "https://download.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2-XFCE.iso.sha256"
+          },
+          {
+            "variant": "Gershwin 桌面",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://download.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2-GERSHWIN.iso"
+              },
+              {
+                "name": "官方镜像（法国）",
+                "url": "https://download.fr.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2-GERSHWIN.iso"
+              }
+            ],
+            "torrent": "https://download.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2-GERSHWIN.iso.torrent",
+            "checksumUrl": "https://download.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2-GERSHWIN.iso.sha256"
+          }
+        ]
+      }
+    ],
+    "logo": "/logos/ghostbsd.png"
+  },
+  {
+    "slug": "nomadbsd",
+    "name": "NomadBSD",
+    "country": "德国",
+    "homepage": "https://nomadbsd.org/",
+    "description": "基于 FreeBSD 的持久化 Live USB 桌面系统，写入 U 盘即可携带完整桌面环境，配置与数据可保留。",
+    "releaseModel": "随 FreeBSD 大版本不定期更新",
+    "tags": [
+      "desktop",
+      "advanced"
+    ],
+    "versions": [
+      {
+        "version": "141R-20240711",
+        "lts": false,
+        "files": [
+          {
+            "variant": "持久 U 盘镜像（UFS）",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://nomadbsd.org/download/nomadbsd-141R-20240711.amd64.ufs.img.lzma"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://nomadbsd.org/download/nomadbsd-141R-20240711.amd64.ufs.img.lzma.sha256"
+          },
+          {
+            "variant": "持久 U 盘镜像（ZFS）",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://nomadbsd.org/download/nomadbsd-141R-20240711.amd64.zfs.img.lzma"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://nomadbsd.org/download/nomadbsd-141R-20240711.amd64.zfs.img.lzma.sha256"
+          }
+        ]
+      }
+    ],
+    "logo": null
+  },
+  {
+    "slug": "openharmony",
+    "name": "OpenHarmony（开源鸿蒙）",
+    "country": "中国",
+    "homepage": "https://www.openharmony.cn/",
+    "description": "开放原子开源基金会孵化的开源操作系统，此处提供标准系统镜像（DAYU200 / DAYU600 开发板）与 SDK。",
+    "releaseModel": "LTS 与版本化发布并行",
+    "tags": [
+      "developer",
+      "china"
+    ],
+    "versions": [
+      {
+        "version": "7.0-Release",
+        "lts": false,
+        "files": [
+          {
+            "variant": "标准系统镜像（DAYU200 开发板）",
+            "arch": "arm32",
+            "mirrors": [
+              {
+                "name": "华为云开源镜像（官方）",
+                "url": "https://repo.huaweicloud.com/openharmony/os/7.0-Release/dayu200_standard_arm32_rom_20260829.tar.gz"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://repo.huaweicloud.com/openharmony/os/7.0-Release/dayu200_standard_arm32_rom_20260829.tar.gz.sha256"
+          },
+          {
+            "variant": "标准系统镜像（DAYU600 开发板）",
+            "arch": "arm32",
+            "mirrors": [
+              {
+                "name": "华为云开源镜像（官方）",
+                "url": "https://repo.huaweicloud.com/openharmony/os/7.0-Release/dayu600_standard_arm32_rom_20260829.tar.gz"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://repo.huaweicloud.com/openharmony/os/7.0-Release/dayu600_standard_arm32_rom_20260829.tar.gz.sha256"
+          },
+          {
+            "variant": "SDK（Windows/Linux）",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "华为云开源镜像（官方）",
+                "url": "https://repo.huaweicloud.com/openharmony/os/7.0-Release/ohos-sdk-windows_linux-public_20260829.tar.gz"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://repo.huaweicloud.com/openharmony/os/7.0-Release/ohos-sdk-windows_linux-public_20260829.tar.gz.sha256"
+          },
+          {
+            "variant": "开鸿 KaihongOS（官网下载页）",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "开鸿开发服务平台",
+                "url": "https://developer.kaihong.com/freedownload"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          }
+        ]
+      },
+      {
+        "version": "6.1-LTS",
+        "lts": true,
+        "files": [
+          {
+            "variant": "标准系统镜像（DAYU200 开发板）",
+            "arch": "arm32",
+            "mirrors": [
+              {
+                "name": "华为云开源镜像（官方）",
+                "url": "https://repo.huaweicloud.com/openharmony/os/6.1-LTS/dayu200_standard_arm32_rom.tar.gz"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://repo.huaweicloud.com/openharmony/os/6.1-LTS/dayu200_standard_arm32_rom.tar.gz.sha256"
+          },
+          {
+            "variant": "标准系统镜像（DAYU600 开发板）",
+            "arch": "arm32",
+            "mirrors": [
+              {
+                "name": "华为云开源镜像（官方）",
+                "url": "https://repo.huaweicloud.com/openharmony/os/6.1-LTS/dayu600_standard_arm32_rom.tar.gz"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://repo.huaweicloud.com/openharmony/os/6.1-LTS/dayu600_standard_arm32_rom.tar.gz.sha256"
+          },
+          {
+            "variant": "SDK（Windows/Linux）",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "华为云开源镜像（官方）",
+                "url": "https://repo.huaweicloud.com/openharmony/os/6.1-LTS/ohos-sdk-windows_linux-public.tar.gz"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://repo.huaweicloud.com/openharmony/os/6.1-LTS/ohos-sdk-windows_linux-public.tar.gz.sha256"
+          }
+        ]
+      }
+    ],
+    "logo": null
   }
 ]

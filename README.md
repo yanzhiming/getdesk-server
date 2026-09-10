@@ -48,7 +48,12 @@ npm run update   # 手动触发一次全量更新
 server/
 ├── index.js                    # 入口：路由挂载、CORS、定时更新、可选静态托管
 ├── routes/distros.js           # API 路由
-├── updater/update-versions.js  # 镜像站抓取与版本发现（各发行版适配器）
+├── updater/
+│   ├── update-versions.js      # 更新主流程（遍历适配器、官方源校验、落盘）
+│   ├── lib.js                  # 公共设施：抓取/解析/镜像源表/官方源推导
+│   └── adapters/               # 各发行版适配器，一发行版一文件，可单独维护
+│       ├── index.js            #   注册表：slug → 适配器
+│       └── <slug>.js           #   如 ubuntu.js、fedora.js（30 个）
 └── data/distros.json           # 版本数据（定时任务自动更新）
 ```
 

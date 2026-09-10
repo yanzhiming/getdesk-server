@@ -23,17 +23,22 @@ npm run dev      # 开发模式（文件变更自动重启）
 
 ## 版本数据自动更新
 
-`updater/update-versions.js` 为每个发行版实现了独立适配器，从中科大/清华等镜像站的公开目录列表中发现最新两个稳定大版本及其 ISO：
+`updater/` 为各发行版实现独立适配器，从中科大/清华等镜像站的公开目录列表中发现最新两个稳定大版本及其 ISO。
+
+数据更新由 **CNB 流水线**驱动（`.cnb.yml`），服务进程本身不内置定时任务：
+
+- **定时触发**：每天北京时间 05:30（UTC 21:30）自动执行
+- **push 触发**：代码推送后立即刷新一次
+- 流水线流程：`npm ci` → `npm run update` → 数据有变化则以机器人身份提交回 `main`（提交信息带 `[ci skip]` 防循环触发），见 `scripts/pipeline-update.sh`
+- 单发行版抓取失败保留其旧数据，不影响其他发行版
+
+手动执行（本地或流水线外）：
 
 ```bash
-npm run update   # 手动触发一次全量更新
+npm run update
 ```
 
-- 每天 **05:30** 由 `node-cron` 自动执行，失败不影响服务、保留旧数据
-- 抓取策略：顺序请求 + 间隔 300ms + 失败重试，避免触发镜像站限流
-- 抓取源不可达的发行版（如官方构建站偶尔失联）自动跳过并告警
-- 桌面定位：不收录 Server 类镜像；Ubuntu 官方风味版（Kubuntu、Ubuntu MATE、Ubuntu Studio 等 10 个）与 Fedora 原子桌面版（Silverblue、Kinoite 等 5 个）均已收录
-- 对镜像站没有的官方归档源，逐一经 HEAD 校验后追加「官方源」链接
+抓取策略：顺序请求 + 间隔 300ms + 失败重试，避免触发镜像站限流。桌面定位：不收录 Server 类镜像；Ubuntu 官方风味版（Kubuntu、Ubuntu MATE、Ubuntu Studio 等 10 个）与 Fedora 原子桌面版（Silverblue、Kinoite 等 5 个）均已收录。镜像站没有的官方归档源，逐一经 HEAD 校验后追加「官方源」链接。
 
 数据落盘于 `data/distros.json`，API 每次请求实时读取，更新后即时生效、无需重启。
 
@@ -46,15 +51,17 @@ npm run update   # 手动触发一次全量更新
 
 ```
 server/
-├── index.js                    # 入口：路由挂载、CORS、定时更新、可选静态托管
+├── index.js                    # 入口：路由挂载、CORS、可选静态托管
 ├── routes/distros.js           # API 路由
+├── scripts/pipeline-update.sh  # CNB 流水线：更新数据并提交回仓库
+├── .cnb.yml                    # 流水线配置（定时 + push 触发）
 ├── updater/
 │   ├── update-versions.js      # 更新主流程（遍历适配器、官方源校验、落盘）
 │   ├── lib.js                  # 公共设施：抓取/解析/镜像源表/官方源推导
 │   └── adapters/               # 各发行版适配器，一发行版一文件，可单独维护
 │       ├── index.js            #   注册表：slug → 适配器
 │       └── <slug>.js           #   如 ubuntu.js、fedora.js（30 个）
-└── data/distros.json           # 版本数据（定时任务自动更新）
+└── data/distros.json           # 版本数据（流水线自动更新）
 ```
 
 ## 许可

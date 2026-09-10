@@ -4059,7 +4059,7 @@
         ]
       }
     ],
-    "logo": null
+    "logo": "/logos/NomadBSD.webp"
   },
   {
     "slug": "openharmony",
@@ -4170,6 +4170,6 @@
         ]
       }
     ],
-    "logo": null
+    "logo": "/logos/kaihong.svg"
   }
 ]

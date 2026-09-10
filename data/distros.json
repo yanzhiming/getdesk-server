@@ -1,0 +1,3884 @@
+[
+  {
+    "slug": "cachyos",
+    "name": "CachyOS",
+    "country": "全球",
+    "homepage": "https://cachyos.org",
+    "description": "面向性能优化的 Arch 系桌面发行版，开箱即用 BORE 调度器等优化，提供桌面与掌机（Handheld）镜像。",
+    "releaseModel": "滚动更新",
+    "rolling": true,
+    "tags": [
+      "desktop",
+      "performance",
+      "gaming",
+      "rolling"
+    ],
+    "logo": "/logos/cachyos.svg",
+    "versions": [
+      {
+        "version": "rolling（260809）",
+        "lts": false,
+        "files": [
+          {
+            "variant": "Desktop（桌面版）",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/cachyos/ISO/desktop/260809/cachyos-desktop-linux-260809.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/cachyos/ISO/desktop/260809/cachyos-desktop-linux-260809.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdn77.cachyos.org/ISO/desktop/260809/cachyos-desktop-linux-260809.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://cdn77.cachyos.org/ISO/desktop/260809/cachyos-desktop-linux-260809.iso.sha256"
+          },
+          {
+            "variant": "Handheld（掌机版）",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/cachyos/ISO/handheld/260628/cachyos-handheld-linux-260628.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/cachyos/ISO/handheld/260628/cachyos-handheld-linux-260628.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdn77.cachyos.org/ISO/handheld/260628/cachyos-handheld-linux-260628.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://cdn77.cachyos.org/ISO/handheld/260628/cachyos-handheld-linux-260628.iso.sha256"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "linux-mint",
+    "name": "Linux Mint",
+    "country": "全球",
+    "homepage": "https://linuxmint.com",
+    "description": "最流行的 Ubuntu 系桌面发行版；另提供 LMDE（Debian Edition）版本，直接基于 Debian 稳定版。Cinnamon 桌面传统易用，适合 Windows 迁移用户。",
+    "releaseModel": "主线跟随 Ubuntu LTS 按需发小版本；LMDE 跟随 Debian 稳定版，约 2 年一个大版本",
+    "tags": [
+      "beginner",
+      "desktop"
+    ],
+    "logo": "/logos/linux-mint.svg",
+    "versions": [
+      {
+        "version": "22.3",
+        "lts": true,
+        "edition": "主线版（基于 Ubuntu）",
+        "files": [
+          {
+            "variant": "Cinnamon",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/22.3/linuxmint-22.3-cinnamon-64bit.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/linuxmint-cd/stable/22.3/linuxmint-22.3-cinnamon-64bit.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/linuxmint-cd/stable/22.3/linuxmint-22.3-cinnamon-64bit.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/linuxmint-cd/stable/22.3/linuxmint-22.3-cinnamon-64bit.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://mirrors.edge.kernel.org/linuxmint/stable/22.3/linuxmint-22.3-cinnamon-64bit.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/22.3/sha256sum.txt"
+          },
+          {
+            "variant": "MATE",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/22.3/linuxmint-22.3-mate-64bit.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/linuxmint-cd/stable/22.3/linuxmint-22.3-mate-64bit.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/linuxmint-cd/stable/22.3/linuxmint-22.3-mate-64bit.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/linuxmint-cd/stable/22.3/linuxmint-22.3-mate-64bit.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://mirrors.edge.kernel.org/linuxmint/stable/22.3/linuxmint-22.3-mate-64bit.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/22.3/sha256sum.txt"
+          },
+          {
+            "variant": "XFCE",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/22.3/linuxmint-22.3-xfce-64bit.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/linuxmint-cd/stable/22.3/linuxmint-22.3-xfce-64bit.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/linuxmint-cd/stable/22.3/linuxmint-22.3-xfce-64bit.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/linuxmint-cd/stable/22.3/linuxmint-22.3-xfce-64bit.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://mirrors.edge.kernel.org/linuxmint/stable/22.3/linuxmint-22.3-xfce-64bit.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/22.3/sha256sum.txt"
+          }
+        ]
+      },
+      {
+        "version": "22.2",
+        "lts": true,
+        "edition": "主线版（基于 Ubuntu）",
+        "files": [
+          {
+            "variant": "Cinnamon",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-cinnamon-64bit.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-cinnamon-64bit.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-cinnamon-64bit.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-cinnamon-64bit.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://mirrors.edge.kernel.org/linuxmint/stable/22.2/linuxmint-22.2-cinnamon-64bit.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/22.2/sha256sum.txt"
+          },
+          {
+            "variant": "MATE",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-mate-64bit.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-mate-64bit.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-mate-64bit.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-mate-64bit.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://mirrors.edge.kernel.org/linuxmint/stable/22.2/linuxmint-22.2-mate-64bit.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/22.2/sha256sum.txt"
+          },
+          {
+            "variant": "XFCE",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-xfce-64bit.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-xfce-64bit.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-xfce-64bit.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-xfce-64bit.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://mirrors.edge.kernel.org/linuxmint/stable/22.2/linuxmint-22.2-xfce-64bit.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/22.2/sha256sum.txt"
+          }
+        ]
+      },
+      {
+        "version": "LMDE 7",
+        "lts": false,
+        "edition": "LMDE（基于 Debian）",
+        "files": [
+          {
+            "variant": "Cinnamon",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/linuxmint-cd/debian/lmde-7-cinnamon-64bit.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/linuxmint-cd/debian/lmde-7-cinnamon-64bit.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/linuxmint-cd/debian/lmde-7-cinnamon-64bit.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/linuxmint-cd/debian/lmde-7-cinnamon-64bit.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://mirrors.edge.kernel.org/linuxmint/debian/lmde-7-cinnamon-64bit.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/linuxmint-cd/debian/sha256sum.txt"
+          }
+        ]
+      },
+      {
+        "version": "LMDE 6",
+        "lts": false,
+        "edition": "LMDE（基于 Debian）",
+        "files": [
+          {
+            "variant": "Cinnamon",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/linuxmint-cd/debian/lmde-6-cinnamon-64bit.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/linuxmint-cd/debian/lmde-6-cinnamon-64bit.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/linuxmint-cd/debian/lmde-6-cinnamon-64bit.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/linuxmint-cd/debian/lmde-6-cinnamon-64bit.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://mirrors.edge.kernel.org/linuxmint/debian/lmde-6-cinnamon-64bit.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/linuxmint-cd/debian/sha256sum.txt"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "mx-linux",
+    "name": "MX Linux",
+    "country": "全球",
+    "homepage": "https://mxlinux.org",
+    "description": "基于 Debian 稳定版的轻量桌面发行版，以 Xfce 为主、快速省资源，附带大量开箱即用的图形化配置工具，社区口碑极佳。",
+    "releaseModel": "基于 Debian 稳定版，不定期发布大版本（如 MX-23/24）",
+    "tags": [
+      "beginner",
+      "desktop"
+    ],
+    "logo": "/logos/mx-linux.svg",
+    "versions": [
+      {
+        "version": "25.2",
+        "lts": false,
+        "files": [
+          {
+            "variant": "Xfce AHS（新硬件支持）",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "上海交大镜像（SJTUG）",
+                "url": "https://mirrors.sjtug.sjtu.edu.cn/mx-isos/MX/Final/Xfce/MX-25.2_Xfce_ahs_x64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/mxlinux-isos/MX/Final/Xfce/MX-25.2_Xfce_ahs_x64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.sjtug.sjtu.edu.cn/mx-isos/MX/Final/Xfce/MX-25.2_Xfce_ahs_x64.iso.sha256"
+          },
+          {
+            "variant": "Xfce 标准版",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "上海交大镜像（SJTUG）",
+                "url": "https://mirrors.sjtug.sjtu.edu.cn/mx-isos/MX/Final/Xfce/MX-25.2_Xfce_x64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/mxlinux-isos/MX/Final/Xfce/MX-25.2_Xfce_x64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.sjtug.sjtu.edu.cn/mx-isos/MX/Final/Xfce/MX-25.2_Xfce_x64.iso.sha256"
+          },
+          {
+            "variant": "KDE Plasma 标准版",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "上海交大镜像（SJTUG）",
+                "url": "https://mirrors.sjtug.sjtu.edu.cn/mx-isos/MX/Final/KDE/MX-25.2_KDE_x64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/mxlinux-isos/MX/Final/KDE/MX-25.2_KDE_x64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.sjtug.sjtu.edu.cn/mx-isos/MX/Final/KDE/MX-25.2_KDE_x64.iso.sha256"
+          },
+          {
+            "variant": "Fluxbox 标准版",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "上海交大镜像（SJTUG）",
+                "url": "https://mirrors.sjtug.sjtu.edu.cn/mx-isos/MX/Final/Fluxbox/MX-25.2_fluxbox_x64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/mxlinux-isos/MX/Final/Fluxbox/MX-25.2_fluxbox_x64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.sjtug.sjtu.edu.cn/mx-isos/MX/Final/Fluxbox/MX-25.2_fluxbox_x64.iso.sha256"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "pop-os",
+    "name": "Pop!_OS",
+    "country": "美国",
+    "homepage": "https://system76.com/pop/",
+    "description": "System76 出品的开发者/创作者桌面发行版，基于 Ubuntu LTS，搭载自研 COSMIC 桌面；提供 Generic 与 NVIDIA 预装驱动两个镜像，另支持 ARM64（如 Star Labs/高通机型）。",
+    "releaseModel": "基于 Ubuntu LTS，不定期发布点版本（当前 24.04 LTS）",
+    "tags": [
+      "desktop",
+      "developer",
+      "gaming"
+    ],
+    "logo": "/logos/pop-os.svg",
+    "versions": [
+      {
+        "version": "24.04 LTS",
+        "lts": true,
+        "files": [
+          {
+            "variant": "Generic（Intel/AMD 标准安装）",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://iso.pop-os.org/24.04/amd64/generic/27/pop-os_24.04_amd64_generic_27.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          },
+          {
+            "variant": "NVIDIA 版（预装闭源驱动）",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://iso.pop-os.org/24.04/amd64/nvidia/27/pop-os_24.04_amd64_nvidia_27.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          },
+          {
+            "variant": "Generic（ARM64）",
+            "arch": "arm64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://iso.pop-os.org/24.04/arm64/generic/3/pop-os_24.04_arm64_generic_3.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          },
+          {
+            "variant": "NVIDIA 版（ARM64）",
+            "arch": "arm64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://iso.pop-os.org/24.04/arm64/nvidia/3/pop-os_24.04_arm64_nvidia_3.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          }
+        ]
+      },
+      {
+        "version": "22.04 LTS",
+        "lts": true,
+        "files": [
+          {
+            "variant": "Intel/AMD 版",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://iso.pop-os.org/22.04/amd64/intel/58/pop-os_22.04_amd64_intel_58.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          },
+          {
+            "variant": "NVIDIA 版（预装闭源驱动）",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://iso.pop-os.org/22.04/amd64/nvidia/58/pop-os_22.04_amd64_nvidia_58.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "debian",
+    "name": "Debian GNU/Linux",
+    "country": "全球",
+    "homepage": "https://www.debian.org",
+    "description": "最老牌的社区发行版，以稳定著称，是 Ubuntu 等众多发行版的上游。",
+    "releaseModel": "约每 2 年一个稳定版",
+    "tags": [
+      "stable",
+      "server",
+      "lts"
+    ],
+    "logo": "/logos/debian.svg",
+    "versions": [
+      {
+        "version": "13.6",
+        "lts": true,
+        "files": [
+          {
+            "variant": "DVD (netinst 推荐)",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0/amd64/iso-cd/debian-13.6.0-amd64-netinst.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.6.0/amd64/iso-cd/debian-13.6.0-amd64-netinst.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/debian-cd/13.6.0/amd64/iso-cd/debian-13.6.0-amd64-netinst.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/debian-cd/13.6.0/amd64/iso-cd/debian-13.6.0-amd64-netinst.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/debian-cd/13.6.0/amd64/iso-cd/debian-13.6.0-amd64-netinst.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.debian.org/debian-cd/13.6.0/amd64/iso-cd/debian-13.6.0-amd64-netinst.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0/amd64/iso-cd/SHA256SUMS"
+          },
+          {
+            "variant": "DVD (netinst 推荐)",
+            "arch": "arm64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0/arm64/iso-cd/debian-13.6.0-arm64-netinst.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.6.0/arm64/iso-cd/debian-13.6.0-arm64-netinst.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/debian-cd/13.6.0/arm64/iso-cd/debian-13.6.0-arm64-netinst.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/debian-cd/13.6.0/arm64/iso-cd/debian-13.6.0-arm64-netinst.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/debian-cd/13.6.0/arm64/iso-cd/debian-13.6.0-arm64-netinst.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.debian.org/debian-cd/13.6.0/arm64/iso-cd/debian-13.6.0-arm64-netinst.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0/arm64/iso-cd/SHA256SUMS"
+          },
+          {
+            "variant": "DVD (完整 DVD-1)",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0/amd64/iso-dvd/debian-13.6.0-amd64-DVD-1.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.6.0/amd64/iso-dvd/debian-13.6.0-amd64-DVD-1.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/debian-cd/13.6.0/amd64/iso-dvd/debian-13.6.0-amd64-DVD-1.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/debian-cd/13.6.0/amd64/iso-dvd/debian-13.6.0-amd64-DVD-1.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/debian-cd/13.6.0/amd64/iso-dvd/debian-13.6.0-amd64-DVD-1.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.debian.org/debian-cd/13.6.0/amd64/iso-dvd/debian-13.6.0-amd64-DVD-1.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0/amd64/iso-dvd/SHA256SUMS"
+          },
+          {
+            "variant": "Live (GNOME 桌面)",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-gnome.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-gnome.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-gnome.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-gnome.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-gnome.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.debian.org/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-gnome.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/SHA256SUMS"
+          },
+          {
+            "variant": "Live (KDE Plasma 桌面)",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-kde.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-kde.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-kde.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-kde.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-kde.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.debian.org/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-kde.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/SHA256SUMS"
+          },
+          {
+            "variant": "Live (XFCE 桌面)",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-xfce.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-xfce.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-xfce.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-xfce.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-xfce.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.debian.org/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-xfce.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/SHA256SUMS"
+          },
+          {
+            "variant": "Live (Cinnamon 桌面)",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-cinnamon.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-cinnamon.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-cinnamon.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-cinnamon.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-cinnamon.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.debian.org/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-cinnamon.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/SHA256SUMS"
+          },
+          {
+            "variant": "Live (MATE 桌面)",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-mate.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-mate.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-mate.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-mate.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-mate.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.debian.org/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-mate.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "version": "12.15",
+        "lts": true,
+        "files": [
+          {
+            "variant": "DVD (netinst 推荐)",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方归档",
+                "url": "https://cdimage.debian.org/cdimage/archive/12.15.0/amd64/iso-cd/debian-12.15.0-amd64-netinst.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/cdimage/archive/12.15.0/amd64/iso-cd/SHA256SUMS"
+          },
+          {
+            "variant": "DVD (netinst 推荐)",
+            "arch": "arm64",
+            "mirrors": [
+              {
+                "name": "官方归档",
+                "url": "https://cdimage.debian.org/cdimage/archive/12.15.0/arm64/iso-cd/debian-12.15.0-arm64-netinst.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/cdimage/archive/12.15.0/arm64/iso-cd/SHA256SUMS"
+          },
+          {
+            "variant": "DVD (完整 DVD-1)",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方归档",
+                "url": "https://cdimage.debian.org/cdimage/archive/12.15.0/amd64/iso-dvd/debian-12.15.0-amd64-DVD-1.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/cdimage/archive/12.15.0/amd64/iso-dvd/SHA256SUMS"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "zorin-os",
+    "name": "Zorin OS",
+    "country": "爱尔兰",
+    "homepage": "https://zorin.com/os/",
+    "description": "面向 Windows 迁移用户的精美发行版，基于 Ubuntu LTS，界面布局可切换类 Windows/macOS 风格。",
+    "releaseModel": "跟随 Ubuntu LTS，不定期大版本",
+    "tags": [
+      "beginner",
+      "desktop"
+    ],
+    "logo": "/logos/zorin-os.svg",
+    "versions": [
+      {
+        "version": "18.1",
+        "lts": false,
+        "edition": "Core（标准版）",
+        "files": [
+          {
+            "variant": "Core（标准版）",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirrors.nju.edu.cn/zorinos/18/Zorin-OS-18.1-Core-64-bit.iso"
+              },
+              {
+                "name": "上海交大镜像",
+                "url": "https://mirror.sjtu.edu.cn/zorinos-isos/18/Zorin-OS-18.1-Core-64-bit.iso"
+              },
+              {
+                "name": "kernel.org（国际）",
+                "url": "https://mirrors.edge.kernel.org/zorinos-isos/18/Zorin-OS-18.1-Core-64-bit.iso"
+              },
+              {
+                "name": "Kakao（国际）",
+                "url": "https://mirror.kakao.com/Linux/zorinos/18/Zorin-OS-18.1-Core-64-bit.iso"
+              },
+              {
+                "name": "Kumi（国际）",
+                "url": "https://mirror.kumi.systems/zorinos/18/Zorin-OS-18.1-Core-64-bit.iso"
+              },
+              {
+                "name": "官方镜像站",
+                "url": "https://plug-mirror.rcac.purdue.edu/zorin-iso/18/Zorin-OS-18.1-Core-64-bit.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "fedora",
+    "name": "Fedora",
+    "country": "美国",
+    "homepage": "https://fedoraproject.org",
+    "description": "Red Hat 赞助的社区发行版，技术前沿，是 RHEL 的上游，桌面体验新颖。",
+    "releaseModel": "约每 6 个月一个版本",
+    "tags": [
+      "bleeding-edge",
+      "desktop",
+      "developer"
+    ],
+    "logo": "/logos/fedora.svg",
+    "versions": [
+      {
+        "version": "44",
+        "lts": false,
+        "files": [
+          {
+            "variant": "Workstation",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/fedora/releases/44/Workstation/x86_64/iso/Fedora-Workstation-Live-44-1.7.x86_64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/44/Workstation/x86_64/iso/Fedora-Workstation-Live-44-1.7.x86_64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/fedora/releases/44/Workstation/x86_64/iso/Fedora-Workstation-Live-44-1.7.x86_64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/fedora/releases/44/Workstation/x86_64/iso/Fedora-Workstation-Live-44-1.7.x86_64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/fedora/releases/44/Workstation/x86_64/iso/Fedora-Workstation-Live-44-1.7.x86_64.iso"
+              },
+              {
+                "name": "腾讯云镜像",
+                "url": "https://mirrors.cloud.tencent.com/fedora/releases/44/Workstation/x86_64/iso/Fedora-Workstation-Live-44-1.7.x86_64.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/fedora/releases/44/Workstation/x86_64/iso/Fedora-Workstation-Live-44-1.7.x86_64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/44/Workstation/x86_64/iso/Fedora-Workstation-Live-44-1.7.x86_64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/44/Workstation/x86_64/iso/Fedora-Workstation-44-1.7-x86_64-CHECKSUM"
+          },
+          {
+            "variant": "Workstation",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/fedora/releases/44/Workstation/aarch64/iso/Fedora-Workstation-Live-44-1.7.aarch64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/44/Workstation/aarch64/iso/Fedora-Workstation-Live-44-1.7.aarch64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/fedora/releases/44/Workstation/aarch64/iso/Fedora-Workstation-Live-44-1.7.aarch64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/fedora/releases/44/Workstation/aarch64/iso/Fedora-Workstation-Live-44-1.7.aarch64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/fedora/releases/44/Workstation/aarch64/iso/Fedora-Workstation-Live-44-1.7.aarch64.iso"
+              },
+              {
+                "name": "腾讯云镜像",
+                "url": "https://mirrors.cloud.tencent.com/fedora/releases/44/Workstation/aarch64/iso/Fedora-Workstation-Live-44-1.7.aarch64.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/fedora/releases/44/Workstation/aarch64/iso/Fedora-Workstation-Live-44-1.7.aarch64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/44/Workstation/aarch64/iso/Fedora-Workstation-Live-44-1.7.aarch64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/44/Workstation/aarch64/iso/Fedora-Workstation-44-1.7-aarch64-CHECKSUM"
+          },
+          {
+            "variant": "KDE Plasma",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/fedora/releases/44/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-44-1.7.x86_64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/44/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-44-1.7.x86_64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/fedora/releases/44/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-44-1.7.x86_64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/fedora/releases/44/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-44-1.7.x86_64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/fedora/releases/44/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-44-1.7.x86_64.iso"
+              },
+              {
+                "name": "腾讯云镜像",
+                "url": "https://mirrors.cloud.tencent.com/fedora/releases/44/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-44-1.7.x86_64.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/fedora/releases/44/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-44-1.7.x86_64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/44/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-44-1.7.x86_64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/44/KDE/x86_64/iso/Fedora-KDE-44-1.7-x86_64-CHECKSUM"
+          },
+          {
+            "variant": "Silverblue（原子·GNOME）",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/fedora/releases/44/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/44/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/fedora/releases/44/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/fedora/releases/44/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/fedora/releases/44/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "腾讯云镜像",
+                "url": "https://mirrors.cloud.tencent.com/fedora/releases/44/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/fedora/releases/44/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/44/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-44-1.7.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/44/Silverblue/x86_64/iso/Fedora-Silverblue-44-1.7-x86_64-CHECKSUM"
+          },
+          {
+            "variant": "Kinoite（原子·KDE Plasma）",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/fedora/releases/44/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/44/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/fedora/releases/44/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/fedora/releases/44/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/fedora/releases/44/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "腾讯云镜像",
+                "url": "https://mirrors.cloud.tencent.com/fedora/releases/44/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/fedora/releases/44/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/44/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-44-1.7.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/44/Kinoite/x86_64/iso/Fedora-Kinoite-44-1.7-x86_64-CHECKSUM"
+          },
+          {
+            "variant": "Sericea（原子·Sway）",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/fedora/releases/44/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/44/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/fedora/releases/44/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/fedora/releases/44/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/fedora/releases/44/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "腾讯云镜像",
+                "url": "https://mirrors.cloud.tencent.com/fedora/releases/44/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/fedora/releases/44/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/44/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-44-1.7.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/44/Sericea/x86_64/iso/Fedora-Sericea-44-1.7-x86_64-CHECKSUM"
+          },
+          {
+            "variant": "Onyx（原子·Budgie）",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/fedora/releases/44/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/44/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/fedora/releases/44/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/fedora/releases/44/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/fedora/releases/44/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "腾讯云镜像",
+                "url": "https://mirrors.cloud.tencent.com/fedora/releases/44/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/fedora/releases/44/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/44/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-44-1.7.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/44/Onyx/x86_64/iso/Fedora-Onyx-44-1.7-x86_64-CHECKSUM"
+          },
+          {
+            "variant": "COSMIC Atomic（原子·COSMIC）",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/fedora/releases/44/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/44/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/fedora/releases/44/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/fedora/releases/44/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/fedora/releases/44/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "腾讯云镜像",
+                "url": "https://mirrors.cloud.tencent.com/fedora/releases/44/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/fedora/releases/44/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-44-1.7.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/44/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-44-1.7.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/44/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-44-1.7-x86_64-CHECKSUM"
+          }
+        ]
+      },
+      {
+        "version": "43",
+        "lts": false,
+        "files": [
+          {
+            "variant": "Workstation",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/fedora/releases/43/Workstation/x86_64/iso/Fedora-Workstation-Live-43-1.6.x86_64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/43/Workstation/x86_64/iso/Fedora-Workstation-Live-43-1.6.x86_64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/fedora/releases/43/Workstation/x86_64/iso/Fedora-Workstation-Live-43-1.6.x86_64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/fedora/releases/43/Workstation/x86_64/iso/Fedora-Workstation-Live-43-1.6.x86_64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/fedora/releases/43/Workstation/x86_64/iso/Fedora-Workstation-Live-43-1.6.x86_64.iso"
+              },
+              {
+                "name": "腾讯云镜像",
+                "url": "https://mirrors.cloud.tencent.com/fedora/releases/43/Workstation/x86_64/iso/Fedora-Workstation-Live-43-1.6.x86_64.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/fedora/releases/43/Workstation/x86_64/iso/Fedora-Workstation-Live-43-1.6.x86_64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/43/Workstation/x86_64/iso/Fedora-Workstation-Live-43-1.6.x86_64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/43/Workstation/x86_64/iso/Fedora-Workstation-43-1.6-x86_64-CHECKSUM"
+          },
+          {
+            "variant": "Workstation",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/fedora/releases/43/Workstation/aarch64/iso/Fedora-Workstation-Live-43-1.6.aarch64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/43/Workstation/aarch64/iso/Fedora-Workstation-Live-43-1.6.aarch64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/fedora/releases/43/Workstation/aarch64/iso/Fedora-Workstation-Live-43-1.6.aarch64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/fedora/releases/43/Workstation/aarch64/iso/Fedora-Workstation-Live-43-1.6.aarch64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/fedora/releases/43/Workstation/aarch64/iso/Fedora-Workstation-Live-43-1.6.aarch64.iso"
+              },
+              {
+                "name": "腾讯云镜像",
+                "url": "https://mirrors.cloud.tencent.com/fedora/releases/43/Workstation/aarch64/iso/Fedora-Workstation-Live-43-1.6.aarch64.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/fedora/releases/43/Workstation/aarch64/iso/Fedora-Workstation-Live-43-1.6.aarch64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/43/Workstation/aarch64/iso/Fedora-Workstation-Live-43-1.6.aarch64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/43/Workstation/aarch64/iso/Fedora-Workstation-43-1.6-aarch64-CHECKSUM"
+          },
+          {
+            "variant": "KDE Plasma",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/fedora/releases/43/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-43-1.6.x86_64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/43/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-43-1.6.x86_64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/fedora/releases/43/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-43-1.6.x86_64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/fedora/releases/43/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-43-1.6.x86_64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/fedora/releases/43/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-43-1.6.x86_64.iso"
+              },
+              {
+                "name": "腾讯云镜像",
+                "url": "https://mirrors.cloud.tencent.com/fedora/releases/43/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-43-1.6.x86_64.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/fedora/releases/43/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-43-1.6.x86_64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/43/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-43-1.6.x86_64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/43/KDE/x86_64/iso/Fedora-KDE-43-1.6-x86_64-CHECKSUM"
+          },
+          {
+            "variant": "Silverblue（原子·GNOME）",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/fedora/releases/43/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/43/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/fedora/releases/43/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/fedora/releases/43/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/fedora/releases/43/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "腾讯云镜像",
+                "url": "https://mirrors.cloud.tencent.com/fedora/releases/43/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/fedora/releases/43/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/43/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-43-1.6.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/43/Silverblue/x86_64/iso/Fedora-Silverblue-43-1.6-x86_64-CHECKSUM"
+          },
+          {
+            "variant": "Kinoite（原子·KDE Plasma）",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/fedora/releases/43/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/43/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/fedora/releases/43/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/fedora/releases/43/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/fedora/releases/43/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "腾讯云镜像",
+                "url": "https://mirrors.cloud.tencent.com/fedora/releases/43/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/fedora/releases/43/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/43/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-43-1.6.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/43/Kinoite/x86_64/iso/Fedora-Kinoite-43-1.6-x86_64-CHECKSUM"
+          },
+          {
+            "variant": "Sericea（原子·Sway）",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/fedora/releases/43/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/43/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/fedora/releases/43/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/fedora/releases/43/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/fedora/releases/43/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "腾讯云镜像",
+                "url": "https://mirrors.cloud.tencent.com/fedora/releases/43/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/fedora/releases/43/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/43/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-43-1.6.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/43/Sericea/x86_64/iso/Fedora-Sericea-43-1.6-x86_64-CHECKSUM"
+          },
+          {
+            "variant": "Onyx（原子·Budgie）",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/fedora/releases/43/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/43/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/fedora/releases/43/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/fedora/releases/43/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/fedora/releases/43/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "腾讯云镜像",
+                "url": "https://mirrors.cloud.tencent.com/fedora/releases/43/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/fedora/releases/43/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/43/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-43-1.6.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/43/Onyx/x86_64/iso/Fedora-Onyx-43-1.6-x86_64-CHECKSUM"
+          },
+          {
+            "variant": "COSMIC Atomic（原子·COSMIC）",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/fedora/releases/43/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/43/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/fedora/releases/43/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/fedora/releases/43/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/fedora/releases/43/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "腾讯云镜像",
+                "url": "https://mirrors.cloud.tencent.com/fedora/releases/43/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/fedora/releases/43/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-43-1.6.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/43/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-43-1.6.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/43/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-43-1.6-x86_64-CHECKSUM"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "endeavouros",
+    "name": "EndeavourOS",
+    "country": "全球",
+    "homepage": "https://endeavouros.com",
+    "description": "基于 Arch 的新手友好发行版：在线安装器可选任意桌面，安装即用、社区活跃，兼顾滚动与易用。",
+    "releaseModel": "滚动更新（跟随 Arch）",
+    "rolling": true,
+    "tags": [
+      "desktop",
+      "beginner",
+      "rolling"
+    ],
+    "logo": "/logos/endeavouros.svg",
+    "versions": [
+      {
+        "version": "rolling（2026.08.15）",
+        "lts": false,
+        "files": [
+          {
+            "variant": "默认安装镜像（在线安装）",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "吉林大学镜像",
+                "url": "https://mirrors.jlu.edu.cn/endeavouros/iso/EndeavourOS_Titan-Nova-2026.08.15.iso"
+              },
+              {
+                "name": "上海交大镜像",
+                "url": "https://mirror.sjtu.edu.cn/endeavouros/iso/EndeavourOS_Titan-Nova-2026.08.15.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/endeavouros/iso/EndeavourOS_Titan-Nova-2026.08.15.iso"
+              },
+              {
+                "name": "官方发布页",
+                "url": "https://endeavouros.com/download/"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.jlu.edu.cn/endeavouros/iso/EndeavourOS_Titan-Nova-2026.08.15.iso.sha512sum"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ubuntu",
+    "name": "Ubuntu",
+    "country": "UK",
+    "homepage": "https://ubuntu.com",
+    "description": "最流行的 Linux 桌面与服务器发行版，社区庞大、文档丰富，适合新手；另有官方风味版 Kubuntu（KDE）、Xubuntu（XFCE）、Lubuntu（LXQt）。",
+    "releaseModel": "每 6 个月一个版本，每 2 年一个 LTS 长期支持版",
+    "tags": [
+      "beginner",
+      "desktop",
+      "server",
+      "lts"
+    ],
+    "logo": "/logos/ubuntu.svg",
+    "versions": [
+      {
+        "version": "26.04.1",
+        "lts": true,
+        "edition": "主线版（GNOME 桌面）",
+        "files": [
+          {
+            "variant": "Desktop",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/ubuntu-releases/26.04.1/ubuntu-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/26.04.1/ubuntu-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/ubuntu-releases/26.04.1/ubuntu-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/ubuntu-releases/26.04.1/ubuntu-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/ubuntu-releases/26.04.1/ubuntu-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "kernel.org（国际）",
+                "url": "https://mirrors.edge.kernel.org/ubuntu-releases/26.04.1/ubuntu-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/ubuntu-releases/26.04.1/ubuntu-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://releases.ubuntu.com/26.04/ubuntu-26.04.1-desktop-amd64.iso"
+              }
+            ],
+            "torrent": "https://mirrors.ustc.edu.cn/ubuntu-releases/26.04.1/ubuntu-26.04.1-desktop-amd64.iso.torrent",
+            "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-releases/26.04.1/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "version": "25.10",
+        "lts": false,
+        "edition": "主线版（GNOME 桌面）",
+        "files": [
+          {
+            "variant": "Desktop",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
+              },
+              {
+                "name": "kernel.org（国际）",
+                "url": "https://mirrors.edge.kernel.org/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://releases.ubuntu.com/25.10/ubuntu-25.10-desktop-amd64.iso"
+              }
+            ],
+            "torrent": "https://mirrors.ustc.edu.cn/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso.torrent",
+            "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-releases/25.10/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "version": "26.04.1",
+        "lts": true,
+        "edition": "Kubuntu（KDE Plasma）",
+        "files": [
+          {
+            "variant": "Desktop",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/kubuntu/releases/26.04.1/release/kubuntu-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/kubuntu/releases/26.04.1/release/kubuntu-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/ubuntu-cdimage/kubuntu/releases/26.04.1/release/kubuntu-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/kubuntu/releases/26.04.1/release/kubuntu-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.ubuntu.com/kubuntu/releases/26.04.1/release/kubuntu-26.04.1-desktop-amd64.iso"
+              }
+            ],
+            "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/kubuntu/releases/26.04.1/release/kubuntu-26.04.1-desktop-amd64.iso.torrent",
+            "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/kubuntu/releases/26.04.1/release/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "version": "26.04.1",
+        "lts": true,
+        "edition": "Xubuntu（XFCE）",
+        "files": [
+          {
+            "variant": "Desktop",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/xubuntu/releases/26.04.1/release/xubuntu-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/xubuntu/releases/26.04.1/release/xubuntu-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/ubuntu-cdimage/xubuntu/releases/26.04.1/release/xubuntu-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/xubuntu/releases/26.04.1/release/xubuntu-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.ubuntu.com/xubuntu/releases/26.04.1/release/xubuntu-26.04.1-desktop-amd64.iso"
+              }
+            ],
+            "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/xubuntu/releases/26.04.1/release/xubuntu-26.04.1-desktop-amd64.iso.torrent",
+            "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/xubuntu/releases/26.04.1/release/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "version": "26.04.1",
+        "lts": true,
+        "edition": "Lubuntu（LXQt 轻量）",
+        "files": [
+          {
+            "variant": "Desktop",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/lubuntu/releases/26.04.1/release/lubuntu-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/lubuntu/releases/26.04.1/release/lubuntu-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/ubuntu-cdimage/lubuntu/releases/26.04.1/release/lubuntu-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/lubuntu/releases/26.04.1/release/lubuntu-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.ubuntu.com/lubuntu/releases/26.04.1/release/lubuntu-26.04.1-desktop-amd64.iso"
+              }
+            ],
+            "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/lubuntu/releases/26.04.1/release/lubuntu-26.04.1-desktop-amd64.iso.torrent",
+            "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/lubuntu/releases/26.04.1/release/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "version": "26.04.1",
+        "lts": true,
+        "edition": "优麒麟（Ubuntu Kylin）",
+        "files": [
+          {
+            "variant": "Desktop",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntukylin/releases/26.04.1/release/ubuntukylin-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/ubuntukylin/releases/26.04.1/release/ubuntukylin-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/ubuntu-cdimage/ubuntukylin/releases/26.04.1/release/ubuntukylin-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/ubuntukylin/releases/26.04.1/release/ubuntukylin-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.ubuntu.com/ubuntukylin/releases/26.04.1/release/ubuntukylin-26.04.1-desktop-amd64.iso"
+              }
+            ],
+            "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntukylin/releases/26.04.1/release/ubuntukylin-26.04.1-desktop-amd64.iso.torrent",
+            "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntukylin/releases/26.04.1/release/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "version": "26.04.1",
+        "lts": true,
+        "edition": "Ubuntu Budgie（Budgie 桌面）",
+        "files": [
+          {
+            "variant": "Desktop",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-budgie/releases/26.04.1/release/ubuntu-budgie-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/ubuntu-budgie/releases/26.04.1/release/ubuntu-budgie-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/ubuntu-cdimage/ubuntu-budgie/releases/26.04.1/release/ubuntu-budgie-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/ubuntu-budgie/releases/26.04.1/release/ubuntu-budgie-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.ubuntu.com/ubuntu-budgie/releases/26.04.1/release/ubuntu-budgie-26.04.1-desktop-amd64.iso"
+              }
+            ],
+            "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-budgie/releases/26.04.1/release/ubuntu-budgie-26.04.1-desktop-amd64.iso.torrent",
+            "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-budgie/releases/26.04.1/release/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "version": "25.10",
+        "lts": false,
+        "edition": "Ubuntu MATE（MATE 桌面）",
+        "files": [
+          {
+            "variant": "Desktop",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/25.10/release/ubuntu-mate-25.10-desktop-amd64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/25.10/release/ubuntu-mate-25.10-desktop-amd64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/25.10/release/ubuntu-mate-25.10-desktop-amd64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/25.10/release/ubuntu-mate-25.10-desktop-amd64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.ubuntu.com/ubuntu-mate/releases/25.10/release/ubuntu-mate-25.10-desktop-amd64.iso"
+              }
+            ],
+            "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/25.10/release/ubuntu-mate-25.10-desktop-amd64.iso.torrent",
+            "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/25.10/release/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "version": "26.04.1",
+        "lts": true,
+        "edition": "Ubuntu Studio（创作·KDE Plasma）",
+        "files": [
+          {
+            "variant": "Desktop",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntustudio/releases/26.04.1/release/ubuntustudio-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/ubuntustudio/releases/26.04.1/release/ubuntustudio-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/ubuntu-cdimage/ubuntustudio/releases/26.04.1/release/ubuntustudio-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/ubuntustudio/releases/26.04.1/release/ubuntustudio-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.ubuntu.com/ubuntustudio/releases/26.04.1/release/ubuntustudio-26.04.1-desktop-amd64.iso"
+              }
+            ],
+            "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntustudio/releases/26.04.1/release/ubuntustudio-26.04.1-desktop-amd64.iso.torrent",
+            "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntustudio/releases/26.04.1/release/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "version": "26.04.1",
+        "lts": true,
+        "edition": "Ubuntu Cinnamon（Cinnamon 桌面）",
+        "files": [
+          {
+            "variant": "Desktop",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntucinnamon/releases/26.04.1/release/ubuntucinnamon-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/ubuntucinnamon/releases/26.04.1/release/ubuntucinnamon-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/ubuntu-cdimage/ubuntucinnamon/releases/26.04.1/release/ubuntucinnamon-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/ubuntucinnamon/releases/26.04.1/release/ubuntucinnamon-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.ubuntu.com/ubuntucinnamon/releases/26.04.1/release/ubuntucinnamon-26.04.1-desktop-amd64.iso"
+              }
+            ],
+            "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntucinnamon/releases/26.04.1/release/ubuntucinnamon-26.04.1-desktop-amd64.iso.torrent",
+            "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntucinnamon/releases/26.04.1/release/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "version": "26.04",
+        "lts": true,
+        "edition": "Ubuntu Unity（Unity 桌面）",
+        "files": [
+          {
+            "variant": "Desktop",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-unity/releases/26.04/release/ubuntu-unity-26.04-desktop-amd64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/ubuntu-unity/releases/26.04/release/ubuntu-unity-26.04-desktop-amd64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/ubuntu-cdimage/ubuntu-unity/releases/26.04/release/ubuntu-unity-26.04-desktop-amd64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/ubuntu-unity/releases/26.04/release/ubuntu-unity-26.04-desktop-amd64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.ubuntu.com/ubuntu-unity/releases/26.04/release/ubuntu-unity-26.04-desktop-amd64.iso"
+              }
+            ],
+            "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-unity/releases/26.04/release/ubuntu-unity-26.04-desktop-amd64.iso.torrent",
+            "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-unity/releases/26.04/release/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "version": "26.04.1",
+        "lts": true,
+        "edition": "Edubuntu（教育版·GNOME）",
+        "files": [
+          {
+            "variant": "Desktop",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/edubuntu/releases/26.04.1/release/edubuntu-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/edubuntu/releases/26.04.1/release/edubuntu-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/ubuntu-cdimage/edubuntu/releases/26.04.1/release/edubuntu-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/edubuntu/releases/26.04.1/release/edubuntu-26.04.1-desktop-amd64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.ubuntu.com/edubuntu/releases/26.04.1/release/edubuntu-26.04.1-desktop-amd64.iso"
+              }
+            ],
+            "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/edubuntu/releases/26.04.1/release/edubuntu-26.04.1-desktop-amd64.iso.torrent",
+            "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/edubuntu/releases/26.04.1/release/SHA256SUMS"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "manjaro",
+    "name": "Manjaro Linux",
+    "country": "全球",
+    "homepage": "https://manjaro.org",
+    "description": "基于 Arch 的友好型滚动发行版，预装驱动与图形工具，开箱即用。",
+    "releaseModel": "滚动更新",
+    "rolling": true,
+    "tags": [
+      "beginner",
+      "rolling",
+      "desktop"
+    ],
+    "logo": "/logos/manjaro.svg",
+    "versions": [
+      {
+        "version": "26.1.0",
+        "lts": false,
+        "files": [
+          {
+            "variant": "KDE Plasma 桌面版",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://download.manjaro.org/kde/26.1.0/manjaro-kde-26.1.0-260812-linux71.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          },
+          {
+            "variant": "Xfce 桌面版",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://download.manjaro.org/xfce/26.1.0/manjaro-xfce-26.1.0-260812-linux71.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          },
+          {
+            "variant": "GNOME 桌面版",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://download.manjaro.org/gnome/26.1.0/manjaro-gnome-26.1.0-260812-linux71.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          }
+        ]
+      },
+      {
+        "version": "25.0.3",
+        "lts": false,
+        "files": [
+          {
+            "variant": "Cinnamon 桌面版",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://download.manjaro.org/cinnamon/25.0.3/manjaro-cinnamon-25.0.3-250609-linux612.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          },
+          {
+            "variant": "i3 桌面版",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://download.manjaro.org/i3/25.0.3/manjaro-i3-25.0.3-250609-linux612.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "omarchy",
+    "name": "Omarchy",
+    "country": "全球",
+    "homepage": "https://omarchy.org",
+    "description": "基于 Arch 的\"主厨精选\"式桌面发行版（DHH 出品）：极简开箱配置 + AI 智能体协助排障与定制，面向想要省心的桌面用户。",
+    "releaseModel": "基于 Arch，版本化发布（当前 4.0）",
+    "rolling": false,
+    "tags": [
+      "desktop",
+      "beginner",
+      "developer"
+    ],
+    "logo": "/logos/omarchy.svg",
+    "versions": [
+      {
+        "version": "4.0.3",
+        "lts": false,
+        "files": [
+          {
+            "variant": "默认桌面安装镜像",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "omarchy-4.0.3.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "omarchy-4.0.3.iso.sha256"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "opensuse",
+    "name": "openSUSE",
+    "country": "德国",
+    "homepage": "https://www.opensuse.org",
+    "description": "SUSE 系发行版：Leap 为与 SUSE Linux Enterprise 同源的稳定版；Tumbleweed 为经过 openQA 全量测试的滚动版。",
+    "releaseModel": "Leap 约每年一版；Tumbleweed 持续滚动",
+    "tags": [
+      "stable",
+      "desktop",
+      "server",
+      "rolling"
+    ],
+    "logo": "/logos/opensuse-leap.svg",
+    "versions": [
+      {
+        "version": "16.1",
+        "lts": false,
+        "edition": "Leap（稳定版）",
+        "files": [
+          {
+            "variant": "完整离线安装",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-aarch64.install.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-aarch64.install.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-aarch64.install.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-aarch64.install.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-aarch64.install.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-aarch64.install.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          },
+          {
+            "variant": "完整离线安装",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-x86_64.install.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-x86_64.install.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-x86_64.install.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-x86_64.install.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-x86_64.install.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-x86_64.install.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          },
+          {
+            "variant": "网络安装",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-aarch64.install.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-aarch64.install.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-aarch64.install.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-aarch64.install.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-aarch64.install.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-aarch64.install.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          },
+          {
+            "variant": "网络安装",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-x86_64.install.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-x86_64.install.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-x86_64.install.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-x86_64.install.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-x86_64.install.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-x86_64.install.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          }
+        ]
+      },
+      {
+        "version": "16.0",
+        "lts": false,
+        "edition": "Leap（稳定版）",
+        "files": [
+          {
+            "variant": "完整离线安装",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-aarch64.install.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-aarch64.install.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-aarch64.install.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-aarch64.install.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-aarch64.install.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-aarch64.install.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          },
+          {
+            "variant": "完整离线安装",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-x86_64.install.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-x86_64.install.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-x86_64.install.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-x86_64.install.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-x86_64.install.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-x86_64.install.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          },
+          {
+            "variant": "网络安装",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-aarch64.install.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-aarch64.install.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-aarch64.install.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-aarch64.install.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-aarch64.install.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-aarch64.install.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          },
+          {
+            "variant": "网络安装",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-x86_64.install.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-x86_64.install.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-x86_64.install.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-x86_64.install.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-x86_64.install.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-x86_64.install.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          }
+        ]
+      },
+      {
+        "version": "Tumbleweed (rolling)",
+        "lts": false,
+        "edition": "Tumbleweed（滚动版）",
+        "files": [
+          {
+            "variant": "DVD 完整安装",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Current.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso.sha256"
+          },
+          {
+            "variant": "Live (GNOME)",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso.sha256"
+          },
+          {
+            "variant": "Live (KDE Plasma)",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso.sha256"
+          },
+          {
+            "variant": "网络安装 (NET)",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso.sha256"
+          },
+          {
+            "variant": "Live (XFCE)",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso.sha256"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "arch-linux",
+    "name": "Arch Linux",
+    "country": "全球",
+    "homepage": "https://archlinux.org",
+    "description": "滚动更新的极简发行版，Wiki 公认最完善，适合喜欢定制的进阶用户。",
+    "releaseModel": "滚动发布，每月刷新安装镜像",
+    "rolling": true,
+    "tags": [
+      "advanced",
+      "rolling",
+      "desktop"
+    ],
+    "logo": "/logos/arch-linux.svg",
+    "versions": [
+      {
+        "version": "rolling (latest)",
+        "lts": false,
+        "files": [
+          {
+            "variant": "ISO",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/archlinux/iso/latest/archlinux-x86_64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/archlinux/iso/latest/archlinux-x86_64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/archlinux/iso/latest/archlinux-x86_64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/archlinux/iso/latest/archlinux-x86_64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/archlinux/iso/latest/archlinux-x86_64.iso"
+              },
+              {
+                "name": "腾讯云镜像",
+                "url": "https://mirrors.cloud.tencent.com/archlinux/iso/latest/archlinux-x86_64.iso"
+              },
+              {
+                "name": "kernel.org（国际）",
+                "url": "https://mirrors.edge.kernel.org/archlinux/iso/latest/archlinux-x86_64.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/archlinux/iso/latest/archlinux-x86_64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://geo.mirror.pkgbuild.com/iso/latest/archlinux-x86_64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/archlinux/iso/latest/sha256sums.txt"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nixos",
+    "name": "NixOS",
+    "country": "全球",
+    "homepage": "https://nixos.org",
+    "description": "声明式/可复现配置的 Linux 发行版：整个系统用 Nix 语言描述、可原子回滚，极受开发者和基础设施团队欢迎。",
+    "releaseModel": "每年 5 月/11 月发布稳定版（当前 26.05），另有 unstable",
+    "rolling": false,
+    "tags": [
+      "desktop",
+      "developer",
+      "advanced"
+    ],
+    "logo": "/logos/nixos.svg",
+    "versions": [
+      {
+        "version": "26.05",
+        "lts": false,
+        "files": [
+          {
+            "variant": "GNOME 图形化安装",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://channels.nixos.org/nixos-26.05/latest-nixos-graphical-x86_64-linux.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://channels.nixos.org/nixos-26.05/latest-nixos-graphical-x86_64-linux.iso.sha256"
+          },
+          {
+            "variant": "GNOME 图形化安装",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://channels.nixos.org/nixos-26.05/latest-nixos-graphical-aarch64-linux.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://channels.nixos.org/nixos-26.05/latest-nixos-graphical-aarch64-linux.iso.sha256"
+          },
+          {
+            "variant": "Minimal 最小安装",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://channels.nixos.org/nixos-26.05/latest-nixos-minimal-x86_64-linux.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://channels.nixos.org/nixos-26.05/latest-nixos-minimal-x86_64-linux.iso.sha256"
+          }
+        ]
+      },
+      {
+        "version": "25.11",
+        "lts": false,
+        "files": [
+          {
+            "variant": "GNOME 图形化安装",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://channels.nixos.org/nixos-25.11/latest-nixos-graphical-x86_64-linux.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://channels.nixos.org/nixos-25.11/latest-nixos-graphical-x86_64-linux.iso.sha256"
+          },
+          {
+            "variant": "GNOME 图形化安装",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://channels.nixos.org/nixos-25.11/latest-nixos-graphical-aarch64-linux.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://channels.nixos.org/nixos-25.11/latest-nixos-graphical-aarch64-linux.iso.sha256"
+          },
+          {
+            "variant": "Minimal 最小安装",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://channels.nixos.org/nixos-25.11/latest-nixos-minimal-x86_64-linux.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://channels.nixos.org/nixos-25.11/latest-nixos-minimal-x86_64-linux.iso.sha256"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "elementary-os",
+    "name": "elementary OS",
+    "country": "美国",
+    "homepage": "https://elementary.io",
+    "description": "以设计与易用著称的 macOS 风格发行版，基于 Ubuntu LTS，Pantheon 桌面精致美观。",
+    "releaseModel": "跟随 Ubuntu LTS，不定期小版本",
+    "tags": [
+      "beginner",
+      "desktop"
+    ],
+    "logo": "/logos/elementary-os.svg",
+    "versions": [
+      {
+        "version": "8.1",
+        "lts": false,
+        "files": [
+          {
+            "variant": "安装镜像（ARM 64-bit）",
+            "arch": "arm64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://sgp1.dl.elementary.io/download/MTc4OTAzOTkxNA==/elementaryos-8.1-stable-arm64.20260219.iso"
+              }
+            ],
+            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Fashrise.com%3A443%2Fphoenix%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&ws=http%3A%2F%2Fsgp1.dl.elementary.io%2Fdownload%2FMTc4OTAzOTkxNA%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso",
+            "checksumUrl": null
+          },
+          {
+            "variant": "安装镜像（Intel/AMD 64-bit）",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://sgp1.dl.elementary.io/download/MTc4OTAzOTkxNA==/elementaryos-8.1-stable-amd64.20260219.iso"
+              }
+            ],
+            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Fashrise.com%3A443%2Fphoenix%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&ws=http%3A%2F%2Fsgp1.dl.elementary.io%2Fdownload%2FMTc4OTAzOTkxNA%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso",
+            "checksumUrl": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "garuda",
+    "name": "Garuda Linux",
+    "country": "印度",
+    "homepage": "https://garudalinux.org",
+    "description": "基于 Arch 的炫酷发行版，默认 Btrfs + ZRAM，提供 Dr460nized 游戏版等多种桌面。",
+    "releaseModel": "跟随 Arch 滚动",
+    "rolling": true,
+    "tags": [
+      "rolling",
+      "gaming",
+      "desktop"
+    ],
+    "logo": "/logos/garuda.svg",
+    "versions": [
+      {
+        "version": "rolling（260909）",
+        "lts": false,
+        "files": [
+          {
+            "variant": "Dr460nized（KDE 旗舰版）",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://iso.builds.garudalinux.org/iso/garuda/dr460nized/260909/garuda-dr460nized-linux-garuda-260909.iso"
+              }
+            ],
+            "torrent": "https://iso.builds.garudalinux.org/iso/garuda/dr460nized/260909/garuda-dr460nized-linux-garuda-260909.iso.torrent",
+            "checksumUrl": "https://iso.builds.garudalinux.org/iso/garuda/dr460nized/260909/garuda-dr460nized-linux-garuda-260909.iso.sha256"
+          },
+          {
+            "variant": "Dr460nized Gaming",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://iso.builds.garudalinux.org/iso/garuda/dr460nized-gaming/260819/garuda-dr460nized-gaming-linux-garuda-260819.iso"
+              }
+            ],
+            "torrent": "https://iso.builds.garudalinux.org/iso/garuda/dr460nized-gaming/260819/garuda-dr460nized-gaming-linux-garuda-260819.iso.torrent",
+            "checksumUrl": "https://iso.builds.garudalinux.org/iso/garuda/dr460nized-gaming/260819/garuda-dr460nized-gaming-linux-garuda-260819.iso.sha256"
+          },
+          {
+            "variant": "GNOME",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://iso.builds.garudalinux.org/iso/garuda/gnome/260819/garuda-gnome-linux-garuda-260819.iso"
+              }
+            ],
+            "torrent": "https://iso.builds.garudalinux.org/iso/garuda/gnome/260819/garuda-gnome-linux-garuda-260819.iso.torrent",
+            "checksumUrl": "https://iso.builds.garudalinux.org/iso/garuda/gnome/260819/garuda-gnome-linux-garuda-260819.iso.sha256"
+          },
+          {
+            "variant": "Cinnamon",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://iso.builds.garudalinux.org/iso/garuda/cinnamon/260819/garuda-cinnamon-linux-garuda-260819.iso"
+              }
+            ],
+            "torrent": "https://iso.builds.garudalinux.org/iso/garuda/cinnamon/260819/garuda-cinnamon-linux-garuda-260819.iso.torrent",
+            "checksumUrl": "https://iso.builds.garudalinux.org/iso/garuda/cinnamon/260819/garuda-cinnamon-linux-garuda-260819.iso.sha256"
+          },
+          {
+            "variant": "XFCE",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://iso.builds.garudalinux.org/iso/garuda/xfce/260819/garuda-xfce-linux-lts-260819.iso"
+              }
+            ],
+            "torrent": "https://iso.builds.garudalinux.org/iso/garuda/xfce/260819/garuda-xfce-linux-lts-260819.iso.torrent",
+            "checksumUrl": "https://iso.builds.garudalinux.org/iso/garuda/xfce/260819/garuda-xfce-linux-lts-260819.iso.sha256"
+          },
+          {
+            "variant": "Hyprland",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://iso.builds.garudalinux.org/iso/garuda/hyprland/260819/garuda-hyprland-linux-garuda-260819.iso"
+              }
+            ],
+            "torrent": "https://iso.builds.garudalinux.org/iso/garuda/hyprland/260819/garuda-hyprland-linux-garuda-260819.iso.torrent",
+            "checksumUrl": "https://iso.builds.garudalinux.org/iso/garuda/hyprland/260819/garuda-hyprland-linux-garuda-260819.iso.sha256"
+          },
+          {
+            "variant": "Sway",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://iso.builds.garudalinux.org/iso/garuda/sway/260819/garuda-sway-linux-garuda-260819.iso"
+              }
+            ],
+            "torrent": "https://iso.builds.garudalinux.org/iso/garuda/sway/260819/garuda-sway-linux-garuda-260819.iso.torrent",
+            "checksumUrl": "https://iso.builds.garudalinux.org/iso/garuda/sway/260819/garuda-sway-linux-garuda-260819.iso.sha256"
+          },
+          {
+            "variant": "i3",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://iso.builds.garudalinux.org/iso/garuda/i3/260819/garuda-i3-linux-garuda-260819.iso"
+              }
+            ],
+            "torrent": "https://iso.builds.garudalinux.org/iso/garuda/i3/260819/garuda-i3-linux-garuda-260819.iso.torrent",
+            "checksumUrl": "https://iso.builds.garudalinux.org/iso/garuda/i3/260819/garuda-i3-linux-garuda-260819.iso.sha256"
+          },
+          {
+            "variant": "Mokka",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://iso.builds.garudalinux.org/iso/garuda/mokka/260822/garuda-mokka-linux-garuda-260822.iso"
+              }
+            ],
+            "torrent": "https://iso.builds.garudalinux.org/iso/garuda/mokka/260822/garuda-mokka-linux-garuda-260822.iso.torrent",
+            "checksumUrl": "https://iso.builds.garudalinux.org/iso/garuda/mokka/260822/garuda-mokka-linux-garuda-260822.iso.sha256"
+          },
+          {
+            "variant": "KDE Lite",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://iso.builds.garudalinux.org/iso/garuda/kde-lite/260819/garuda-kde-lite-linux-garuda-260819.iso"
+              }
+            ],
+            "torrent": "https://iso.builds.garudalinux.org/iso/garuda/kde-lite/260819/garuda-kde-lite-linux-garuda-260819.iso.torrent",
+            "checksumUrl": "https://iso.builds.garudalinux.org/iso/garuda/kde-lite/260819/garuda-kde-lite-linux-garuda-260819.iso.sha256"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "kde-neon",
+    "name": "KDE neon",
+    "country": "全球",
+    "homepage": "https://neon.kde.org",
+    "description": "KDE 官方发行版：Ubuntu LTS 基础 + 最新版 KDE Plasma 桌面，滚动更新桌面组件。",
+    "releaseModel": "基础为 Ubuntu LTS，桌面持续滚动",
+    "rolling": true,
+    "tags": [
+      "desktop",
+      "rolling",
+      "developer"
+    ],
+    "logo": "/logos/kdeneon.svg",
+    "versions": [
+      {
+        "version": "Desktop (20260707)",
+        "lts": false,
+        "files": [
+          {
+            "variant": "Live 安装镜像",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://files.kde.org/neon/images/desktop/20260707-0147/neon-desktop-20260707-0147.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          }
+        ]
+      },
+      {
+        "version": "Dev（开发构建） (20260706)",
+        "lts": false,
+        "files": [
+          {
+            "variant": "Live 安装镜像",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://files.kde.org/neon/images/dev/20260706-1142/neon-dev-20260706-1142.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "kali-linux",
+    "name": "Kali Linux",
+    "country": "美国",
+    "homepage": "https://www.kali.org",
+    "description": "面向安全审计与渗透测试的专业发行版，预装数百种安全工具，基于 Debian。",
+    "releaseModel": "每年 3~4 个季度版本",
+    "tags": [
+      "security",
+      "advanced",
+      "desktop"
+    ],
+    "logo": "/logos/kali-linux.svg",
+    "versions": [
+      {
+        "version": "2026.2",
+        "lts": false,
+        "files": [
+          {
+            "variant": "Installer 默认版",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-amd64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-amd64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-amd64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-amd64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-amd64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.kali.org/kali-2026.2/kali-linux-2026.2-installer-amd64.iso"
+              }
+            ],
+            "torrent": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-amd64.iso.torrent",
+            "checksumUrl": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.2/SHA256SUMS"
+          },
+          {
+            "variant": "Installer 默认版",
+            "arch": "arm64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-arm64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-arm64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-arm64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-arm64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-arm64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.kali.org/kali-2026.2/kali-linux-2026.2-installer-arm64.iso"
+              }
+            ],
+            "torrent": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-arm64.iso.torrent",
+            "checksumUrl": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.2/SHA256SUMS"
+          },
+          {
+            "variant": "网络安装 (netinst)",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-netinst-amd64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-netinst-amd64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-netinst-amd64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-netinst-amd64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-netinst-amd64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.kali.org/kali-2026.2/kali-linux-2026.2-installer-netinst-amd64.iso"
+              }
+            ],
+            "torrent": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-netinst-amd64.iso.torrent",
+            "checksumUrl": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.2/SHA256SUMS"
+          },
+          {
+            "variant": "网络安装 (netinst)",
+            "arch": "arm64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-netinst-arm64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-netinst-arm64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-netinst-arm64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-netinst-arm64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-netinst-arm64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.kali.org/kali-2026.2/kali-linux-2026.2-installer-netinst-arm64.iso"
+              }
+            ],
+            "torrent": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-netinst-arm64.iso.torrent",
+            "checksumUrl": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.2/SHA256SUMS"
+          },
+          {
+            "variant": "Kali Purple（安全工具全家桶）",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-purple-amd64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-purple-amd64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-purple-amd64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-purple-amd64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-purple-amd64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.kali.org/kali-2026.2/kali-linux-2026.2-installer-purple-amd64.iso"
+              }
+            ],
+            "torrent": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-purple-amd64.iso.torrent",
+            "checksumUrl": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.2/SHA256SUMS"
+          }
+        ]
+      },
+      {
+        "version": "2026.1",
+        "lts": false,
+        "files": [
+          {
+            "variant": "Installer 默认版",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-amd64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-amd64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-amd64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-amd64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-amd64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.kali.org/kali-2026.1/kali-linux-2026.1-installer-amd64.iso"
+              }
+            ],
+            "torrent": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-amd64.iso.torrent",
+            "checksumUrl": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.1/SHA256SUMS"
+          },
+          {
+            "variant": "Installer 默认版",
+            "arch": "arm64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-arm64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-arm64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-arm64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-arm64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-arm64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.kali.org/kali-2026.1/kali-linux-2026.1-installer-arm64.iso"
+              }
+            ],
+            "torrent": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-arm64.iso.torrent",
+            "checksumUrl": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.1/SHA256SUMS"
+          },
+          {
+            "variant": "网络安装 (netinst)",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-netinst-amd64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-netinst-amd64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-netinst-amd64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-netinst-amd64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-netinst-amd64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.kali.org/kali-2026.1/kali-linux-2026.1-installer-netinst-amd64.iso"
+              }
+            ],
+            "torrent": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-netinst-amd64.iso.torrent",
+            "checksumUrl": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.1/SHA256SUMS"
+          },
+          {
+            "variant": "网络安装 (netinst)",
+            "arch": "arm64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-netinst-arm64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-netinst-arm64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-netinst-arm64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-netinst-arm64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-netinst-arm64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.kali.org/kali-2026.1/kali-linux-2026.1-installer-netinst-arm64.iso"
+              }
+            ],
+            "torrent": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-netinst-arm64.iso.torrent",
+            "checksumUrl": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.1/SHA256SUMS"
+          },
+          {
+            "variant": "Kali Purple（安全工具全家桶）",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-purple-amd64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-purple-amd64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-purple-amd64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-purple-amd64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-purple-amd64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.kali.org/kali-2026.1/kali-linux-2026.1-installer-purple-amd64.iso"
+              }
+            ],
+            "torrent": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.1/kali-linux-2026.1-installer-purple-amd64.iso.torrent",
+            "checksumUrl": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.1/SHA256SUMS"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "openkylin",
+    "name": "openKylin（开放麒麟）",
+    "country": "中国",
+    "homepage": "https://www.openkylin.top",
+    "description": "开放原子开源基金会孵化的开源桌面操作系统（UKUI 桌面），提供 x86/ARM/龙芯 LoongArch 等多架构镜像，面向中文桌面用户、开发者与国产化平台。",
+    "releaseModel": "不定期发布版本与 SP 服务包（当前 3.0 正式版 / 2.0 SP2 长期稳定版）",
+    "tags": [
+      "desktop",
+      "beginner",
+      "china"
+    ],
+    "logo": "/logos/openKylin.png",
+    "versions": [
+      {
+        "version": "3.0",
+        "lts": false,
+        "files": [
+          {
+            "variant": "Desktop",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方下载（自动就近）",
+                "url": "https://cdimage.openkylin.top/3.0/openKylin-Desktop-V3.0-20260905-x86_64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://www.openkylin.top/md5.html"
+          },
+          {
+            "variant": "Desktop",
+            "arch": "arm64",
+            "mirrors": [
+              {
+                "name": "官方下载（自动就近）",
+                "url": "https://cdimage.openkylin.top/3.0/openKylin-Desktop-V3.0-20260905-arm64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://www.openkylin.top/md5.html"
+          },
+          {
+            "variant": "Desktop",
+            "arch": "loong64",
+            "mirrors": [
+              {
+                "name": "官方下载（自动就近）",
+                "url": "https://cdimage.openkylin.top/3.0/openKylin-Desktop-V3.0-20260905-loong64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://www.openkylin.top/md5.html"
+          }
+        ]
+      },
+      {
+        "version": "2.0 SP2",
+        "lts": false,
+        "files": [
+          {
+            "variant": "Desktop",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方下载（自动就近）",
+                "url": "https://mirrors.163.com/openkylin-cd/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-x86_64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://www.openkylin.top/md5.html"
+          },
+          {
+            "variant": "Desktop",
+            "arch": "loong64",
+            "mirrors": [
+              {
+                "name": "官方下载（自动就近）",
+                "url": "https://mirrors.163.com/openkylin-cd/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-loong64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://www.openkylin.top/md5.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "vanilla-os",
+    "name": "Vanilla OS",
+    "country": "意大利",
+    "homepage": "https://vanillaos.org",
+    "description": "不可变（immutable）桌面发行版，基于 Debian，采用 A/B 原子更新与 Android 式 OTA 体验。",
+    "releaseModel": "不定期发布",
+    "tags": [
+      "desktop",
+      "immutable",
+      "developer"
+    ],
+    "logo": "/logos/vanilla.svg",
+    "versions": [
+      {
+        "version": "3.0",
+        "lts": false,
+        "files": [
+          {
+            "variant": "安装镜像",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "GitHub Releases（官方）",
+                "url": "https://github.com/Vanilla-OS/live-iso/releases/download/3.0/Vanilla-OS-3-stable-amd64.20260828.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://github.com/Vanilla-OS/live-iso/releases/download/3.0/Vanilla-OS-3-stable-amd64.20260828.sha256.txt"
+          },
+          {
+            "variant": "安装镜像",
+            "arch": "arm64",
+            "mirrors": [
+              {
+                "name": "GitHub Releases（官方）",
+                "url": "https://github.com/Vanilla-OS/live-iso/releases/download/3.0/Vanilla-OS-3-stable-arm64.20260828.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://github.com/Vanilla-OS/live-iso/releases/download/3.0/Vanilla-OS-3-stable-arm64.20260828.sha256.txt"
+          }
+        ]
+      },
+      {
+        "version": "22.10-r8",
+        "lts": false,
+        "files": [
+          {
+            "variant": "安装镜像",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "GitHub Releases（官方）",
+                "url": "https://github.com/Vanilla-OS/live-iso/releases/download/22.10-r8/VanillaOS-22.10-all.20230226.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://github.com/Vanilla-OS/live-iso/releases/download/22.10-r8/VanillaOS-22.10-all.20230226.sha256.txt"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "solus",
+    "name": "Solus",
+    "country": "全球",
+    "homepage": "https://getsol.us",
+    "description": "独立构建的桌面发行版，Budgie 桌面的发源地，追求开箱即用的桌面体验。",
+    "releaseModel": "滚动更新",
+    "rolling": true,
+    "tags": [
+      "desktop",
+      "rolling",
+      "beginner"
+    ],
+    "logo": "/logos/solus.svg",
+    "versions": [
+      {
+        "version": "rolling（2026-04-18）",
+        "lts": false,
+        "files": [
+          {
+            "variant": "Budgie 桌面",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://downloads.getsol.us/isos/2026-04-18/Solus-Budgie-Release-2026-04-18.iso"
+              }
+            ],
+            "torrent": "https://downloads.getsol.us/torrents/Solus-Budgie-Release-2026-04-18.iso.torrent",
+            "checksumUrl": "https://downloads.getsol.us/isos/2026-04-18/Solus-Budgie-Release-2026-04-18.iso.sha256sum"
+          },
+          {
+            "variant": "GNOME 桌面",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://downloads.getsol.us/isos/2026-04-18/Solus-GNOME-Release-2026-04-18.iso"
+              }
+            ],
+            "torrent": "https://downloads.getsol.us/torrents/Solus-GNOME-Release-2026-04-18.iso.torrent",
+            "checksumUrl": "https://downloads.getsol.us/isos/2026-04-18/Solus-GNOME-Release-2026-04-18.iso.sha256sum"
+          },
+          {
+            "variant": "Plasma 桌面",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://downloads.getsol.us/isos/2026-04-18/Solus-Plasma-Release-2026-04-18.iso"
+              }
+            ],
+            "torrent": "https://downloads.getsol.us/torrents/Solus-Plasma-Release-2026-04-18.iso.torrent",
+            "checksumUrl": "https://downloads.getsol.us/isos/2026-04-18/Solus-Plasma-Release-2026-04-18.iso.sha256sum"
+          },
+          {
+            "variant": "Xfce 桌面",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://downloads.getsol.us/isos/2026-04-18/Solus-Xfce-Release-2026-04-18.iso"
+              }
+            ],
+            "torrent": "https://downloads.getsol.us/torrents/Solus-Xfce-Release-2026-04-18.iso.torrent",
+            "checksumUrl": "https://downloads.getsol.us/isos/2026-04-18/Solus-Xfce-Release-2026-04-18.iso.sha256sum"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "deepin",
+    "name": "deepin（深度）",
+    "country": "中国",
+    "homepage": "https://www.deepin.org",
+    "description": "国产桌面发行版，自研 DDE 桌面环境设计精美，对中文用户友好，支持多种国产 CPU 架构。",
+    "releaseModel": "不定期发布大版本",
+    "tags": [
+      "beginner",
+      "desktop",
+      "china"
+    ],
+    "logo": "/logos/deepin.svg",
+    "versions": [
+      {
+        "version": "25.2.0",
+        "lts": false,
+        "files": [
+          {
+            "variant": "社区版 Desktop",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/deepin-cd/releases/25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/releases/25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/deepin-cd/releases/25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/deepin-cd/releases/25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/deepin-cd/releases/25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.deepin.com/releases/25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/deepin-cd/releases/25.2.0/amd64/MD5SUMS"
+          },
+          {
+            "variant": "社区版 Desktop",
+            "arch": "arm64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/deepin-cd/releases/25.2.0/arm64/deepin-desktop-community-25.2.0-arm64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/releases/25.2.0/arm64/deepin-desktop-community-25.2.0-arm64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/deepin-cd/releases/25.2.0/arm64/deepin-desktop-community-25.2.0-arm64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/deepin-cd/releases/25.2.0/arm64/deepin-desktop-community-25.2.0-arm64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/deepin-cd/releases/25.2.0/arm64/deepin-desktop-community-25.2.0-arm64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.deepin.com/releases/25.2.0/arm64/deepin-desktop-community-25.2.0-arm64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/deepin-cd/releases/25.2.0/arm64/MD5SUMS"
+          },
+          {
+            "variant": "社区版 Desktop",
+            "arch": "loong64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/deepin-cd/releases/25.2.0/loong64/deepin-desktop-community-25.2.0-loong64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/releases/25.2.0/loong64/deepin-desktop-community-25.2.0-loong64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/deepin-cd/releases/25.2.0/loong64/deepin-desktop-community-25.2.0-loong64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/deepin-cd/releases/25.2.0/loong64/deepin-desktop-community-25.2.0-loong64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/deepin-cd/releases/25.2.0/loong64/deepin-desktop-community-25.2.0-loong64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.deepin.com/releases/25.2.0/loong64/deepin-desktop-community-25.2.0-loong64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/deepin-cd/releases/25.2.0/loong64/MD5SUMS"
+          },
+          {
+            "variant": "社区版 Desktop",
+            "arch": "riscv64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/deepin-cd/releases/25.2.0/riscv64/deepin-desktop-community-25.2.0-riscv64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/releases/25.2.0/riscv64/deepin-desktop-community-25.2.0-riscv64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/deepin-cd/releases/25.2.0/riscv64/deepin-desktop-community-25.2.0-riscv64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/deepin-cd/releases/25.2.0/riscv64/deepin-desktop-community-25.2.0-riscv64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/deepin-cd/releases/25.2.0/riscv64/deepin-desktop-community-25.2.0-riscv64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.deepin.com/releases/25.2.0/riscv64/deepin-desktop-community-25.2.0-riscv64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/deepin-cd/releases/25.2.0/riscv64/MD5SUMS"
+          }
+        ]
+      },
+      {
+        "version": "23.1",
+        "lts": false,
+        "files": [
+          {
+            "variant": "社区版 Desktop",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/deepin-cd/releases/23.1/amd64/deepin-desktop-community-23.1-amd64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/releases/23.1/amd64/deepin-desktop-community-23.1-amd64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/deepin-cd/releases/23.1/amd64/deepin-desktop-community-23.1-amd64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/deepin-cd/releases/23.1/amd64/deepin-desktop-community-23.1-amd64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/deepin-cd/releases/23.1/amd64/deepin-desktop-community-23.1-amd64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.deepin.com/releases/23.1/amd64/deepin-desktop-community-23.1-amd64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/deepin-cd/releases/23.1/amd64/MD5SUMS"
+          },
+          {
+            "variant": "社区版 Desktop",
+            "arch": "arm64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/deepin-cd/releases/23.1/arm64/deepin-desktop-community-23.1-arm64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/releases/23.1/arm64/deepin-desktop-community-23.1-arm64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/deepin-cd/releases/23.1/arm64/deepin-desktop-community-23.1-arm64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/deepin-cd/releases/23.1/arm64/deepin-desktop-community-23.1-arm64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/deepin-cd/releases/23.1/arm64/deepin-desktop-community-23.1-arm64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.deepin.com/releases/23.1/arm64/deepin-desktop-community-23.1-arm64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/deepin-cd/releases/23.1/arm64/MD5SUMS"
+          },
+          {
+            "variant": "社区版 Desktop",
+            "arch": "loongarch64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/deepin-cd/releases/23.1/loongarch64/deepin-desktop-community-23.1-loong64.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/releases/23.1/loongarch64/deepin-desktop-community-23.1-loong64.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/deepin-cd/releases/23.1/loongarch64/deepin-desktop-community-23.1-loong64.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/deepin-cd/releases/23.1/loongarch64/deepin-desktop-community-23.1-loong64.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/deepin-cd/releases/23.1/loongarch64/deepin-desktop-community-23.1-loong64.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.deepin.com/releases/23.1/loongarch64/deepin-desktop-community-23.1-loong64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/deepin-cd/releases/23.1/loongarch64/MD5SUMS"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "tuxedo-os",
+    "name": "TUXEDO OS",
+    "country": "德国",
+    "homepage": "https://os.tuxedocomputers.com/",
+    "description": "由 TUXEDO Computers 维护的 Ubuntu 基座 + 最新 KDE Plasma 桌面发行版，预装驱动与电源管理优化到位，桌面打磨精致。",
+    "releaseModel": "滚动更新（基于 Ubuntu）",
+    "tags": [
+      "desktop",
+      "developer"
+    ],
+    "versions": [
+      {
+        "version": "rolling（2026.08.03）",
+        "lts": false,
+        "files": [
+          {
+            "variant": "KDE Plasma 桌面版",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://os.tuxedocomputers.com/TUXEDO-OS-202608031247.iso"
+              }
+            ],
+            "torrent": "https://os.tuxedocomputers.com/TUXEDO-OS-202608031247.iso.torrent",
+            "checksumUrl": null
+          }
+        ]
+      }
+    ],
+    "logo": "/logos/tuxedo.svg"
+  },
+  {
+    "slug": "linuxfx",
+    "name": "Linuxfx（Winux 11）",
+    "country": "全球",
+    "homepage": "https://www.linuxfx.org/",
+    "description": "Windows 风格桌面发行版，界面与交互高度贴近 Windows，主打让老用户与家庭用户平滑迁移（现品牌 Winux 11）。",
+    "releaseModel": "基于 Ubuntu LTS，版本化发布",
+    "tags": [
+      "desktop",
+      "beginner"
+    ],
+    "versions": [
+      {
+        "version": "11（26.08）",
+        "lts": false,
+        "files": [
+          {
+            "variant": "Windows 风格桌面版",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源（SourceForge）",
+                "url": "https://downloads.sourceforge.net/project/windows-linux/winux-11.26.08-noble-lts.iso"
+              },
+              {
+                "name": "官方下载页",
+                "url": "https://www.winux.is/download"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          }
+        ]
+      }
+    ],
+    "logo": "/logos/winux.png"
+  },
+  {
+    "slug": "bazzite",
+    "name": "Bazzite",
+    "country": "全球",
+    "homepage": "https://bazzite.gg/",
+    "description": "Fedora Atomic 基座的不可变游戏桌面系统，面向台式机、掌机与客厅 PC，开箱预置 Steam/Proton 游戏环境。",
+    "releaseModel": "滚动更新（原子更新/不可变）",
+    "rolling": false,
+    "tags": [
+      "desktop",
+      "gaming",
+      "developer",
+      "immutable"
+    ],
+    "versions": [
+      {
+        "version": "rolling",
+        "lts": false,
+        "files": [
+          {
+            "variant": "安装镜像（官网获取）",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方下载中心",
+                "url": "https://bazzite.gg/"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          }
+        ]
+      }
+    ],
+    "logo": "/logos/bazzite.svg"
+  }
+]

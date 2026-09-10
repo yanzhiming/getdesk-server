@@ -24,10 +24,6 @@
             "arch": "x86_64",
             "mirrors": [
               {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/cachyos/ISO/desktop/260809/cachyos-desktop-linux-260809.iso"
-              },
-              {
                 "name": "南京大学镜像",
                 "url": "https://mirror.nju.edu.cn/cachyos/ISO/desktop/260809/cachyos-desktop-linux-260809.iso"
               },
@@ -43,10 +39,6 @@
             "variant": "Handheld（掌机版）",
             "arch": "x86_64",
             "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/cachyos/ISO/handheld/260628/cachyos-handheld-linux-260628.iso"
-              },
               {
                 "name": "南京大学镜像",
                 "url": "https://mirror.nju.edu.cn/cachyos/ISO/handheld/260628/cachyos-handheld-linux-260628.iso"
@@ -2734,10 +2726,10 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://sgp1.dl.elementary.io/download/MTc4OTA0NTU0NQ==/elementaryos-8.1-stable-arm64.20260219.iso"
+                "url": "https://sgp1.dl.elementary.io/download/MTc4OTA0NjA1MQ==/elementaryos-8.1-stable-arm64.20260219.iso"
               }
             ],
-            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Fashrise.com%3A443%2Fphoenix%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&ws=http%3A%2F%2Fsgp1.dl.elementary.io%2Fdownload%2FMTc4OTA0NTU0NQ%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso",
+            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Fashrise.com%3A443%2Fphoenix%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&ws=http%3A%2F%2Fsgp1.dl.elementary.io%2Fdownload%2FMTc4OTA0NjA1MQ%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso",
             "checksumUrl": null
           },
           {
@@ -2746,10 +2738,10 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://sgp1.dl.elementary.io/download/MTc4OTA0NTU0NQ==/elementaryos-8.1-stable-amd64.20260219.iso"
+                "url": "https://sgp1.dl.elementary.io/download/MTc4OTA0NjA1MQ==/elementaryos-8.1-stable-amd64.20260219.iso"
               }
             ],
-            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Fashrise.com%3A443%2Fphoenix%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&ws=http%3A%2F%2Fsgp1.dl.elementary.io%2Fdownload%2FMTc4OTA0NTU0NQ%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso",
+            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Fashrise.com%3A443%2Fphoenix%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&ws=http%3A%2F%2Fsgp1.dl.elementary.io%2Fdownload%2FMTc4OTA0NjA1MQ%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso",
             "checksumUrl": null
           }
         ]
@@ -3362,23 +3354,11 @@
         "files": [
           {
             "variant": "Desktop",
-            "arch": "x86_64",
-            "mirrors": [
-              {
-                "name": "官方下载（自动就近）",
-                "url": "https://mirrors.dotsrc.org/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-x86_64.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://www.openkylin.top/md5.html"
-          },
-          {
-            "variant": "Desktop",
             "arch": "arm64",
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirrors.dotsrc.org/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-arm64.iso"
+                "url": "https://mirrors.163.com/openkylin-cd/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-arm64.iso"
               }
             ],
             "torrent": null,
@@ -3390,7 +3370,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirrors.163.com/openkylin-cd/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-loong64.iso"
+                "url": "https://mirrors.dotsrc.org/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-loong64.iso"
               }
             ],
             "torrent": null,

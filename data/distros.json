@@ -4042,63 +4042,27 @@
     "logo": "/logos/NomadBSD.webp"
   },
   {
-    "slug": "openharmony",
-    "name": "OpenHarmony（开源鸿蒙）",
+    "slug": "kaihongos",
+    "name": "深开鸿 KaihongOS",
     "country": "中国",
-    "homepage": "https://www.openharmony.cn/",
-    "description": "开放原子开源基金会孵化的开源操作系统，此处提供标准系统镜像（DAYU200 / DAYU600 开发板）与 SDK。",
-    "releaseModel": "LTS 与版本化发布并行",
+    "homepage": "https://developer.kaihong.com/",
+    "description": "深开鸿基于 OpenHarmony 打造的桌面操作系统，提供 x86 PC 与 ARM 笔记本（BotBook）桌面镜像；下载需在开鸿开发服务平台登录获取。",
+    "releaseModel": "试用版随版本迭代发布",
     "tags": [
-      "developer",
+      "desktop",
       "china"
     ],
     "versions": [
       {
-        "version": "7.0-Release",
+        "version": "5.0.2.56（2026/09/08 更新）",
         "lts": false,
         "files": [
           {
-            "variant": "标准系统镜像（DAYU200 开发板）",
-            "arch": "arm32",
-            "mirrors": [
-              {
-                "name": "华为云开源镜像（官方）",
-                "url": "https://repo.huaweicloud.com/openharmony/os/7.0-Release/dayu200_standard_arm32_rom_20260829.tar.gz"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://repo.huaweicloud.com/openharmony/os/7.0-Release/dayu200_standard_arm32_rom_20260829.tar.gz.sha256"
-          },
-          {
-            "variant": "标准系统镜像（DAYU600 开发板）",
-            "arch": "arm32",
-            "mirrors": [
-              {
-                "name": "华为云开源镜像（官方）",
-                "url": "https://repo.huaweicloud.com/openharmony/os/7.0-Release/dayu600_standard_arm32_rom_20260829.tar.gz"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://repo.huaweicloud.com/openharmony/os/7.0-Release/dayu600_standard_arm32_rom_20260829.tar.gz.sha256"
-          },
-          {
-            "variant": "SDK（Windows/Linux）",
+            "variant": "桌面版（x86）5.0 试用版安装镜像包（4.02GB）",
             "arch": "x86_64",
             "mirrors": [
               {
-                "name": "华为云开源镜像（官方）",
-                "url": "https://repo.huaweicloud.com/openharmony/os/7.0-Release/ohos-sdk-windows_linux-public_20260829.tar.gz"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://repo.huaweicloud.com/openharmony/os/7.0-Release/ohos-sdk-windows_linux-public_20260829.tar.gz.sha256"
-          },
-          {
-            "variant": "开鸿 KaihongOS（官网下载页）",
-            "arch": "x86_64",
-            "mirrors": [
-              {
-                "name": "开鸿开发服务平台",
+                "name": "开鸿开发服务平台（登录后下载）",
                 "url": "https://developer.kaihong.com/freedownload"
               }
             ],
@@ -4108,44 +4072,38 @@
         ]
       },
       {
-        "version": "6.1-LTS",
-        "lts": true,
+        "version": "5.0.2.25（2026/06/03 更新）",
+        "lts": false,
         "files": [
           {
-            "variant": "标准系统镜像（DAYU200 开发板）",
-            "arch": "arm32",
-            "mirrors": [
-              {
-                "name": "华为云开源镜像（官方）",
-                "url": "https://repo.huaweicloud.com/openharmony/os/6.1-LTS/dayu200_standard_arm32_rom.tar.gz"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://repo.huaweicloud.com/openharmony/os/6.1-LTS/dayu200_standard_arm32_rom.tar.gz.sha256"
-          },
-          {
-            "variant": "标准系统镜像（DAYU600 开发板）",
-            "arch": "arm32",
-            "mirrors": [
-              {
-                "name": "华为云开源镜像（官方）",
-                "url": "https://repo.huaweicloud.com/openharmony/os/6.1-LTS/dayu600_standard_arm32_rom.tar.gz"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://repo.huaweicloud.com/openharmony/os/6.1-LTS/dayu600_standard_arm32_rom.tar.gz.sha256"
-          },
-          {
-            "variant": "SDK（Windows/Linux）",
+            "variant": "桌面版（x86）5.0 试用版 QEMU 镜像包（1.77GB）",
             "arch": "x86_64",
             "mirrors": [
               {
-                "name": "华为云开源镜像（官方）",
-                "url": "https://repo.huaweicloud.com/openharmony/os/6.1-LTS/ohos-sdk-windows_linux-public.tar.gz"
+                "name": "开鸿开发服务平台（登录后下载）",
+                "url": "https://developer.kaihong.com/freedownload"
               }
             ],
             "torrent": null,
-            "checksumUrl": "https://repo.huaweicloud.com/openharmony/os/6.1-LTS/ohos-sdk-windows_linux-public.tar.gz.sha256"
+            "checksumUrl": null
+          }
+        ]
+      },
+      {
+        "version": "5.0.1（ARM · BotBook）",
+        "lts": false,
+        "files": [
+          {
+            "variant": "桌面版镜像包（RK3588 · 1.8G）",
+            "arch": "arm64",
+            "mirrors": [
+              {
+                "name": "开鸿开发服务平台（登录后下载）",
+                "url": "https://developer.kaihong.com/freedownload"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
           }
         ]
       }

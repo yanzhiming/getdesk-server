@@ -35,7 +35,6 @@ import tuxedoOs from './tuxedo-os.js';
 import linuxfx from './linuxfx.js';
 import ghostbsd from './ghostbsd.js';
 import nomadbsd from './nomadbsd.js';
-import openharmony from './openharmony.js';
 
 const ADAPTERS = {
   ubuntu,
@@ -69,10 +68,10 @@ const ADAPTERS = {
   endeavouros,
   'tuxedo-os': tuxedoOs,
   linuxfx,
-  // BSD 桌面发行版与 OpenHarmony
+  // BSD 桌面发行版与深开鸿
   ghostbsd,
   nomadbsd,
-  openharmony,
+  // kaihongos（深开鸿 KaihongOS）：下载页为登录态 SPA 无稳定接口，版本人工维护于数据文件
   // Clear Linux OS：官网 clearlinux.org 与 CDN download.clearlinux.org 国内不可达，
   // 无可用抓取源，保留 JSON 内官方下载页入口，暂不自动更新
 };

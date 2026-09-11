@@ -3604,7 +3604,7 @@
       }
     ],
     "specs": {
-      "packageManager": "APT (dpkg)",
+      "packageManager": "APT (dpkg) · Kaiming（开明）",
       "desktop": "UKUI",
       "cpu": "1.6 GHz 双核",
       "ram": "4 GB",

@@ -3994,7 +3994,7 @@
     "slug": "linuxfx",
     "name": "Winux 11",
     "country": "全球",
-    "homepage": "https://www.linuxfx.org/",
+    "homepage": "https://www.winux.is/",
     "description": "Windows 风格桌面发行版（原 Linuxfx），界面与交互高度贴近 Windows，主打让老用户与家庭用户平滑迁移。",
     "releaseModel": "基于 Ubuntu LTS，版本化发布",
     "tags": [

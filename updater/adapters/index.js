@@ -37,6 +37,8 @@ import ghostbsd from './ghostbsd.js';
 import nomadbsd from './nomadbsd.js';
 import reactos from './reactos.js';
 import haiku from './haiku.js';
+import voidLinux from './void-linux.js';
+import salix from './salix.js';
 
 const ADAPTERS = {
   ubuntu,
@@ -79,6 +81,8 @@ const ADAPTERS = {
   reactos,
   reactos,
   haiku,
+  'void-linux': voidLinux,
+  salix,
 };
 
 export default ADAPTERS;

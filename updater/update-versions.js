@@ -25,7 +25,19 @@ export async function runUpdate() {
     try {
       const versions = await adapter();
       if (versions?.length && versions.some((v) => v.files.length)) {
+        // 版本级 specs 属于人工维护内容，适配器不产出；替换前先记录下来，
+        // 之后按“版本号相同优先、否则按原索引回填”，避免每日更新把它们冲掉
+        const prevVersions = d.versions ?? [];
+        const prevSpecsByVersion = new Map(
+          prevVersions.filter((v) => v.specs).map((v) => [v.version, v.specs])
+        );
+        const prevSpecsByIndex = prevVersions.filter((v) => v.specs).map((v) => v.specs);
         d.versions = versions.map(({ released, eol, codename, ...v }) => v);
+        d.versions.forEach((v, i) => {
+          if (v.specs) return;
+          const specs = prevSpecsByVersion.get(v.version) ?? prevSpecsByIndex[i];
+          if (specs) v.specs = specs;
+        });
         console.log(`✓ ${d.slug}: ${versions.map((v) => `${v.version}(${v.files.length} 文件)`).join(', ')}`);
       } else {
         console.warn(`⚠ ${d.slug}: 未发现文件，保留原数据`);

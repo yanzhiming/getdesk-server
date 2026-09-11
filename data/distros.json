@@ -4339,5 +4339,231 @@
       "disk": "64 GB",
       "base": "OpenHarmony"
     }
+  },
+  {
+    "slug": "reactos",
+    "name": "ReactOS",
+    "country": "全球",
+    "homepage": "https://reactos.org",
+    "description": "开源实现的 Windows NT 兼容操作系统（非 Linux）：目标是让 Windows 驱动与软件可直接运行，界面与操作接近 Windows，目前仍处开发/测试阶段，适合体验、怀旧与兼容性测试。",
+    "releaseModel": "0.4.x 系列，约每年一个大版本",
+    "tags": [
+      "desktop",
+      "advanced"
+    ],
+    "versions": [
+      {
+        "version": "0.4.16",
+        "lts": false,
+        "files": [
+          {
+            "variant": "安装镜像压缩包（含 ISO）",
+            "arch": "x86",
+            "mirrors": [
+              {
+                "name": "官方源（GitHub Releases）",
+                "url": "https://github.com/reactos/reactos/releases/download/0.4.16-release/ReactOS-0.4.16-i386.zip"
+              },
+              {
+                "name": "官方镜像（SourceForge）",
+                "url": "https://sourceforge.net/projects/reactos/files/ReactOS/"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          }
+        ]
+      },
+      {
+        "version": "0.4.15",
+        "lts": false,
+        "files": [
+          {
+            "variant": "BootCD（安装镜像）",
+            "arch": "x86",
+            "mirrors": [
+              {
+                "name": "官方源（GitHub Releases）",
+                "url": "https://github.com/reactos/reactos/releases/download/0.4.15-release/ReactOS-0.4.15-release-1-gdbb43bbaeb2-x86-iso.zip"
+              },
+              {
+                "name": "官方镜像（SourceForge）",
+                "url": "https://sourceforge.net/projects/reactos/files/ReactOS/"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          },
+          {
+            "variant": "LiveCD（免安装体验）",
+            "arch": "x86",
+            "mirrors": [
+              {
+                "name": "官方源（GitHub Releases）",
+                "url": "https://github.com/reactos/reactos/releases/download/0.4.15-release/ReactOS-0.4.15-release-1-gdbb43bbaeb2-x86-live.zip"
+              },
+              {
+                "name": "官方镜像（SourceForge）",
+                "url": "https://sourceforge.net/projects/reactos/files/ReactOS/"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          }
+        ]
+      }
+    ],
+    "logo": "/logos/reactos.png",
+    "specs": {
+      "packageManager": "RAPPS（应用管理器）",
+      "desktop": "Windows 风格桌面（自有 Shell）",
+      "base": "独立实现（Windows NT 兼容）",
+      "cpu": "x86（i586 及以上，32 位）",
+      "ram": "256 MB（建议 512 MB+）",
+      "disk": "1 GB"
+    }
+  },
+  {
+    "slug": "haiku",
+    "name": "Haiku",
+    "country": "全球",
+    "homepage": "https://www.haiku-os.org",
+    "description": "源自 BeOS 的开源桌面系统（非 Linux）：轻量、响应迅速，界面与 BeOS 一脉相承，拥有自研内核与包管理，适合怀旧体验与轻量桌面使用。",
+    "releaseModel": "R1 系列测试版（当前 r1beta6）",
+    "tags": [
+      "desktop",
+      "advanced"
+    ],
+    "versions": [
+      {
+        "version": "r1beta6",
+        "lts": false,
+        "files": [
+          {
+            "variant": "Anyboot（64 位）",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "哈尔滨工业大学镜像",
+                "url": "https://mirrors.hit.edu.cn/haiku/haiku/r1beta6/haiku-r1beta6-x86_64-anyboot.iso"
+              },
+              {
+                "name": "RIT（国际）",
+                "url": "https://mirrors.rit.edu/haiku/r1beta6/haiku-r1beta6-x86_64-anyboot.iso"
+              },
+              {
+                "name": "AARNet（国际）",
+                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta6/haiku-r1beta6-x86_64-anyboot.iso"
+              },
+              {
+                "name": "tnonline（国际）",
+                "url": "https://mirrors.tnonline.net/haiku/haiku-release/r1beta6/haiku-r1beta6-x86_64-anyboot.iso"
+              }
+            ],
+            "torrent": "https://mirrors.hit.edu.cn/haiku/r1beta6/haiku-r1beta6-x86_64.torrent",
+            "checksumUrl": "https://mirrors.hit.edu.cn/haiku/r1beta6/haiku-r1beta6-x86_64-anyboot.iso.sha256"
+          },
+          {
+            "variant": "Anyboot（32 位 gcc2h）",
+            "arch": "x86",
+            "mirrors": [
+              {
+                "name": "哈尔滨工业大学镜像",
+                "url": "https://mirrors.hit.edu.cn/haiku/haiku/r1beta6/haiku-r1beta6-x86_gcc2h-anyboot.iso"
+              },
+              {
+                "name": "OSUOSL（国际）",
+                "url": "https://ftp.osuosl.org/pub/haiku/r1beta6/haiku-r1beta6-x86_gcc2h-anyboot.iso"
+              },
+              {
+                "name": "RIT（国际）",
+                "url": "https://mirrors.rit.edu/haiku/r1beta6/haiku-r1beta6-x86_gcc2h-anyboot.iso"
+              },
+              {
+                "name": "AARNet（国际）",
+                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta6/haiku-r1beta6-x86_gcc2h-anyboot.iso"
+              },
+              {
+                "name": "tnonline（国际）",
+                "url": "https://mirrors.tnonline.net/haiku/haiku-release/r1beta6/haiku-r1beta6-x86_gcc2h-anyboot.iso"
+              }
+            ],
+            "torrent": "https://mirrors.hit.edu.cn/haiku/r1beta6/haiku-r1beta6-x86_gcc2h.torrent",
+            "checksumUrl": "https://mirrors.hit.edu.cn/haiku/r1beta6/haiku-r1beta6-x86_gcc2h-anyboot.iso.sha256"
+          }
+        ]
+      },
+      {
+        "version": "r1beta5",
+        "lts": false,
+        "files": [
+          {
+            "variant": "Anyboot（64 位）",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "哈尔滨工业大学镜像",
+                "url": "https://mirrors.hit.edu.cn/haiku/haiku/r1beta5/haiku-r1beta5-x86_64-anyboot.iso"
+              },
+              {
+                "name": "OSUOSL（国际）",
+                "url": "https://ftp.osuosl.org/pub/haiku/r1beta5/haiku-r1beta5-x86_64-anyboot.iso"
+              },
+              {
+                "name": "RIT（国际）",
+                "url": "https://mirrors.rit.edu/haiku/r1beta5/haiku-r1beta5-x86_64-anyboot.iso"
+              },
+              {
+                "name": "AARNet（国际）",
+                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta5/haiku-r1beta5-x86_64-anyboot.iso"
+              },
+              {
+                "name": "tnonline（国际）",
+                "url": "https://mirrors.tnonline.net/haiku/haiku-release/r1beta5/haiku-r1beta5-x86_64-anyboot.iso"
+              }
+            ],
+            "torrent": "https://mirrors.hit.edu.cn/haiku/r1beta5/haiku-r1beta5-x86_64.torrent",
+            "checksumUrl": "https://mirrors.hit.edu.cn/haiku/r1beta5/haiku-r1beta5-x86_64-anyboot.iso.sha256"
+          },
+          {
+            "variant": "Anyboot（32 位 gcc2h）",
+            "arch": "x86",
+            "mirrors": [
+              {
+                "name": "哈尔滨工业大学镜像",
+                "url": "https://mirrors.hit.edu.cn/haiku/haiku/r1beta5/haiku-r1beta5-x86_gcc2h-anyboot.iso"
+              },
+              {
+                "name": "OSUOSL（国际）",
+                "url": "https://ftp.osuosl.org/pub/haiku/r1beta5/haiku-r1beta5-x86_gcc2h-anyboot.iso"
+              },
+              {
+                "name": "RIT（国际）",
+                "url": "https://mirrors.rit.edu/haiku/r1beta5/haiku-r1beta5-x86_gcc2h-anyboot.iso"
+              },
+              {
+                "name": "AARNet（国际）",
+                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta5/haiku-r1beta5-x86_gcc2h-anyboot.iso"
+              },
+              {
+                "name": "tnonline（国际）",
+                "url": "https://mirrors.tnonline.net/haiku/haiku-release/r1beta5/haiku-r1beta5-x86_gcc2h-anyboot.iso"
+              }
+            ],
+            "torrent": "https://mirrors.hit.edu.cn/haiku/r1beta5/haiku-r1beta5-x86_gcc2h.torrent",
+            "checksumUrl": "https://mirrors.hit.edu.cn/haiku/r1beta5/haiku-r1beta5-x86_gcc2h-anyboot.iso.sha256"
+          }
+        ]
+      }
+    ],
+    "logo": "/logos/Haiku.svg",
+    "specs": {
+      "packageManager": "HaikuDepot · pkgman",
+      "desktop": "Haiku 桌面（Tracker / Deskbar）",
+      "base": "独立实现（BeOS 兼容）",
+      "cpu": "x86_64 或 x86（gcc2h）",
+      "ram": "2 GB（建议 4 GB+）",
+      "disk": "12 GB"
+    }
   }
 ]

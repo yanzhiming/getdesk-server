@@ -53,7 +53,14 @@
           }
         ]
       }
-    ]
+    ],
+    "specs": {
+      "packageManager": "Pacman",
+      "desktop": "KDE Plasma",
+      "cpu": "2 GHz 双核",
+      "ram": "4 GB",
+      "disk": "20 GB"
+    }
   },
   {
     "slug": "linux-mint",
@@ -320,7 +327,14 @@
           }
         ]
       }
-    ]
+    ],
+    "specs": {
+      "packageManager": "APT (dpkg)",
+      "desktop": "Cinnamon",
+      "cpu": "1.5 GHz 双核",
+      "ram": "2 GB（推荐 4 GB）",
+      "disk": "20 GB"
+    }
   },
   {
     "slug": "mx-linux",
@@ -405,7 +419,14 @@
           }
         ]
       }
-    ]
+    ],
+    "specs": {
+      "packageManager": "APT (dpkg)",
+      "desktop": "Xfce",
+      "cpu": "1.5 GHz 双核",
+      "ram": "2 GB",
+      "disk": "15 GB"
+    }
   },
   {
     "slug": "pop-os",
@@ -505,7 +526,14 @@
           }
         ]
       }
-    ]
+    ],
+    "specs": {
+      "packageManager": "APT · Flatpak",
+      "desktop": "COSMIC",
+      "cpu": "2 GHz 双核",
+      "ram": "4 GB",
+      "disk": "20 GB"
+    }
   },
   {
     "slug": "debian",
@@ -825,7 +853,14 @@
           }
         ]
       }
-    ]
+    ],
+    "specs": {
+      "packageManager": "APT (dpkg)",
+      "desktop": "GNOME",
+      "cpu": "2 GHz 双核",
+      "ram": "2 GB（推荐 4 GB）",
+      "disk": "20 GB"
+    }
   },
   {
     "slug": "zorin-os",
@@ -879,7 +914,14 @@
           }
         ]
       }
-    ]
+    ],
+    "specs": {
+      "packageManager": "APT (dpkg)",
+      "desktop": "Zorin（GNOME 定制）",
+      "cpu": "1.5 GHz 双核",
+      "ram": "2 GB（推荐 4 GB）",
+      "disk": "40 GB"
+    }
   },
   {
     "slug": "fedora",
@@ -1547,7 +1589,14 @@
           }
         ]
       }
-    ]
+    ],
+    "specs": {
+      "packageManager": "DNF5 (RPM)",
+      "desktop": "GNOME",
+      "cpu": "2 GHz 双核",
+      "ram": "4 GB",
+      "disk": "20 GB"
+    }
   },
   {
     "slug": "endeavouros",
@@ -1594,7 +1643,14 @@
           }
         ]
       }
-    ]
+    ],
+    "specs": {
+      "packageManager": "Pacman",
+      "desktop": "自选（KDE/Xfce/GNOME 等）",
+      "cpu": "2 GHz 双核",
+      "ram": "2 GB（推荐 4 GB）",
+      "disk": "20 GB"
+    }
   },
   {
     "slug": "ubuntu",
@@ -2055,7 +2111,14 @@
           }
         ]
       }
-    ]
+    ],
+    "specs": {
+      "packageManager": "APT · Snap",
+      "desktop": "GNOME",
+      "cpu": "2 GHz 双核",
+      "ram": "4 GB",
+      "disk": "25 GB"
+    }
   },
   {
     "slug": "manjaro",
@@ -2144,7 +2207,14 @@
           }
         ]
       }
-    ]
+    ],
+    "specs": {
+      "packageManager": "Pamac · Pacman",
+      "desktop": "KDE / GNOME / Xfce",
+      "cpu": "1.5 GHz 双核",
+      "ram": "4 GB",
+      "disk": "30 GB"
+    }
   },
   {
     "slug": "omarchy",
@@ -2179,7 +2249,14 @@
           }
         ]
       }
-    ]
+    ],
+    "specs": {
+      "packageManager": "Pacman",
+      "desktop": "Hyprland（Wayland 平铺）",
+      "cpu": "2 GHz 双核",
+      "ram": "4 GB",
+      "disk": "20 GB"
+    }
   },
   {
     "slug": "opensuse",
@@ -2533,7 +2610,14 @@
           }
         ]
       }
-    ]
+    ],
+    "specs": {
+      "packageManager": "Zypper (RPM)",
+      "desktop": "自选（KDE/GNOME 等）",
+      "cpu": "2 GHz 双核",
+      "ram": "2 GB（推荐 4 GB）",
+      "disk": "15 GB"
+    }
   },
   {
     "slug": "arch-linux",
@@ -2600,7 +2684,14 @@
           }
         ]
       }
-    ]
+    ],
+    "specs": {
+      "packageManager": "Pacman",
+      "desktop": "自选（最小安装无桌面）",
+      "cpu": "2 GHz 双核",
+      "ram": "2 GB（推荐 4 GB）",
+      "disk": "20 GB"
+    }
   },
   {
     "slug": "nixos",
@@ -2701,7 +2792,14 @@
           }
         ]
       }
-    ]
+    ],
+    "specs": {
+      "packageManager": "Nix（声明式配置）",
+      "desktop": "自选（KDE/GNOME 等）",
+      "cpu": "2 GHz 双核",
+      "ram": "2 GB（推荐 4 GB）",
+      "disk": "25 GB"
+    }
   },
   {
     "slug": "elementary-os",
@@ -2746,7 +2844,14 @@
           }
         ]
       }
-    ]
+    ],
+    "specs": {
+      "packageManager": "APT · Flatpak",
+      "desktop": "Pantheon",
+      "cpu": "2 GHz 双核",
+      "ram": "4 GB",
+      "disk": "32 GB"
+    }
   },
   {
     "slug": "garuda",
@@ -2889,7 +2994,14 @@
           }
         ]
       }
-    ]
+    ],
+    "specs": {
+      "packageManager": "Pacman",
+      "desktop": "KDE Dr460nized",
+      "cpu": "2 GHz 四核",
+      "ram": "4 GB",
+      "disk": "30 GB"
+    }
   },
   {
     "slug": "kde-neon",
@@ -2942,7 +3054,14 @@
           }
         ]
       }
-    ]
+    ],
+    "specs": {
+      "packageManager": "APT (dpkg)",
+      "desktop": "KDE Plasma",
+      "cpu": "2 GHz 双核",
+      "ram": "4 GB",
+      "disk": "20 GB"
+    }
   },
   {
     "slug": "kali-linux",
@@ -3290,7 +3409,14 @@
           }
         ]
       }
-    ]
+    ],
+    "specs": {
+      "packageManager": "APT (dpkg)",
+      "desktop": "Xfce",
+      "cpu": "2 GHz 双核",
+      "ram": "2 GB（推荐 8 GB）",
+      "disk": "20 GB"
+    }
   },
   {
     "slug": "openkylin",
@@ -3378,7 +3504,14 @@
           }
         ]
       }
-    ]
+    ],
+    "specs": {
+      "packageManager": "APT (dpkg)",
+      "desktop": "UKUI",
+      "cpu": "1.6 GHz 双核",
+      "ram": "4 GB",
+      "disk": "40 GB"
+    }
   },
   {
     "slug": "vanilla-os",
@@ -3442,7 +3575,14 @@
           }
         ]
       }
-    ]
+    ],
+    "specs": {
+      "packageManager": "Apx（容器）· OSTree 原子更新",
+      "desktop": "GNOME",
+      "cpu": "2 GHz 双核",
+      "ram": "4 GB",
+      "disk": "50 GB"
+    }
   },
   {
     "slug": "solus",
@@ -3513,7 +3653,14 @@
           }
         ]
       }
-    ]
+    ],
+    "specs": {
+      "packageManager": "eopkg",
+      "desktop": "Budgie",
+      "cpu": "1.5 GHz 双核",
+      "ram": "4 GB",
+      "disk": "10 GB"
+    }
   },
   {
     "slug": "deepin",
@@ -3765,7 +3912,14 @@
           }
         ]
       }
-    ]
+    ],
+    "specs": {
+      "packageManager": "APT (dpkg)",
+      "desktop": "DDE 深度桌面",
+      "cpu": "2 GHz 双核",
+      "ram": "4 GB",
+      "disk": "64 GB"
+    }
   },
   {
     "slug": "tuxedo-os",
@@ -3798,7 +3952,14 @@
         ]
       }
     ],
-    "logo": "/logos/tuxedo.svg"
+    "logo": "/logos/tuxedo.svg",
+    "specs": {
+      "packageManager": "APT (dpkg)",
+      "desktop": "KDE Plasma",
+      "cpu": "2 GHz 双核",
+      "ram": "4 GB",
+      "disk": "20 GB"
+    }
   },
   {
     "slug": "linuxfx",
@@ -3835,7 +3996,14 @@
         ]
       }
     ],
-    "logo": "/logos/winux.png"
+    "logo": "/logos/winux.png",
+    "specs": {
+      "packageManager": "APT (dpkg)",
+      "desktop": "KDE Plasma（Win 风格）",
+      "cpu": "1.5 GHz 双核",
+      "ram": "4 GB",
+      "disk": "20 GB"
+    }
   },
   {
     "slug": "bazzite",
@@ -3871,7 +4039,14 @@
         ]
       }
     ],
-    "logo": "/logos/bazzite.svg"
+    "logo": "/logos/bazzite.svg",
+    "specs": {
+      "packageManager": "RPM-OSTree 原子更新",
+      "desktop": "KDE Plasma / GNOME",
+      "cpu": "2 GHz 双核",
+      "ram": "4 GB（推荐 8 GB）",
+      "disk": "25 GB"
+    }
   },
   {
     "slug": "ghostbsd",
@@ -3994,7 +4169,14 @@
         ]
       }
     ],
-    "logo": "/logos/ghostbsd.png"
+    "logo": "/logos/ghostbsd.png",
+    "specs": {
+      "packageManager": "PKG · Ports",
+      "desktop": "MATE / XFCE / Gershwin",
+      "cpu": "2 GHz 双核",
+      "ram": "4 GB",
+      "disk": "20 GB"
+    }
   },
   {
     "slug": "nomadbsd",
@@ -4039,7 +4221,14 @@
         ]
       }
     ],
-    "logo": "/logos/NomadBSD.webp"
+    "logo": "/logos/NomadBSD.webp",
+    "specs": {
+      "packageManager": "PKG · Ports",
+      "desktop": "XFCE",
+      "cpu": "2 GHz 双核",
+      "ram": "4 GB",
+      "disk": "8 GB U 盘"
+    }
   },
   {
     "slug": "kaihongos",
@@ -4108,6 +4297,13 @@
         ]
       }
     ],
-    "logo": "/logos/kaihong.svg"
+    "logo": "/logos/kaihong.svg",
+    "specs": {
+      "packageManager": "应用市场 · DevEco 工具链",
+      "desktop": "OpenHarmony 桌面",
+      "cpu": "x86 双核 / RK3588",
+      "ram": "8 GB",
+      "disk": "64 GB"
+    }
   }
 ]

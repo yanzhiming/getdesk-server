@@ -3992,10 +3992,10 @@
   },
   {
     "slug": "linuxfx",
-    "name": "Linuxfx（Winux 11）",
+    "name": "Winux 11",
     "country": "全球",
     "homepage": "https://www.linuxfx.org/",
-    "description": "Windows 风格桌面发行版，界面与交互高度贴近 Windows，主打让老用户与家庭用户平滑迁移（现品牌 Winux 11）。",
+    "description": "Windows 风格桌面发行版（原 Linuxfx），界面与交互高度贴近 Windows，主打让老用户与家庭用户平滑迁移。",
     "releaseModel": "基于 Ubuntu LTS，版本化发布",
     "tags": [
       "desktop",

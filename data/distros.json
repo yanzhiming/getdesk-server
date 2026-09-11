@@ -59,7 +59,8 @@
       "desktop": "KDE Plasma",
       "cpu": "2 GHz 双核",
       "ram": "4 GB",
-      "disk": "20 GB"
+      "disk": "20 GB",
+      "base": "Arch Linux"
     }
   },
   {
@@ -164,7 +165,10 @@
             "torrent": null,
             "checksumUrl": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/22.3/sha256sum.txt"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "Cinnamon / MATE / Xfce"
+        }
       },
       {
         "version": "22.2",
@@ -255,7 +259,10 @@
             "torrent": null,
             "checksumUrl": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/22.2/sha256sum.txt"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "Cinnamon / MATE / Xfce"
+        }
       },
       {
         "version": "LMDE 7",
@@ -290,7 +297,11 @@
             "torrent": null,
             "checksumUrl": "https://mirrors.ustc.edu.cn/linuxmint-cd/debian/sha256sum.txt"
           }
-        ]
+        ],
+        "specs": {
+          "base": "Debian",
+          "desktop": "Cinnamon"
+        }
       },
       {
         "version": "LMDE 6",
@@ -325,7 +336,11 @@
             "torrent": null,
             "checksumUrl": "https://mirrors.ustc.edu.cn/linuxmint-cd/debian/sha256sum.txt"
           }
-        ]
+        ],
+        "specs": {
+          "base": "Debian",
+          "desktop": "Cinnamon"
+        }
       }
     ],
     "specs": {
@@ -333,7 +348,8 @@
       "desktop": "Cinnamon",
       "cpu": "1.5 GHz 双核",
       "ram": "2 GB（推荐 4 GB）",
-      "disk": "20 GB"
+      "disk": "20 GB",
+      "base": "Ubuntu"
     }
   },
   {
@@ -417,7 +433,10 @@
             "torrent": null,
             "checksumUrl": "https://mirrors.sjtug.sjtu.edu.cn/mx-isos/MX/Final/Fluxbox/MX-25.2_fluxbox_x64.iso.sha256"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "Xfce / KDE Plasma"
+        }
       }
     ],
     "specs": {
@@ -425,7 +444,8 @@
       "desktop": "Xfce",
       "cpu": "1.5 GHz 双核",
       "ram": "2 GB",
-      "disk": "15 GB"
+      "disk": "15 GB",
+      "base": "Debian（antiX 组件）"
     }
   },
   {
@@ -532,7 +552,8 @@
       "desktop": "COSMIC",
       "cpu": "2 GHz 双核",
       "ram": "4 GB",
-      "disk": "20 GB"
+      "disk": "20 GB",
+      "base": "Ubuntu"
     }
   },
   {
@@ -809,7 +830,10 @@
             "torrent": null,
             "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/SHA256SUMS"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "GNOME / KDE Plasma / Xfce / Cinnamon / MATE"
+        }
       },
       {
         "version": "12.15",
@@ -920,7 +944,8 @@
       "desktop": "Zorin（GNOME 定制）",
       "cpu": "1.5 GHz 双核",
       "ram": "2 GB（推荐 4 GB）",
-      "disk": "40 GB"
+      "disk": "40 GB",
+      "base": "Ubuntu"
     }
   },
   {
@@ -1261,7 +1286,10 @@
             "torrent": null,
             "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/44/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-44-1.7-x86_64-CHECKSUM"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "Workstation（GNOME）/ KDE / 原子桌面可选"
+        }
       },
       {
         "version": "43",
@@ -1587,7 +1615,10 @@
             "torrent": null,
             "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/43/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-43-1.6-x86_64-CHECKSUM"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "Workstation（GNOME）/ KDE / 原子桌面可选"
+        }
       }
     ],
     "specs": {
@@ -1649,7 +1680,8 @@
       "desktop": "自选（KDE/Xfce/GNOME 等）",
       "cpu": "2 GHz 双核",
       "ram": "2 GB（推荐 4 GB）",
-      "disk": "20 GB"
+      "disk": "20 GB",
+      "base": "Arch Linux"
     }
   },
   {
@@ -1712,7 +1744,10 @@
             "torrent": "https://mirrors.ustc.edu.cn/ubuntu-releases/26.04.1/ubuntu-26.04.1-desktop-amd64.iso.torrent",
             "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-releases/26.04.1/SHA256SUMS"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "GNOME 4x"
+        }
       },
       {
         "version": "25.10",
@@ -1759,7 +1794,10 @@
             "torrent": "https://mirrors.ustc.edu.cn/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso.torrent",
             "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-releases/25.10/SHA256SUMS"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "GNOME 4x"
+        }
       },
       {
         "version": "26.04.1",
@@ -1794,7 +1832,10 @@
             "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/kubuntu/releases/26.04.1/release/kubuntu-26.04.1-desktop-amd64.iso.torrent",
             "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/kubuntu/releases/26.04.1/release/SHA256SUMS"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "KDE Plasma"
+        }
       },
       {
         "version": "26.04.1",
@@ -1829,7 +1870,10 @@
             "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/xubuntu/releases/26.04.1/release/xubuntu-26.04.1-desktop-amd64.iso.torrent",
             "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/xubuntu/releases/26.04.1/release/SHA256SUMS"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "Xfce"
+        }
       },
       {
         "version": "26.04.1",
@@ -1864,7 +1908,10 @@
             "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/lubuntu/releases/26.04.1/release/lubuntu-26.04.1-desktop-amd64.iso.torrent",
             "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/lubuntu/releases/26.04.1/release/SHA256SUMS"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "LXQt"
+        }
       },
       {
         "version": "26.04.1",
@@ -1899,7 +1946,10 @@
             "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntukylin/releases/26.04.1/release/ubuntukylin-26.04.1-desktop-amd64.iso.torrent",
             "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntukylin/releases/26.04.1/release/SHA256SUMS"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "UKUI"
+        }
       },
       {
         "version": "26.04.1",
@@ -1934,7 +1984,10 @@
             "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-budgie/releases/26.04.1/release/ubuntu-budgie-26.04.1-desktop-amd64.iso.torrent",
             "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-budgie/releases/26.04.1/release/SHA256SUMS"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "Budgie"
+        }
       },
       {
         "version": "25.10",
@@ -1969,7 +2022,10 @@
             "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/25.10/release/ubuntu-mate-25.10-desktop-amd64.iso.torrent",
             "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/25.10/release/SHA256SUMS"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "MATE"
+        }
       },
       {
         "version": "26.04.1",
@@ -2004,7 +2060,10 @@
             "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntustudio/releases/26.04.1/release/ubuntustudio-26.04.1-desktop-amd64.iso.torrent",
             "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntustudio/releases/26.04.1/release/SHA256SUMS"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "KDE Plasma"
+        }
       },
       {
         "version": "26.04.1",
@@ -2039,7 +2098,10 @@
             "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntucinnamon/releases/26.04.1/release/ubuntucinnamon-26.04.1-desktop-amd64.iso.torrent",
             "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntucinnamon/releases/26.04.1/release/SHA256SUMS"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "Cinnamon"
+        }
       },
       {
         "version": "26.04",
@@ -2074,7 +2136,10 @@
             "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-unity/releases/26.04/release/ubuntu-unity-26.04-desktop-amd64.iso.torrent",
             "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-unity/releases/26.04/release/SHA256SUMS"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "Unity 7"
+        }
       },
       {
         "version": "26.04.1",
@@ -2109,7 +2174,10 @@
             "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/edubuntu/releases/26.04.1/release/edubuntu-26.04.1-desktop-amd64.iso.torrent",
             "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/edubuntu/releases/26.04.1/release/SHA256SUMS"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "GNOME（教育应用集）"
+        }
       }
     ],
     "specs": {
@@ -2175,7 +2243,10 @@
             "torrent": null,
             "checksumUrl": null
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "KDE Plasma / Xfce / GNOME"
+        }
       },
       {
         "version": "25.0.3",
@@ -2205,7 +2276,10 @@
             "torrent": null,
             "checksumUrl": null
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "Cinnamon / i3"
+        }
       }
     ],
     "specs": {
@@ -2213,7 +2287,8 @@
       "desktop": "KDE / GNOME / Xfce",
       "cpu": "1.5 GHz 双核",
       "ram": "4 GB",
-      "disk": "30 GB"
+      "disk": "30 GB",
+      "base": "Arch Linux"
     }
   },
   {
@@ -2255,7 +2330,8 @@
       "desktop": "Hyprland（Wayland 平铺）",
       "cpu": "2 GHz 双核",
       "ram": "4 GB",
-      "disk": "20 GB"
+      "disk": "20 GB",
+      "base": "Arch Linux"
     }
   },
   {
@@ -2406,7 +2482,10 @@
             "torrent": null,
             "checksumUrl": null
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "自选（KDE/GNOME 等）"
+        }
       },
       {
         "version": "16.0",
@@ -2541,7 +2620,10 @@
             "torrent": null,
             "checksumUrl": null
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "自选（KDE/GNOME 等）"
+        }
       },
       {
         "version": "Tumbleweed (rolling)",
@@ -2608,7 +2690,10 @@
             "torrent": null,
             "checksumUrl": "https://mirrors.ustc.edu.cn/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso.sha256"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "GNOME / KDE Plasma / Xfce"
+        }
       }
     ],
     "specs": {
@@ -2748,7 +2833,10 @@
             "torrent": null,
             "checksumUrl": "https://channels.nixos.org/nixos-26.05/latest-nixos-minimal-x86_64-linux.iso.sha256"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "GNOME"
+        }
       },
       {
         "version": "25.11",
@@ -2790,7 +2878,10 @@
             "torrent": null,
             "checksumUrl": "https://channels.nixos.org/nixos-25.11/latest-nixos-minimal-x86_64-linux.iso.sha256"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "GNOME"
+        }
       }
     ],
     "specs": {
@@ -2850,7 +2941,8 @@
       "desktop": "Pantheon",
       "cpu": "2 GHz 双核",
       "ram": "4 GB",
-      "disk": "32 GB"
+      "disk": "32 GB",
+      "base": "Ubuntu"
     }
   },
   {
@@ -2992,7 +3084,10 @@
             "torrent": "https://iso.builds.garudalinux.org/iso/garuda/kde-lite/260819/garuda-kde-lite-linux-garuda-260819.iso.torrent",
             "checksumUrl": "https://iso.builds.garudalinux.org/iso/garuda/kde-lite/260819/garuda-kde-lite-linux-garuda-260819.iso.sha256"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "KDE Plasma / Dr460nized（KDE） / GNOME / Cinnamon / Xfce 等"
+        }
       }
     ],
     "specs": {
@@ -3000,7 +3095,8 @@
       "desktop": "KDE Dr460nized",
       "cpu": "2 GHz 四核",
       "ram": "4 GB",
-      "disk": "30 GB"
+      "disk": "30 GB",
+      "base": "Arch Linux"
     }
   },
   {
@@ -3060,7 +3156,8 @@
       "desktop": "KDE Plasma",
       "cpu": "2 GHz 双核",
       "ram": "4 GB",
-      "disk": "20 GB"
+      "disk": "20 GB",
+      "base": "Ubuntu（LTS）"
     }
   },
   {
@@ -3415,7 +3512,8 @@
       "desktop": "Xfce",
       "cpu": "2 GHz 双核",
       "ram": "2 GB（推荐 8 GB）",
-      "disk": "20 GB"
+      "disk": "20 GB",
+      "base": "Debian"
     }
   },
   {
@@ -3581,7 +3679,8 @@
       "desktop": "GNOME",
       "cpu": "2 GHz 双核",
       "ram": "4 GB",
-      "disk": "50 GB"
+      "disk": "50 GB",
+      "base": "Ubuntu"
     }
   },
   {
@@ -3651,7 +3750,10 @@
             "torrent": "https://downloads.getsol.us/torrents/Solus-Xfce-Release-2026-04-18.iso.torrent",
             "checksumUrl": "https://downloads.getsol.us/isos/2026-04-18/Solus-Xfce-Release-2026-04-18.iso.sha256sum"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "Budgie / GNOME / KDE Plasma / Xfce"
+        }
       }
     ],
     "specs": {
@@ -3949,7 +4051,10 @@
             "torrent": "https://os.tuxedocomputers.com/TUXEDO-OS-202609101011.iso.torrent",
             "checksumUrl": null
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "KDE Plasma"
+        }
       }
     ],
     "logo": "/logos/tuxedo.svg",
@@ -3958,7 +4063,8 @@
       "desktop": "KDE Plasma",
       "cpu": "2 GHz 双核",
       "ram": "4 GB",
-      "disk": "20 GB"
+      "disk": "20 GB",
+      "base": "Ubuntu"
     }
   },
   {
@@ -4002,7 +4108,8 @@
       "desktop": "KDE Plasma（Win 风格）",
       "cpu": "1.5 GHz 双核",
       "ram": "4 GB",
-      "disk": "20 GB"
+      "disk": "20 GB",
+      "base": "Ubuntu"
     }
   },
   {
@@ -4045,7 +4152,8 @@
       "desktop": "KDE Plasma / GNOME",
       "cpu": "2 GHz 双核",
       "ram": "4 GB（推荐 8 GB）",
-      "disk": "25 GB"
+      "disk": "25 GB",
+      "base": "Fedora（Silverblue）"
     }
   },
   {
@@ -4112,7 +4220,10 @@
             "torrent": "https://download.ghostbsd.org/releases/amd64/26.1-R15.0p2/GhostBSD-26.1-R15.0p2-GERSHWIN.iso.torrent",
             "checksumUrl": "https://download.ghostbsd.org/releases/amd64/26.1-R15.0p2/GhostBSD-26.1-R15.0p2-GERSHWIN.iso.sha256"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "MATE / Xfce / Gershwin"
+        }
       },
       {
         "version": "25.02-R14.3p2",
@@ -4166,7 +4277,10 @@
             "torrent": "https://download.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2-GERSHWIN.iso.torrent",
             "checksumUrl": "https://download.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2-GERSHWIN.iso.sha256"
           }
-        ]
+        ],
+        "specs": {
+          "desktop": "MATE / Xfce / Gershwin"
+        }
       }
     ],
     "logo": "/logos/ghostbsd.png",
@@ -4175,7 +4289,8 @@
       "desktop": "MATE / XFCE / Gershwin",
       "cpu": "2 GHz 双核",
       "ram": "4 GB",
-      "disk": "20 GB"
+      "disk": "20 GB",
+      "base": "FreeBSD"
     }
   },
   {
@@ -4227,7 +4342,8 @@
       "desktop": "XFCE",
       "cpu": "2 GHz 双核",
       "ram": "4 GB",
-      "disk": "8 GB U 盘"
+      "disk": "8 GB U 盘",
+      "base": "FreeBSD"
     }
   },
   {
@@ -4303,7 +4419,8 @@
       "desktop": "OpenHarmony 桌面",
       "cpu": "x86 双核 / RK3588",
       "ram": "8 GB",
-      "disk": "64 GB"
+      "disk": "64 GB",
+      "base": "OpenHarmony"
     }
   }
 ]

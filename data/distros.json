@@ -2,6 +2,8 @@
   {
     "slug": "cachyos",
     "name": "CachyOS",
+    "rating": 4.3,
+    "ratingNote": "性能优化到位、AUR 生态全，适合愿意折腾的进阶用户",
     "country": "全球",
     "homepage": "https://cachyos.org",
     "description": "面向性能优化的 Arch 系桌面发行版，开箱即用 BORE 调度器等优化，提供桌面与掌机（Handheld）镜像。",
@@ -66,6 +68,8 @@
   {
     "slug": "linux-mint",
     "name": "Linux Mint",
+    "rating": 5,
+    "ratingNote": "开箱即用、中文友好，新手上手最省心",
     "country": "全球",
     "homepage": "https://linuxmint.com",
     "description": "最流行的 Ubuntu 系桌面发行版；另提供 LMDE（Debian Edition）版本，直接基于 Debian 稳定版。Cinnamon 桌面传统易用，适合 Windows 迁移用户。",
@@ -341,6 +345,8 @@
   {
     "slug": "mx-linux",
     "name": "MX Linux",
+    "rating": 4.6,
+    "ratingNote": "轻快稳定、工具贴心，老机器救星",
     "country": "全球",
     "homepage": "https://mxlinux.org",
     "description": "基于 Debian 稳定版的轻量桌面发行版，以 Xfce 为主、快速省资源，附带大量开箱即用的图形化配置工具，社区口碑极佳。",
@@ -434,6 +440,8 @@
   {
     "slug": "pop-os",
     "name": "Pop!_OS",
+    "rating": 4.6,
+    "ratingNote": "硬件适配好、开箱即用，System76 出品",
     "country": "美国",
     "homepage": "https://system76.com/pop/",
     "description": "System76 出品的开发者/创作者桌面发行版，基于 Ubuntu LTS，搭载自研 COSMIC 桌面；提供 Generic 与 NVIDIA 预装驱动两个镜像，另支持 ARM64（如 Star Labs/高通机型）。",
@@ -542,6 +550,8 @@
   {
     "slug": "debian",
     "name": "Debian GNU/Linux",
+    "rating": 4.8,
+    "ratingNote": "稳如磐石、生态最广，桌面与服务器通吃",
     "country": "全球",
     "homepage": "https://www.debian.org",
     "description": "最老牌的社区发行版，以稳定著称，是 Ubuntu 等众多发行版的上游。",
@@ -869,6 +879,8 @@
   {
     "slug": "zorin-os",
     "name": "Zorin OS",
+    "rating": 4.5,
+    "ratingNote": "界面高度类 Windows，迁移成本最低",
     "country": "爱尔兰",
     "homepage": "https://zorin.com/os/",
     "description": "面向 Windows 迁移用户的精美发行版，基于 Ubuntu LTS，界面布局可切换类 Windows/macOS 风格。",
@@ -931,6 +943,8 @@
   {
     "slug": "fedora",
     "name": "Fedora",
+    "rating": 4.7,
+    "ratingNote": "新技术跟进快、上游贡献多，开发者向",
     "country": "美国",
     "homepage": "https://fedoraproject.org",
     "description": "Red Hat 赞助的社区发行版，技术前沿，是 RHEL 的上游，桌面体验新颖。",
@@ -1606,6 +1620,8 @@
   {
     "slug": "endeavouros",
     "name": "EndeavourOS",
+    "rating": 4,
+    "ratingNote": "Arch 的易装版本，接近原味滚动更新",
     "country": "全球",
     "homepage": "https://endeavouros.com",
     "description": "基于 Arch 的新手友好发行版：在线安装器可选任意桌面，安装即用、社区活跃，兼顾滚动与易用。",
@@ -1661,6 +1677,8 @@
   {
     "slug": "ubuntu",
     "name": "Ubuntu",
+    "rating": 4.8,
+    "ratingNote": "文档教程最多、商业支持完善",
     "country": "UK",
     "homepage": "https://ubuntu.com",
     "description": "最流行的 Linux 桌面与服务器发行版，社区庞大、文档丰富，适合新手；另有官方风味版 Kubuntu（KDE）、Xubuntu（XFCE）、Lubuntu（LXQt）。",
@@ -2129,6 +2147,8 @@
   {
     "slug": "manjaro",
     "name": "Manjaro Linux",
+    "rating": 3.7,
+    "ratingNote": "Arch 系的易用分支，硬件检测省心",
     "country": "全球",
     "homepage": "https://manjaro.org",
     "description": "基于 Arch 的友好型滚动发行版，预装驱动与图形工具，开箱即用。",
@@ -2226,6 +2246,8 @@
   {
     "slug": "bazzite",
     "name": "Bazzite",
+    "rating": 4.3,
+    "ratingNote": "开箱即玩的游戏向系统，掌机体验佳",
     "country": "全球",
     "homepage": "https://bazzite.gg/",
     "description": "Fedora Atomic 基座的不可变游戏桌面系统，面向台式机、掌机与客厅 PC，开箱预置 Steam/Proton 游戏环境。",
@@ -2270,6 +2292,8 @@
   {
     "slug": "omarchy",
     "name": "Omarchy",
+    "rating": 3.4,
+    "ratingNote": "开箱即用的 Hyprland 配置，极客向",
     "country": "全球",
     "homepage": "https://omarchy.org",
     "description": "基于 Arch 的\"主厨精选\"式桌面发行版（DHH 出品）：极简开箱配置 + AI 智能体协助排障与定制，面向想要省心的桌面用户。",
@@ -2313,6 +2337,8 @@
   {
     "slug": "opensuse",
     "name": "openSUSE",
+    "rating": 4.3,
+    "ratingNote": "YaST 管理 + 快照回滚，企业级稳定",
     "country": "德国",
     "homepage": "https://www.opensuse.org",
     "description": "SUSE 系发行版：Leap 为与 SUSE Linux Enterprise 同源的稳定版；Tumbleweed 为经过 openQA 全量测试的滚动版。",
@@ -2674,6 +2700,8 @@
   {
     "slug": "nixos",
     "name": "NixOS",
+    "rating": 3.6,
+    "ratingNote": "声明式配置可复现，学习曲线陡峭",
     "country": "全球",
     "homepage": "https://nixos.org",
     "description": "声明式/可复现配置的 Linux 发行版：整个系统用 Nix 语言描述、可原子回滚，极受开发者和基础设施团队欢迎。",
@@ -2782,6 +2810,8 @@
   {
     "slug": "tuxedo-os",
     "name": "TUXEDO OS",
+    "rating": 4,
+    "ratingNote": "整机厂预调优，KDE 体验完整",
     "country": "德国",
     "homepage": "https://os.tuxedocomputers.com/",
     "description": "由 TUXEDO Computers 维护的 Ubuntu 基座 + 最新 KDE Plasma 桌面发行版，预装驱动与电源管理优化到位，桌面打磨精致。",
@@ -2823,6 +2853,8 @@
   {
     "slug": "void-linux",
     "name": "Void Linux",
+    "rating": 3.4,
+    "ratingNote": "runit 轻量自研，追求极简与可控",
     "country": "全球",
     "homepage": "https://voidlinux.org",
     "description": "独立自研的滚动发行版：使用 runit 初始化与 XBPS 包管理，提供 glibc / musl 两种 C 库、极简的安装体验，轻量高效，适合进阶桌面用户。",
@@ -3014,6 +3046,8 @@
   {
     "slug": "elementary-os",
     "name": "elementary OS",
+    "rating": 3.9,
+    "ratingNote": "设计精致、观感统一，追求美感首选",
     "country": "美国",
     "homepage": "https://elementary.io",
     "description": "以设计与易用著称的 macOS 风格发行版，基于 Ubuntu LTS，Pantheon 桌面精致美观。",
@@ -3067,6 +3101,8 @@
   {
     "slug": "garuda",
     "name": "Garuda Linux",
+    "rating": 3.6,
+    "ratingNote": "性能调优 + 华丽外观，配置较激进",
     "country": "印度",
     "homepage": "https://garudalinux.org",
     "description": "基于 Arch 的炫酷发行版，默认 Btrfs + ZRAM，提供 Dr460nized 游戏版等多种桌面。",
@@ -3221,6 +3257,8 @@
   {
     "slug": "kde-neon",
     "name": "KDE neon",
+    "rating": 3.9,
+    "ratingNote": "最纯粹的 Plasma 前沿版本",
     "country": "全球",
     "homepage": "https://neon.kde.org",
     "description": "KDE 官方发行版：Ubuntu LTS 基础 + 最新版 KDE Plasma 桌面，滚动更新桌面组件。",
@@ -3282,6 +3320,8 @@
   {
     "slug": "kali-linux",
     "name": "Kali Linux",
+    "rating": 3.4,
+    "ratingNote": "渗透测试专业向，不建议做日常主力",
     "country": "美国",
     "homepage": "https://www.kali.org",
     "description": "面向安全审计与渗透测试的专业发行版，预装数百种安全工具，基于 Debian。",
@@ -3638,6 +3678,8 @@
   {
     "slug": "openkylin",
     "name": "openKylin（开放麒麟）",
+    "rating": 3.5,
+    "ratingNote": "国产自主，政企与国产架构适配好",
     "country": "中国",
     "homepage": "https://www.openkylin.top",
     "description": "开放原子开源基金会孵化的开源桌面操作系统（UKUI 桌面），提供 x86/ARM/龙芯 LoongArch 等多架构镜像，面向中文桌面用户、开发者与国产化平台。",
@@ -3733,6 +3775,8 @@
   {
     "slug": "vanilla-os",
     "name": "Vanilla OS",
+    "rating": 3.2,
+    "ratingNote": "原子更新 + 容器化，理念新、生态待完善",
     "country": "意大利",
     "homepage": "https://vanillaos.org",
     "description": "不可变（immutable）桌面发行版，基于 Debian，采用 A/B 原子更新与 Android 式 OTA 体验。",
@@ -3805,6 +3849,8 @@
   {
     "slug": "solus",
     "name": "Solus",
+    "rating": 3.2,
+    "ratingNote": "独立自研，Budgie 桌面原厂体验",
     "country": "全球",
     "homepage": "https://getsol.us",
     "description": "独立构建的桌面发行版，Budgie 桌面的发源地，追求开箱即用的桌面体验。",
@@ -3883,6 +3929,8 @@
   {
     "slug": "linuxfx",
     "name": "Winux 11",
+    "rating": 2.8,
+    "ratingNote": "高度仿 Windows，尝鲜可以、勿作主力",
     "country": "全球",
     "homepage": "https://www.winux.is/",
     "description": "Windows 风格桌面发行版（原 Linuxfx），界面与交互高度贴近 Windows，主打让老用户与家庭用户平滑迁移。",
@@ -3928,6 +3976,8 @@
   {
     "slug": "deepin",
     "name": "deepin（深度）",
+    "rating": 4.2,
+    "ratingNote": "中文与自研应用体验最好，国产整机适配佳",
     "country": "中国",
     "homepage": "https://www.deepin.org",
     "description": "国产桌面发行版，自研 DDE 桌面环境设计精美，对中文用户友好，支持多种国产 CPU 架构。",
@@ -4187,6 +4237,8 @@
   {
     "slug": "salix",
     "name": "Salix",
+    "rating": 3,
+    "ratingNote": "Slackware 系的轻量易用分支",
     "country": "全球",
     "homepage": "https://www.salixos.org",
     "description": "基于 Slackware 的简易桌面发行版：默认 Xfce，提供图形化安装与依赖管理，保留 Slackware 的稳定性，同时大幅降低上手难度。",
@@ -4264,6 +4316,8 @@
   {
     "slug": "reactos",
     "name": "ReactOS",
+    "rating": 2.8,
+    "ratingNote": "开源 Windows 兼容系统，实验性质",
     "country": "全球",
     "homepage": "https://reactos.org",
     "description": "开源实现的 Windows NT 兼容操作系统（非 Linux）：目标是让 Windows 驱动与软件可直接运行，界面与操作接近 Windows，目前仍处开发/测试阶段，适合体验、怀旧与兼容性测试。",
@@ -4347,6 +4401,8 @@
   {
     "slug": "haiku",
     "name": "Haiku",
+    "rating": 3.2,
+    "ratingNote": "BeOS 血统，轻快有特色、生态较小",
     "country": "全球",
     "homepage": "https://www.haiku-os.org",
     "description": "源自 BeOS 的开源桌面系统（非 Linux）：轻量、响应迅速，界面与 BeOS 一脉相承，拥有自研内核与包管理，适合怀旧体验与轻量桌面使用。",
@@ -4486,6 +4542,8 @@
   {
     "slug": "ghostbsd",
     "name": "GhostBSD",
+    "rating": 3,
+    "ratingNote": "FreeBSD 的桌面开箱体验",
     "country": "加拿大",
     "homepage": "https://www.ghostbsd.org/",
     "description": "基于 FreeBSD 的桌面操作系统，图形安装器开箱即用，提供 MATE / XFCE / Gershwin 三种桌面。",
@@ -4617,6 +4675,8 @@
   {
     "slug": "kaihongos",
     "name": "深开鸿 KaihongOS",
+    "rating": 2.6,
+    "ratingNote": "开源鸿蒙桌面发行版，生态起步阶段",
     "country": "中国",
     "homepage": "https://developer.kaihong.com/",
     "description": "深开鸿基于 OpenHarmony 打造的桌面操作系统，提供 x86 PC 与 ARM 笔记本（BotBook）桌面镜像；下载需在开鸿开发服务平台登录获取。",
@@ -4694,6 +4754,8 @@
   {
     "slug": "nomadbsd",
     "name": "NomadBSD",
+    "rating": 2.8,
+    "ratingNote": "FreeBSD 随身桌面，即插即用",
     "country": "德国",
     "homepage": "https://nomadbsd.org/",
     "description": "基于 FreeBSD 的持久化 Live USB 桌面系统，写入 U 盘即可携带完整桌面环境，配置与数据可保留。",

@@ -39,6 +39,7 @@ import reactos from './reactos.js';
 import haiku from './haiku.js';
 import voidLinux from './void-linux.js';
 import salix from './salix.js';
+import gxdeOs from './gxde-os.js';
 
 const ADAPTERS = {
   ubuntu,
@@ -79,10 +80,10 @@ const ADAPTERS = {
   // Clear Linux OS：官网 clearlinux.org 与 CDN download.clearlinux.org 国内不可达，
   // 无可用抓取源，保留 JSON 内官方下载页入口，暂不自动更新
   reactos,
-  reactos,
   haiku,
   'void-linux': voidLinux,
   salix,
+  'gxde-os': gxdeOs,
 };
 
 export default ADAPTERS;

@@ -4235,6 +4235,192 @@
     }
   },
   {
+    "slug": "gxde-os",
+    "name": "GXDE OS",
+    "rating": 3.9,
+    "ratingNote": "源自 deepin 15 的经典 GXDE 桌面，中文与国产架构适配好",
+    "country": "中国",
+    "homepage": "https://www.gxde.top/",
+    "description": "基于 Debian 的国产发行版，采用自 deepin 15 延续而来的 GXDE 桌面环境（Gorgeous eXtended Deepin Environment），主打经典 DDE 观感、轻量与开箱即用，内置星火应用商店、Wine 运行器与 Android 应用支持。",
+    "releaseModel": "稳定版（基于 Debian 13 Trixie，另有日更源）",
+    "tags": [
+      "beginner",
+      "desktop",
+      "china"
+    ],
+    "logo": "/logos/gxde-os.png",
+    "specs": {
+      "packageManager": "APT（dpkg）· 星火应用商店",
+      "desktop": "GXDE 桌面环境（DDE 15 延续）",
+      "base": "Debian 13（Trixie）",
+      "cpu": "x86_64 / x86 / ARM64 / LoongArch / RISC-V",
+      "ram": "2 GB（建议 4 GB+）",
+      "disk": "约 20 GB"
+    },
+    "versions": [
+      {
+        "version": "25.4.1",
+        "lts": false,
+        "files": [
+          {
+            "variant": "桌面版（fix1）",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "教育网联合镜像",
+                "url": "https://mirrors.cernet.edu.cn/GXDE/ISO/25.4.1/amd64/GXDE-OS_25.4.1-fix1_amd64.iso"
+              },
+              {
+                "name": "山东大学镜像",
+                "url": "https://mirrors.sdu.edu.cn/GXDE/ISO/25.4.1/amd64/GXDE-OS_25.4.1-fix1_amd64.iso"
+              },
+              {
+                "name": "SourceForge（官方发布页）",
+                "url": "https://sourceforge.net/projects/gxde-os/files/25.4.1/GXDE-OS_25.4.1-fix1_amd64.iso/download"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.cernet.edu.cn/GXDE/ISO/25.4.1/amd64/sha256sum"
+          },
+          {
+            "variant": "桌面版（fix1）",
+            "arch": "x86",
+            "mirrors": [
+              {
+                "name": "教育网联合镜像",
+                "url": "https://mirrors.cernet.edu.cn/GXDE/ISO/25.4.1/i386/GXDE-OS_25.4.1-fix1_i386.iso"
+              },
+              {
+                "name": "山东大学镜像",
+                "url": "https://mirrors.sdu.edu.cn/GXDE/ISO/25.4.1/i386/GXDE-OS_25.4.1-fix1_i386.iso"
+              },
+              {
+                "name": "SourceForge（官方发布页）",
+                "url": "https://sourceforge.net/projects/gxde-os/files/25.4.1/GXDE-OS_25.4.1-fix1_i386.iso/download"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.cernet.edu.cn/GXDE/ISO/25.4.1/i386/sha256sum"
+          },
+          {
+            "variant": "桌面版（fix1）",
+            "arch": "arm64",
+            "mirrors": [
+              {
+                "name": "教育网联合镜像",
+                "url": "https://mirrors.cernet.edu.cn/GXDE/ISO/25.4.1/arm64/GXDE-OS_25.4.1-fix1_arm64.iso"
+              },
+              {
+                "name": "山东大学镜像",
+                "url": "https://mirrors.sdu.edu.cn/GXDE/ISO/25.4.1/arm64/GXDE-OS_25.4.1-fix1_arm64.iso"
+              },
+              {
+                "name": "SourceForge（官方发布页）",
+                "url": "https://sourceforge.net/projects/gxde-os/files/25.4.1/GXDE-OS_25.4.1-fix1_arm64.iso/download"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.cernet.edu.cn/GXDE/ISO/25.4.1/arm64/sha256sum"
+          },
+          {
+            "variant": "桌面版",
+            "arch": "loong64",
+            "mirrors": [
+              {
+                "name": "教育网联合镜像",
+                "url": "https://mirrors.cernet.edu.cn/GXDE/ISO/25.4.1/loong64/GXDE-OS_25.4.1_loong64.iso"
+              },
+              {
+                "name": "山东大学镜像",
+                "url": "https://mirrors.sdu.edu.cn/GXDE/ISO/25.4.1/loong64/GXDE-OS_25.4.1_loong64.iso"
+              },
+              {
+                "name": "SourceForge（官方发布页）",
+                "url": "https://sourceforge.net/projects/gxde-os/files/25.4.1/GXDE-OS_25.4.1_loong64.iso/download"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.cernet.edu.cn/GXDE/ISO/25.4.1/loong64/sha256sum"
+          },
+          {
+            "variant": "桌面版（fix1）",
+            "arch": "riscv64",
+            "mirrors": [
+              {
+                "name": "教育网联合镜像",
+                "url": "https://mirrors.cernet.edu.cn/GXDE/ISO/25.4.1/riscv64/GXDE-OS_25.4.1-fix1_riscv64.iso"
+              },
+              {
+                "name": "山东大学镜像",
+                "url": "https://mirrors.sdu.edu.cn/GXDE/ISO/25.4.1/riscv64/GXDE-OS_25.4.1-fix1_riscv64.iso"
+              },
+              {
+                "name": "SourceForge（官方发布页）",
+                "url": "https://sourceforge.net/projects/gxde-os/files/25.4.1/GXDE-OS_25.4.1-fix1_riscv64.iso/download"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.cernet.edu.cn/GXDE/ISO/25.4.1/riscv64/sha256sum"
+          }
+        ]
+      },
+      {
+        "version": "15.15.3",
+        "lts": false,
+        "files": [
+          {
+            "variant": "桌面版",
+            "arch": "mips64el",
+            "mirrors": [
+              {
+                "name": "教育网联合镜像",
+                "url": "https://mirrors.cernet.edu.cn/GXDE/ISO/15.15.3/mips64el/GXDE-OS_15.15.3_mips64el.iso"
+              },
+              {
+                "name": "山东大学镜像",
+                "url": "https://mirrors.sdu.edu.cn/GXDE/ISO/15.15.3/mips64el/GXDE-OS_15.15.3_mips64el.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://repo.gxde.top/ISO/15.15.3/mips64el/GXDE-OS_15.15.3_mips64el.iso"
+              },
+              {
+                "name": "SourceForge（官方发布页）",
+                "url": "https://sourceforge.net/projects/gxde-os/files/15.15.3/GXDE-OS_15.15.3_mips64el.iso/download"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.cernet.edu.cn/GXDE/ISO/15.15.3/mips64el/sha256sum"
+          },
+          {
+            "variant": "桌面版",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "SourceForge（官方发布页）",
+                "url": "https://sourceforge.net/projects/gxde-os/files/15.15.3/GXDE-OS_15.15.3_amd64.iso/download"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          },
+          {
+            "variant": "桌面版",
+            "arch": "x86",
+            "mirrors": [
+              {
+                "name": "SourceForge（官方发布页）",
+                "url": "https://sourceforge.net/projects/gxde-os/files/15.15.3/GXDE-OS_15.15.3_i386.iso/download"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "salix",
     "name": "Salix",
     "rating": 3,

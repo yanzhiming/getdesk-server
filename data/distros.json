@@ -792,6 +792,48 @@
             "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/SHA256SUMS"
           }
         ]
+      },
+      {
+        "version": "12.15",
+        "lts": true,
+        "files": [
+          {
+            "variant": "DVD (netinst 推荐)",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方归档",
+                "url": "https://cdimage.debian.org/cdimage/archive/12.15.0/amd64/iso-cd/debian-12.15.0-amd64-netinst.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/cdimage/archive/12.15.0/amd64/iso-cd/SHA256SUMS"
+          },
+          {
+            "variant": "DVD (netinst 推荐)",
+            "arch": "arm64",
+            "mirrors": [
+              {
+                "name": "官方归档",
+                "url": "https://cdimage.debian.org/cdimage/archive/12.15.0/arm64/iso-cd/debian-12.15.0-arm64-netinst.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/cdimage/archive/12.15.0/arm64/iso-cd/SHA256SUMS"
+          },
+          {
+            "variant": "DVD (完整 DVD-1)",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方归档",
+                "url": "https://cdimage.debian.org/cdimage/archive/12.15.0/amd64/iso-dvd/debian-12.15.0-amd64-DVD-1.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/cdimage/archive/12.15.0/amd64/iso-dvd/SHA256SUMS"
+          }
+        ]
       }
     ],
     "specs": {
@@ -2994,10 +3036,10 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://sgp1.dl.elementary.io/download/MTc4OTk5NzQ4Mw==/elementaryos-8.1-stable-arm64.20260219.iso"
+                "url": "https://sgp1.dl.elementary.io/download/MTc5MDA4Mzg4MQ==/elementaryos-8.1-stable-arm64.20260219.iso"
               }
             ],
-            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Fashrise.com%3A443%2Fphoenix%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&ws=http%3A%2F%2Fsgp1.dl.elementary.io%2Fdownload%2FMTc4OTk5NzQ4Mw%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso",
+            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Fashrise.com%3A443%2Fphoenix%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&ws=http%3A%2F%2Fsgp1.dl.elementary.io%2Fdownload%2FMTc5MDA4Mzg4MQ%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso",
             "checksumUrl": null
           },
           {
@@ -3006,10 +3048,10 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://sgp1.dl.elementary.io/download/MTc4OTk5NzQ4Mw==/elementaryos-8.1-stable-amd64.20260219.iso"
+                "url": "https://sgp1.dl.elementary.io/download/MTc5MDA4Mzg4MQ==/elementaryos-8.1-stable-amd64.20260219.iso"
               }
             ],
-            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Fashrise.com%3A443%2Fphoenix%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&ws=http%3A%2F%2Fsgp1.dl.elementary.io%2Fdownload%2FMTc4OTk5NzQ4Mw%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso",
+            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Fashrise.com%3A443%2Fphoenix%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&ws=http%3A%2F%2Fsgp1.dl.elementary.io%2Fdownload%2FMTc5MDA4Mzg4MQ%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso",
             "checksumUrl": null
           }
         ]
@@ -3669,7 +3711,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirrors.163.com/openkylin-cd/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-x86_64.iso"
+                "url": "https://mirror.nju.edu.cn/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-x86_64.iso"
               }
             ],
             "torrent": null,
@@ -3681,7 +3723,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirrors.dotsrc.org/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-arm64.iso"
+                "url": "https://mirror.nju.edu.cn/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-arm64.iso"
               }
             ],
             "torrent": null,
@@ -3693,7 +3735,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirror.nju.edu.cn/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-loong64.iso"
+                "url": "https://mirrors.163.com/openkylin-cd/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-loong64.iso"
               }
             ],
             "torrent": null,
@@ -4557,10 +4599,6 @@
                 "url": "https://mirrors.rit.edu/haiku/r1beta6/haiku-r1beta6-x86_64-anyboot.iso"
               },
               {
-                "name": "AARNet（国际）",
-                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta6/haiku-r1beta6-x86_64-anyboot.iso"
-              },
-              {
                 "name": "tnonline（国际）",
                 "url": "https://mirrors.tnonline.net/haiku/haiku-release/r1beta6/haiku-r1beta6-x86_64-anyboot.iso"
               }
@@ -4613,10 +4651,6 @@
               {
                 "name": "RIT（国际）",
                 "url": "https://mirrors.rit.edu/haiku/r1beta5/haiku-r1beta5-x86_64-anyboot.iso"
-              },
-              {
-                "name": "AARNet（国际）",
-                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta5/haiku-r1beta5-x86_64-anyboot.iso"
               },
               {
                 "name": "tnonline（国际）",

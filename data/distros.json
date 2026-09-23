@@ -42,6 +42,10 @@
             "arch": "x86_64",
             "mirrors": [
               {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/cachyos/ISO/handheld/260628/cachyos-handheld-linux-260628.iso"
+              },
+              {
                 "name": "南京大学镜像",
                 "url": "https://mirror.nju.edu.cn/cachyos/ISO/handheld/260628/cachyos-handheld-linux-260628.iso"
               },
@@ -572,242 +576,12 @@
             "arch": "amd64",
             "mirrors": [
               {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0/amd64/iso-cd/debian-13.6.0-amd64-netinst.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.6.0/amd64/iso-cd/debian-13.6.0-amd64-netinst.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/debian-cd/13.6.0/amd64/iso-cd/debian-13.6.0-amd64-netinst.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/debian-cd/13.6.0/amd64/iso-cd/debian-13.6.0-amd64-netinst.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/debian-cd/13.6.0/amd64/iso-cd/debian-13.6.0-amd64-netinst.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0/amd64/iso-cd/SHA256SUMS"
-          },
-          {
-            "variant": "DVD (netinst 推荐)",
-            "arch": "arm64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0/arm64/iso-cd/debian-13.6.0-arm64-netinst.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.6.0/arm64/iso-cd/debian-13.6.0-arm64-netinst.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/debian-cd/13.6.0/arm64/iso-cd/debian-13.6.0-arm64-netinst.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/debian-cd/13.6.0/arm64/iso-cd/debian-13.6.0-arm64-netinst.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/debian-cd/13.6.0/arm64/iso-cd/debian-13.6.0-arm64-netinst.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0/arm64/iso-cd/SHA256SUMS"
-          },
-          {
-            "variant": "DVD (完整 DVD-1)",
-            "arch": "amd64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0/amd64/iso-dvd/debian-13.6.0-amd64-DVD-1.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.6.0/amd64/iso-dvd/debian-13.6.0-amd64-DVD-1.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/debian-cd/13.6.0/amd64/iso-dvd/debian-13.6.0-amd64-DVD-1.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/debian-cd/13.6.0/amd64/iso-dvd/debian-13.6.0-amd64-DVD-1.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/debian-cd/13.6.0/amd64/iso-dvd/debian-13.6.0-amd64-DVD-1.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0/amd64/iso-dvd/SHA256SUMS"
-          },
-          {
-            "variant": "Live (GNOME 桌面)",
-            "arch": "amd64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-gnome.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-gnome.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-gnome.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-gnome.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-gnome.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/SHA256SUMS"
-          },
-          {
-            "variant": "Live (KDE Plasma 桌面)",
-            "arch": "amd64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-kde.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-kde.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-kde.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-kde.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-kde.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/SHA256SUMS"
-          },
-          {
-            "variant": "Live (XFCE 桌面)",
-            "arch": "amd64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-xfce.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-xfce.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-xfce.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-xfce.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-xfce.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/SHA256SUMS"
-          },
-          {
-            "variant": "Live (Cinnamon 桌面)",
-            "arch": "amd64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-cinnamon.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-cinnamon.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-cinnamon.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-cinnamon.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-cinnamon.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/SHA256SUMS"
-          },
-          {
-            "variant": "Live (MATE 桌面)",
-            "arch": "amd64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-mate.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-mate.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-mate.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-mate.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/debian-live-13.6.0-amd64-mate.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/SHA256SUMS"
-          }
-        ]
-      },
-      {
-        "version": "12.15",
-        "lts": true,
-        "files": [
-          {
-            "variant": "DVD (netinst 推荐)",
-            "arch": "amd64",
-            "mirrors": [
-              {
                 "name": "官方归档",
-                "url": "https://cdimage.debian.org/cdimage/archive/12.15.0/amd64/iso-cd/debian-12.15.0-amd64-netinst.iso"
+                "url": "https://cdimage.debian.org/cdimage/archive/13.6.0/amd64/iso-cd/debian-13.6.0-amd64-netinst.iso"
               }
             ],
             "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/cdimage/archive/12.15.0/amd64/iso-cd/SHA256SUMS"
+            "checksumUrl": "https://mirrors.ustc.edu.cn/cdimage/archive/13.6.0/amd64/iso-cd/SHA256SUMS"
           },
           {
             "variant": "DVD (netinst 推荐)",
@@ -815,11 +589,11 @@
             "mirrors": [
               {
                 "name": "官方归档",
-                "url": "https://cdimage.debian.org/cdimage/archive/12.15.0/arm64/iso-cd/debian-12.15.0-arm64-netinst.iso"
+                "url": "https://cdimage.debian.org/cdimage/archive/13.6.0/arm64/iso-cd/debian-13.6.0-arm64-netinst.iso"
               }
             ],
             "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/cdimage/archive/12.15.0/arm64/iso-cd/SHA256SUMS"
+            "checksumUrl": "https://mirrors.ustc.edu.cn/cdimage/archive/13.6.0/arm64/iso-cd/SHA256SUMS"
           },
           {
             "variant": "DVD (完整 DVD-1)",
@@ -827,11 +601,11 @@
             "mirrors": [
               {
                 "name": "官方归档",
-                "url": "https://cdimage.debian.org/cdimage/archive/12.15.0/amd64/iso-dvd/debian-12.15.0-amd64-DVD-1.iso"
+                "url": "https://cdimage.debian.org/cdimage/archive/13.6.0/amd64/iso-dvd/debian-13.6.0-amd64-DVD-1.iso"
               }
             ],
             "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/cdimage/archive/12.15.0/amd64/iso-dvd/SHA256SUMS"
+            "checksumUrl": "https://mirrors.ustc.edu.cn/cdimage/archive/13.6.0/amd64/iso-dvd/SHA256SUMS"
           }
         ]
       }
@@ -2320,276 +2094,6 @@
     "logo": "/logos/opensuse-leap.svg",
     "versions": [
       {
-        "version": "16.1",
-        "lts": false,
-        "edition": "Leap（稳定版）",
-        "files": [
-          {
-            "variant": "完整离线安装",
-            "arch": "aarch64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-aarch64.install.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-aarch64.install.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-aarch64.install.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-aarch64.install.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-aarch64.install.iso"
-              },
-              {
-                "name": "Leaseweb（国际）",
-                "url": "https://mirror.leaseweb.net/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-aarch64.install.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": null
-          },
-          {
-            "variant": "完整离线安装",
-            "arch": "x86_64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-x86_64.install.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-x86_64.install.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-x86_64.install.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-x86_64.install.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-x86_64.install.iso"
-              },
-              {
-                "name": "Leaseweb（国际）",
-                "url": "https://mirror.leaseweb.net/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-x86_64.install.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": null
-          },
-          {
-            "variant": "网络安装",
-            "arch": "aarch64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-aarch64.install.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-aarch64.install.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-aarch64.install.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-aarch64.install.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-aarch64.install.iso"
-              },
-              {
-                "name": "Leaseweb（国际）",
-                "url": "https://mirror.leaseweb.net/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-aarch64.install.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": null
-          },
-          {
-            "variant": "网络安装",
-            "arch": "x86_64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-x86_64.install.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-x86_64.install.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-x86_64.install.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-x86_64.install.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-x86_64.install.iso"
-              },
-              {
-                "name": "Leaseweb（国际）",
-                "url": "https://mirror.leaseweb.net/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-x86_64.install.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": null
-          }
-        ]
-      },
-      {
-        "version": "16.0",
-        "lts": false,
-        "edition": "Leap（稳定版）",
-        "files": [
-          {
-            "variant": "完整离线安装",
-            "arch": "aarch64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-aarch64.install.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-aarch64.install.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-aarch64.install.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-aarch64.install.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-aarch64.install.iso"
-              },
-              {
-                "name": "Leaseweb（国际）",
-                "url": "https://mirror.leaseweb.net/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-aarch64.install.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": null
-          },
-          {
-            "variant": "完整离线安装",
-            "arch": "x86_64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-x86_64.install.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-x86_64.install.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-x86_64.install.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-x86_64.install.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-x86_64.install.iso"
-              },
-              {
-                "name": "Leaseweb（国际）",
-                "url": "https://mirror.leaseweb.net/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-x86_64.install.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": null
-          },
-          {
-            "variant": "网络安装",
-            "arch": "aarch64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-aarch64.install.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-aarch64.install.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-aarch64.install.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-aarch64.install.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-aarch64.install.iso"
-              },
-              {
-                "name": "Leaseweb（国际）",
-                "url": "https://mirror.leaseweb.net/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-aarch64.install.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": null
-          },
-          {
-            "variant": "网络安装",
-            "arch": "x86_64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-x86_64.install.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-x86_64.install.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-x86_64.install.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-x86_64.install.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-x86_64.install.iso"
-              },
-              {
-                "name": "Leaseweb（国际）",
-                "url": "https://mirror.leaseweb.net/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-x86_64.install.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": null
-          }
-        ]
-      },
-      {
         "version": "Tumbleweed (rolling)",
         "lts": false,
         "edition": "Tumbleweed（滚动版）",
@@ -3036,10 +2540,10 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://sgp1.dl.elementary.io/download/MTc5MDA4Mzg4MQ==/elementaryos-8.1-stable-arm64.20260219.iso"
+                "url": "https://sgp1.dl.elementary.io/download/MTc5MDE3MDI1NA==/elementaryos-8.1-stable-arm64.20260219.iso"
               }
             ],
-            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Fashrise.com%3A443%2Fphoenix%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&ws=http%3A%2F%2Fsgp1.dl.elementary.io%2Fdownload%2FMTc5MDA4Mzg4MQ%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso",
+            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Fashrise.com%3A443%2Fphoenix%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&ws=http%3A%2F%2Fsgp1.dl.elementary.io%2Fdownload%2FMTc5MDE3MDI1NA%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso",
             "checksumUrl": null
           },
           {
@@ -3048,10 +2552,10 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://sgp1.dl.elementary.io/download/MTc5MDA4Mzg4MQ==/elementaryos-8.1-stable-amd64.20260219.iso"
+                "url": "https://sgp1.dl.elementary.io/download/MTc5MDE3MDI1NA==/elementaryos-8.1-stable-amd64.20260219.iso"
               }
             ],
-            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Fashrise.com%3A443%2Fphoenix%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&ws=http%3A%2F%2Fsgp1.dl.elementary.io%2Fdownload%2FMTc5MDA4Mzg4MQ%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso",
+            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Fashrise.com%3A443%2Fphoenix%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&ws=http%3A%2F%2Fsgp1.dl.elementary.io%2Fdownload%2FMTc5MDE3MDI1NA%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso",
             "checksumUrl": null
           }
         ]
@@ -3711,7 +3215,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirror.nju.edu.cn/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-x86_64.iso"
+                "url": "https://mirrors.163.com/openkylin-cd/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-x86_64.iso"
               }
             ],
             "torrent": null,
@@ -3723,7 +3227,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirror.nju.edu.cn/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-arm64.iso"
+                "url": "https://mirrors.163.com/openkylin-cd/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-arm64.iso"
               }
             ],
             "torrent": null,
@@ -3735,7 +3239,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirrors.163.com/openkylin-cd/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-loong64.iso"
+                "url": "https://mirror.nju.edu.cn/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-loong64.iso"
               }
             ],
             "torrent": null,
@@ -4599,6 +4103,10 @@
                 "url": "https://mirrors.rit.edu/haiku/r1beta6/haiku-r1beta6-x86_64-anyboot.iso"
               },
               {
+                "name": "AARNet（国际）",
+                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta6/haiku-r1beta6-x86_64-anyboot.iso"
+              },
+              {
                 "name": "tnonline（国际）",
                 "url": "https://mirrors.tnonline.net/haiku/haiku-release/r1beta6/haiku-r1beta6-x86_64-anyboot.iso"
               }
@@ -4621,6 +4129,10 @@
               {
                 "name": "RIT（国际）",
                 "url": "https://mirrors.rit.edu/haiku/r1beta6/haiku-r1beta6-x86_gcc2h-anyboot.iso"
+              },
+              {
+                "name": "AARNet（国际）",
+                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta6/haiku-r1beta6-x86_gcc2h-anyboot.iso"
               },
               {
                 "name": "tnonline（国际）",
@@ -4653,6 +4165,10 @@
                 "url": "https://mirrors.rit.edu/haiku/r1beta5/haiku-r1beta5-x86_64-anyboot.iso"
               },
               {
+                "name": "AARNet（国际）",
+                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta5/haiku-r1beta5-x86_64-anyboot.iso"
+              },
+              {
                 "name": "tnonline（国际）",
                 "url": "https://mirrors.tnonline.net/haiku/haiku-release/r1beta5/haiku-r1beta5-x86_64-anyboot.iso"
               }
@@ -4675,10 +4191,6 @@
               {
                 "name": "RIT（国际）",
                 "url": "https://mirrors.rit.edu/haiku/r1beta5/haiku-r1beta5-x86_gcc2h-anyboot.iso"
-              },
-              {
-                "name": "AARNet（国际）",
-                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta5/haiku-r1beta5-x86_gcc2h-anyboot.iso"
               },
               {
                 "name": "tnonline（国际）",

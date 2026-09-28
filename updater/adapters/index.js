@@ -16,6 +16,8 @@ import gentoo from './gentoo.js';
 import mageia from './mageia.js';
 import kdeNeon from './kde-neon.js';
 import pureos from './pureos.js';
+import bazzite from './bazzite.js';
+import popOs from './pop-os.js';
 import vanillaOs from './vanilla-os.js';
 import deepin from './deepin.js';
 import kali from './kali-linux.js';
@@ -58,7 +60,10 @@ const ADAPTERS = {
   'vanilla-os': vanillaOs,
   deepin,
   'kali-linux': kali,
-  // pop-os：官方 API 不提供稳定版本目录，版本链接人工维护于数据文件（适配器保留备用，未注册）
+  // bazzite：ISO 经 Cloudflare 防护分发无法直链探测，以 GitHub 最新 release tag 维护版本号
+  bazzite,
+  // pop-os：官方镜像站禁止目录列表，适配器用「构建号递增探测」自动跟进最新构建
+  'pop-os': popOs,
   'elementary-os': elementaryOs,
   'zorin-os': zorinOs,
   manjaro,

@@ -26,6 +26,10 @@
             "arch": "x86_64",
             "mirrors": [
               {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/cachyos/ISO/desktop/260809/cachyos-desktop-linux-260809.iso"
+              },
+              {
                 "name": "南京大学镜像",
                 "url": "https://mirror.nju.edu.cn/cachyos/ISO/desktop/260809/cachyos-desktop-linux-260809.iso"
               },
@@ -41,6 +45,10 @@
             "variant": "Handheld（掌机版）",
             "arch": "x86_64",
             "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/cachyos/ISO/handheld/260628/cachyos-handheld-linux-260628.iso"
+              },
               {
                 "name": "南京大学镜像",
                 "url": "https://mirror.nju.edu.cn/cachyos/ISO/handheld/260628/cachyos-handheld-linux-260628.iso"
@@ -1586,6 +1594,862 @@
     }
   },
   {
+    "versions": [
+      {
+        "version": "10",
+        "lts": true,
+        "files": [
+          {
+            "variant": "DVD",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/rocky/10/isos/x86_64/Rocky-10.2-x86_64-dvd1.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/10/isos/x86_64/Rocky-10.2-x86_64-dvd1.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/rocky/10/isos/x86_64/Rocky-10.2-x86_64-dvd1.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/rocky/10/isos/x86_64/Rocky-10.2-x86_64-dvd1.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/rocky/10/isos/x86_64/Rocky-10.2-x86_64-dvd1.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://download.rockylinux.org/pub/rocky/10/isos/x86_64/Rocky-10.2-x86_64-dvd1.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/rocky/10/isos/x86_64/CHECKSUM"
+          },
+          {
+            "variant": "Minimal",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/rocky/10/isos/x86_64/Rocky-10.2-x86_64-minimal.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/10/isos/x86_64/Rocky-10.2-x86_64-minimal.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/rocky/10/isos/x86_64/Rocky-10.2-x86_64-minimal.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/rocky/10/isos/x86_64/Rocky-10.2-x86_64-minimal.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/rocky/10/isos/x86_64/Rocky-10.2-x86_64-minimal.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://download.rockylinux.org/pub/rocky/10/isos/x86_64/Rocky-10.2-x86_64-minimal.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/rocky/10/isos/x86_64/CHECKSUM"
+          },
+          {
+            "variant": "Boot (网络安装)",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/rocky/10/isos/x86_64/Rocky-10.2-x86_64-boot.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/10/isos/x86_64/Rocky-10.2-x86_64-boot.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/rocky/10/isos/x86_64/Rocky-10.2-x86_64-boot.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/rocky/10/isos/x86_64/Rocky-10.2-x86_64-boot.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/rocky/10/isos/x86_64/Rocky-10.2-x86_64-boot.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://download.rockylinux.org/pub/rocky/10/isos/x86_64/Rocky-10.2-x86_64-boot.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/rocky/10/isos/x86_64/CHECKSUM"
+          },
+          {
+            "variant": "DVD",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/rocky/10/isos/aarch64/Rocky-10.2-aarch64-dvd1.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/10/isos/aarch64/Rocky-10.2-aarch64-dvd1.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/rocky/10/isos/aarch64/Rocky-10.2-aarch64-dvd1.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/rocky/10/isos/aarch64/Rocky-10.2-aarch64-dvd1.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/rocky/10/isos/aarch64/Rocky-10.2-aarch64-dvd1.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://download.rockylinux.org/pub/rocky/10/isos/aarch64/Rocky-10.2-aarch64-dvd1.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/rocky/10/isos/aarch64/CHECKSUM"
+          },
+          {
+            "variant": "Minimal",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/rocky/10/isos/aarch64/Rocky-10.2-aarch64-minimal.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/10/isos/aarch64/Rocky-10.2-aarch64-minimal.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/rocky/10/isos/aarch64/Rocky-10.2-aarch64-minimal.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/rocky/10/isos/aarch64/Rocky-10.2-aarch64-minimal.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/rocky/10/isos/aarch64/Rocky-10.2-aarch64-minimal.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://download.rockylinux.org/pub/rocky/10/isos/aarch64/Rocky-10.2-aarch64-minimal.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/rocky/10/isos/aarch64/CHECKSUM"
+          },
+          {
+            "variant": "Boot (网络安装)",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/rocky/10/isos/aarch64/Rocky-10.2-aarch64-boot.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/10/isos/aarch64/Rocky-10.2-aarch64-boot.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/rocky/10/isos/aarch64/Rocky-10.2-aarch64-boot.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/rocky/10/isos/aarch64/Rocky-10.2-aarch64-boot.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/rocky/10/isos/aarch64/Rocky-10.2-aarch64-boot.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://download.rockylinux.org/pub/rocky/10/isos/aarch64/Rocky-10.2-aarch64-boot.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/rocky/10/isos/aarch64/CHECKSUM"
+          }
+        ]
+      },
+      {
+        "version": "9",
+        "lts": true,
+        "files": [
+          {
+            "variant": "DVD",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/rocky/9/isos/x86_64/Rocky-9.8-x86_64-dvd.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/9/isos/x86_64/Rocky-9.8-x86_64-dvd.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/rocky/9/isos/x86_64/Rocky-9.8-x86_64-dvd.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/rocky/9/isos/x86_64/Rocky-9.8-x86_64-dvd.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/rocky/9/isos/x86_64/Rocky-9.8-x86_64-dvd.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9.8-x86_64-dvd.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/rocky/9/isos/x86_64/CHECKSUM"
+          },
+          {
+            "variant": "Minimal",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/rocky/9/isos/x86_64/Rocky-9.8-x86_64-minimal.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/9/isos/x86_64/Rocky-9.8-x86_64-minimal.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/rocky/9/isos/x86_64/Rocky-9.8-x86_64-minimal.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/rocky/9/isos/x86_64/Rocky-9.8-x86_64-minimal.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/rocky/9/isos/x86_64/Rocky-9.8-x86_64-minimal.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9.8-x86_64-minimal.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/rocky/9/isos/x86_64/CHECKSUM"
+          },
+          {
+            "variant": "Boot (网络安装)",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/rocky/9/isos/x86_64/Rocky-9.8-x86_64-boot.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/9/isos/x86_64/Rocky-9.8-x86_64-boot.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/rocky/9/isos/x86_64/Rocky-9.8-x86_64-boot.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/rocky/9/isos/x86_64/Rocky-9.8-x86_64-boot.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/rocky/9/isos/x86_64/Rocky-9.8-x86_64-boot.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9.8-x86_64-boot.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/rocky/9/isos/x86_64/CHECKSUM"
+          },
+          {
+            "variant": "DVD",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/rocky/9/isos/aarch64/Rocky-9.8-aarch64-dvd.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/9/isos/aarch64/Rocky-9.8-aarch64-dvd.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/rocky/9/isos/aarch64/Rocky-9.8-aarch64-dvd.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/rocky/9/isos/aarch64/Rocky-9.8-aarch64-dvd.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/rocky/9/isos/aarch64/Rocky-9.8-aarch64-dvd.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://download.rockylinux.org/pub/rocky/9/isos/aarch64/Rocky-9.8-aarch64-dvd.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/rocky/9/isos/aarch64/CHECKSUM"
+          },
+          {
+            "variant": "Minimal",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/rocky/9/isos/aarch64/Rocky-9.8-aarch64-minimal.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/9/isos/aarch64/Rocky-9.8-aarch64-minimal.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/rocky/9/isos/aarch64/Rocky-9.8-aarch64-minimal.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/rocky/9/isos/aarch64/Rocky-9.8-aarch64-minimal.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/rocky/9/isos/aarch64/Rocky-9.8-aarch64-minimal.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://download.rockylinux.org/pub/rocky/9/isos/aarch64/Rocky-9.8-aarch64-minimal.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/rocky/9/isos/aarch64/CHECKSUM"
+          },
+          {
+            "variant": "Boot (网络安装)",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/rocky/9/isos/aarch64/Rocky-9.8-aarch64-boot.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/9/isos/aarch64/Rocky-9.8-aarch64-boot.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/rocky/9/isos/aarch64/Rocky-9.8-aarch64-boot.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/rocky/9/isos/aarch64/Rocky-9.8-aarch64-boot.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/rocky/9/isos/aarch64/Rocky-9.8-aarch64-boot.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://download.rockylinux.org/pub/rocky/9/isos/aarch64/Rocky-9.8-aarch64-boot.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/rocky/9/isos/aarch64/CHECKSUM"
+          }
+        ]
+      }
+    ],
+    "slug": "rocky-linux",
+    "name": "Rocky Linux",
+    "rating": 3.5,
+    "ratingNote": "RHEL 1:1 兼容的社区企业级发行版，服务器与工作站皆宜",
+    "country": "全球",
+    "homepage": "https://rockylinux.org",
+    "description": "由 CentOS 创始人发起的 RHEL 1:1 社区重建版：与 RHEL 各版本完全兼容，生命周期长达十年，DVD 镜像内可选 GNOME 桌面，服务器与工作站皆宜。",
+    "releaseModel": "跟随 RHEL 大版本（约每 3 年一个大版本，持续小版本更新）",
+    "rolling": false,
+    "tags": [
+      "desktop",
+      "server",
+      "stable",
+      "lts"
+    ],
+    "logo": "/logos/rocky-linux.svg",
+    "specs": {
+      "packageManager": "DNF（RPM）",
+      "desktop": "GNOME（DVD 内可选）",
+      "cpu": "x86_64 / ARM64",
+      "ram": "2 GB（推荐 4 GB）",
+      "disk": "20 GB",
+      "base": "RHEL 重建版"
+    }
+  },
+  {
+    "versions": [
+      {
+        "version": "10",
+        "lts": true,
+        "files": [
+          {
+            "variant": "DVD",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://repo.almalinux.org/almalinux/10/isos/x86_64/AlmaLinux-10.2-x86_64-dvd.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/almalinux/10/isos/x86_64/CHECKSUM"
+          },
+          {
+            "variant": "Minimal",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://repo.almalinux.org/almalinux/10/isos/x86_64/AlmaLinux-10.2-x86_64-minimal.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/almalinux/10/isos/x86_64/CHECKSUM"
+          },
+          {
+            "variant": "Boot (网络安装)",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://repo.almalinux.org/almalinux/10/isos/x86_64/AlmaLinux-10.2-x86_64-boot.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/almalinux/10/isos/x86_64/CHECKSUM"
+          },
+          {
+            "variant": "DVD",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://repo.almalinux.org/almalinux/10/isos/aarch64/AlmaLinux-10.2-aarch64-dvd.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/almalinux/10/isos/aarch64/CHECKSUM"
+          },
+          {
+            "variant": "Minimal",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://repo.almalinux.org/almalinux/10/isos/aarch64/AlmaLinux-10.2-aarch64-minimal.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/almalinux/10/isos/aarch64/CHECKSUM"
+          },
+          {
+            "variant": "Boot (网络安装)",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://repo.almalinux.org/almalinux/10/isos/aarch64/AlmaLinux-10.2-aarch64-boot.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/almalinux/10/isos/aarch64/CHECKSUM"
+          }
+        ]
+      },
+      {
+        "version": "9",
+        "lts": true,
+        "files": [
+          {
+            "variant": "DVD",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://repo.almalinux.org/almalinux/9/isos/x86_64/AlmaLinux-9.8-x86_64-dvd.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/almalinux/9/isos/x86_64/CHECKSUM"
+          },
+          {
+            "variant": "Minimal",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://repo.almalinux.org/almalinux/9/isos/x86_64/AlmaLinux-9.8-x86_64-minimal.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/almalinux/9/isos/x86_64/CHECKSUM"
+          },
+          {
+            "variant": "Boot (网络安装)",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://repo.almalinux.org/almalinux/9/isos/x86_64/AlmaLinux-9.8-x86_64-boot.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/almalinux/9/isos/x86_64/CHECKSUM"
+          },
+          {
+            "variant": "DVD",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://repo.almalinux.org/almalinux/9/isos/aarch64/AlmaLinux-9.8-aarch64-dvd.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/almalinux/9/isos/aarch64/CHECKSUM"
+          },
+          {
+            "variant": "Minimal",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://repo.almalinux.org/almalinux/9/isos/aarch64/AlmaLinux-9.8-aarch64-minimal.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/almalinux/9/isos/aarch64/CHECKSUM"
+          },
+          {
+            "variant": "Boot (网络安装)",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://repo.almalinux.org/almalinux/9/isos/aarch64/AlmaLinux-9.8-aarch64-boot.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/almalinux/9/isos/aarch64/CHECKSUM"
+          }
+        ]
+      }
+    ],
+    "slug": "almalinux",
+    "name": "AlmaLinux",
+    "rating": 3.5,
+    "ratingNote": "CloudLinux 资助、社区所有的 RHEL 兼容发行版",
+    "country": "全球",
+    "homepage": "https://almalinux.org",
+    "description": "由 CloudLinux 资助、基金会所有的 RHEL 兼容发行版：与 RHEL 二进制级兼容，迁移工具完善，DVD 镜像内可选 GNOME 桌面，适合企业生产环境。",
+    "releaseModel": "跟随 RHEL 大版本（约每 3 年一个大版本，持续小版本更新）",
+    "rolling": false,
+    "tags": [
+      "desktop",
+      "server",
+      "stable",
+      "lts"
+    ],
+    "logo": "/logos/almalinux.svg",
+    "specs": {
+      "packageManager": "DNF（RPM）",
+      "desktop": "GNOME（DVD 内可选）",
+      "cpu": "x86_64 / ARM64",
+      "ram": "2 GB（推荐 4 GB）",
+      "disk": "20 GB",
+      "base": "RHEL 重建版"
+    }
+  },
+  {
+    "versions": [
+      {
+        "version": "10 Stream",
+        "lts": false,
+        "files": [
+          {
+            "variant": "DVD",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20260922.0-x86_64-dvd1.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20260922.0-x86_64-dvd1.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20260922.0-x86_64-dvd1.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20260922.0-x86_64-dvd1.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/MD5SUM"
+          },
+          {
+            "variant": "Boot (网络安装)",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20260922.0-x86_64-boot.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20260922.0-x86_64-boot.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20260922.0-x86_64-boot.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20260922.0-x86_64-boot.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/MD5SUM"
+          },
+          {
+            "variant": "DVD",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20260922.0-aarch64-dvd1.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20260922.0-aarch64-dvd1.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20260922.0-aarch64-dvd1.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20260922.0-aarch64-dvd1.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/centos-stream/10-stream/BaseOS/aarch64/iso/MD5SUM"
+          },
+          {
+            "variant": "Boot (网络安装)",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20260922.0-aarch64-boot.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20260922.0-aarch64-boot.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20260922.0-aarch64-boot.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20260922.0-aarch64-boot.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/centos-stream/10-stream/BaseOS/aarch64/iso/MD5SUM"
+          }
+        ]
+      },
+      {
+        "version": "9 Stream",
+        "lts": false,
+        "files": [
+          {
+            "variant": "DVD",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-latest-x86_64-dvd1.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-latest-x86_64-dvd1.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-latest-x86_64-dvd1.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-latest-x86_64-dvd1.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-latest-x86_64-dvd1.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/MD5SUM"
+          },
+          {
+            "variant": "Boot (网络安装)",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-latest-x86_64-boot.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-latest-x86_64-boot.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-latest-x86_64-boot.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-latest-x86_64-boot.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-latest-x86_64-boot.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/MD5SUM"
+          },
+          {
+            "variant": "DVD",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-latest-aarch64-dvd1.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-latest-aarch64-dvd1.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-latest-aarch64-dvd1.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-latest-aarch64-dvd1.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://mirror.stream.centos.org/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-latest-aarch64-dvd1.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/centos-stream/9-stream/BaseOS/aarch64/iso/MD5SUM"
+          },
+          {
+            "variant": "Boot (网络安装)",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-latest-aarch64-boot.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-latest-aarch64-boot.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-latest-aarch64-boot.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-latest-aarch64-boot.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://mirror.stream.centos.org/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-latest-aarch64-boot.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/centos-stream/9-stream/BaseOS/aarch64/iso/MD5SUM"
+          }
+        ]
+      }
+    ],
+    "slug": "centos-stream",
+    "name": "CentOS Stream",
+    "rating": 3,
+    "ratingNote": "RHEL 上游滚动预览，适合提前适配 RHEL 的开发运维",
+    "country": "全球",
+    "homepage": "https://centos.org",
+    "description": "红帽官方的 RHEL 上游开发版：滚动接收 RHEL 下一大版本的变更，适合需要提前验证 RHEL 兼容性的开发与运维场景。",
+    "releaseModel": "滚动更新（大版本生命周期内持续接收上游变更）",
+    "rolling": true,
+    "tags": [
+      "desktop",
+      "server",
+      "rolling",
+      "developer"
+    ],
+    "logo": "/logos/centos-stream.svg",
+    "specs": {
+      "packageManager": "DNF（RPM）",
+      "desktop": "GNOME（DVD 内可选）",
+      "cpu": "x86_64 / ARM64",
+      "ram": "2 GB（推荐 4 GB）",
+      "disk": "20 GB",
+      "base": "RHEL 上游"
+    }
+  },
+  {
     "slug": "endeavouros",
     "name": "EndeavourOS",
     "rating": 4,
@@ -2229,7 +3093,7 @@
     ],
     "versions": [
       {
-        "version": "rolling（44.20260928）",
+        "version": "rolling（44.20260928.1）",
         "lts": false,
         "files": [
           {
@@ -2242,7 +3106,7 @@
               },
               {
                 "name": "GitHub Releases",
-                "url": "https://github.com/ublue-os/bazzite/releases/tag/44.20260928"
+                "url": "https://github.com/ublue-os/bazzite/releases/tag/44.20260928.1"
               }
             ],
             "torrent": null,
@@ -2304,6 +3168,61 @@
       "ram": "4 GB",
       "disk": "20 GB",
       "base": "Arch Linux"
+    }
+  },
+  {
+    "versions": [
+      {
+        "version": "SteamOS 3（Steam Deck 恢复镜像）",
+        "lts": false,
+        "files": [
+          {
+            "variant": "出厂恢复镜像 (.img.zip)",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://steamdeck-images.steamos.cloud/recovery/steamdeck-recovery-4.img.zip"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          },
+          {
+            "variant": "出厂恢复镜像 (.img.bz2)",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://steamdeck-images.steamos.cloud/recovery/steamdeck-recovery-4.img.bz2"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": null
+          }
+        ]
+      }
+    ],
+    "slug": "steamos",
+    "name": "SteamOS 3",
+    "rating": 2.8,
+    "ratingNote": "Steam Deck 出厂系统，通用 PC 安装非官方支持",
+    "country": "全球",
+    "homepage": "https://www.steamos.com",
+    "description": "Valve 基于 Arch（Holo）打造的游戏操作系统：为 Steam Deck 深度优化，官方仅提供恢复镜像，通用 PC 安装需借助社区方案。",
+    "releaseModel": "随 Steam Deck 系统更新滚动推送",
+    "rolling": false,
+    "tags": [
+      "gaming",
+      "desktop"
+    ],
+    "specs": {
+      "packageManager": "Pacman / Flatpak（系统分区只读）",
+      "desktop": "KDE Plasma（Gamescope 会话）",
+      "cpu": "x86_64",
+      "ram": "4 GB",
+      "disk": "30 GB",
+      "base": "Arch（Holo 不可变）"
     }
   },
   {
@@ -3016,6 +3935,302 @@
     "logo": "/logos/void.svg"
   },
   {
+    "versions": [
+      {
+        "version": "rolling (latest)",
+        "lts": false,
+        "files": [
+          {
+            "variant": "最小安装 (minimal)",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "中科大镜像",
+                "url": "https://mirrors.ustc.edu.cn/gentoo/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20260913T163055Z.iso"
+              },
+              {
+                "name": "清华镜像",
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/gentoo/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20260913T163055Z.iso"
+              },
+              {
+                "name": "南京大学镜像",
+                "url": "https://mirror.nju.edu.cn/gentoo/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20260913T163055Z.iso"
+              },
+              {
+                "name": "浙江大学镜像",
+                "url": "https://mirrors.zju.edu.cn/gentoo/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20260913T163055Z.iso"
+              },
+              {
+                "name": "哈工大镜像",
+                "url": "https://mirrors.hit.edu.cn/gentoo/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20260913T163055Z.iso"
+              },
+              {
+                "name": "kernel.org（国际）",
+                "url": "https://mirrors.edge.kernel.org/gentoo/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20260913T163055Z.iso"
+              },
+              {
+                "name": "Leaseweb（国际）",
+                "url": "https://mirror.leaseweb.net/gentoo/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20260913T163055Z.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20260913T163055Z.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/gentoo/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20260913T163055Z.iso.sha256"
+          }
+        ]
+      }
+    ],
+    "slug": "gentoo",
+    "name": "Gentoo Linux",
+    "rating": 2.6,
+    "ratingNote": "源码编译高度可定制，学习曲线极陡",
+    "country": "全球",
+    "homepage": "https://www.gentoo.org",
+    "description": "源码发行版的代表：通过 Portage 以 ebuild 从源码编译整个系统，可按需裁剪与优化，定制性与性能潜力极高，适合进阶用户。",
+    "releaseModel": "滚动（autobuilds 每周快照）",
+    "rolling": true,
+    "tags": [
+      "desktop",
+      "advanced",
+      "developer",
+      "rolling"
+    ],
+    "logo": "/logos/gentoo.svg",
+    "specs": {
+      "packageManager": "Portage（emerge / ebuild）",
+      "desktop": "自选（源码编译安装）",
+      "cpu": "x86_64",
+      "ram": "2 GB（推荐 4 GB）",
+      "disk": "20 GB",
+      "base": "独立（源码编译）"
+    }
+  },
+  {
+    "versions": [
+      {
+        "version": "10",
+        "lts": false,
+        "files": [
+          {
+            "variant": "Live (GNOME)",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "kernel.org（国际）",
+                "url": "https://mirrors.edge.kernel.org/mageia/iso/10/Mageia-10-Live-GNOME-x86_64/Mageia-10-Live-GNOME-x86_64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/mageia/iso/10/Mageia-10-Live-GNOME-x86_64/Mageia-10-Live-GNOME-x86_64.iso.md5"
+          },
+          {
+            "variant": "Live (KDE Plasma)",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "kernel.org（国际）",
+                "url": "https://mirrors.edge.kernel.org/mageia/iso/10/Mageia-10-Live-Plasma-x86_64/Mageia-10-Live-Plasma-x86_64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/mageia/iso/10/Mageia-10-Live-Plasma-x86_64/Mageia-10-Live-Plasma-x86_64.iso.md5"
+          },
+          {
+            "variant": "Live (XFCE)",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "kernel.org（国际）",
+                "url": "https://mirrors.edge.kernel.org/mageia/iso/10/Mageia-10-Live-Xfce-x86_64/Mageia-10-Live-Xfce-x86_64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/mageia/iso/10/Mageia-10-Live-Xfce-x86_64/Mageia-10-Live-Xfce-x86_64.iso.md5"
+          },
+          {
+            "variant": "经典安装 DVD",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "kernel.org（国际）",
+                "url": "https://mirrors.edge.kernel.org/mageia/iso/10/Mageia-10-x86_64/Mageia-10-x86_64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/mageia/iso/10/Mageia-10-x86_64/Mageia-10-x86_64.iso.md5"
+          }
+        ]
+      },
+      {
+        "version": "9",
+        "lts": false,
+        "files": [
+          {
+            "variant": "Live (GNOME)",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "kernel.org（国际）",
+                "url": "https://mirrors.edge.kernel.org/mageia/iso/9/Mageia-9-Live-GNOME-x86_64/Mageia-9-Live-GNOME-x86_64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/mageia/iso/9/Mageia-9-Live-GNOME-x86_64/Mageia-9-Live-GNOME-x86_64.iso.md5"
+          },
+          {
+            "variant": "Live (KDE Plasma)",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "kernel.org（国际）",
+                "url": "https://mirrors.edge.kernel.org/mageia/iso/9/Mageia-9-Live-Plasma-x86_64/Mageia-9-Live-Plasma-x86_64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/mageia/iso/9/Mageia-9-Live-Plasma-x86_64/Mageia-9-Live-Plasma-x86_64.iso.md5"
+          },
+          {
+            "variant": "Live (XFCE)",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "kernel.org（国际）",
+                "url": "https://mirrors.edge.kernel.org/mageia/iso/9/Mageia-9-Live-Xfce-x86_64/Mageia-9-Live-Xfce-x86_64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/mageia/iso/9/Mageia-9-Live-Xfce-x86_64/Mageia-9-Live-Xfce-x86_64.iso.md5"
+          },
+          {
+            "variant": "经典安装 DVD",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "kernel.org（国际）",
+                "url": "https://mirrors.edge.kernel.org/mageia/iso/9/Mageia-9-x86_64/Mageia-9-x86_64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/mageia/iso/9/Mageia-9-x86_64/Mageia-9-x86_64.iso.md5"
+          }
+        ]
+      }
+    ],
+    "slug": "mageia",
+    "name": "Mageia",
+    "rating": 3.3,
+    "ratingNote": "Mandriva 传承的社区发行版，配置工具完善",
+    "country": "全球",
+    "homepage": "https://www.mageia.org",
+    "description": "由 Mandriva 社区延续而来的法系发行版：Mageia Control Center 配置工具完善，KDE Plasma 体验传统扎实，提供 GNOME/XFCE 等多种 Live 版。",
+    "releaseModel": "约每年一个大版本",
+    "rolling": false,
+    "tags": [
+      "desktop",
+      "stable",
+      "beginner"
+    ],
+    "logo": "/logos/mageia.svg",
+    "specs": {
+      "packageManager": "DNF（RPM）",
+      "desktop": "KDE Plasma / GNOME / XFCE",
+      "cpu": "2 GHz 双核",
+      "ram": "2 GB（推荐 4 GB）",
+      "disk": "20 GB",
+      "base": "Mandriva 传承"
+    }
+  },
+  {
+    "versions": [
+      {
+        "version": "11",
+        "lts": false,
+        "files": [
+          {
+            "variant": "Live (GNOME)",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://downloads.pureos.net/11/gnome/2026-06-12/pureos-11-gnome-live-20260612_amd64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/11/gnome/2026-06-12/pureos-11-gnome-live-20260612_amd64.checksums_sha256.txt"
+          },
+          {
+            "variant": "Live (GNOME, OEM 预装)",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://downloads.pureos.net/11/gnome-oem/2026-06-12/pureos-11-gnome-oem-20260612_amd64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/11/gnome-oem/2026-06-12/pureos-11-gnome-oem-20260612_amd64.checksums_sha256.txt"
+          }
+        ]
+      },
+      {
+        "version": "10",
+        "lts": false,
+        "files": [
+          {
+            "variant": "Live (GNOME)",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://downloads.pureos.net/10/gnome/2023-06-14/pureos-10.3-gnome-live-20230614_amd64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/10/gnome/2023-06-14/pureos-10.3-gnome-live-20230614_amd64.checksums_sha256.txt"
+          },
+          {
+            "variant": "Live (GNOME, OEM 预装)",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://downloads.pureos.net/10/gnome-oem/2023-06-14/pureos-10.3-gnome-oem-20230614_amd64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://mirrors.ustc.edu.cn/10/gnome-oem/2023-06-14/pureos-10.3-gnome-oem-20230614_amd64.checksums_sha256.txt"
+          }
+        ]
+      }
+    ],
+    "slug": "pureos",
+    "name": "PureOS",
+    "rating": 2.9,
+    "ratingNote": "Purism 出品、FSF 认可的纯自由软件发行版",
+    "country": "全球",
+    "homepage": "https://pureos.net",
+    "description": "由 Purism 维护、基于 Debian 的完全自由软件发行版：仅收录自由软件，默认 GNOME 桌面，曾获自由软件基金会（FSF）认可。",
+    "releaseModel": "跟随 Debian 稳定版（约两年一个大版本）",
+    "rolling": false,
+    "tags": [
+      "desktop",
+      "stable",
+      "developer"
+    ],
+    "logo": "/logos/pureos.svg",
+    "specs": {
+      "packageManager": "APT（DEB）",
+      "desktop": "GNOME",
+      "cpu": "2 GHz 双核",
+      "ram": "4 GB",
+      "disk": "20 GB",
+      "base": "Debian（纯自由软件）"
+    }
+  },
+  {
     "slug": "elementary-os",
     "name": "elementary OS",
     "rating": 3.9,
@@ -3040,10 +4255,10 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://dl.elementaryos.org/MTc5MDYxODU2MA==/elementaryos-8.1-stable-arm64.20260219.iso"
+                "url": "https://dl.elementaryos.org/MTc5MDYyMDE5Nw==/elementaryos-8.1-stable-arm64.20260219.iso"
               }
             ],
-            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MDYxODU2MA%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MDYxODU2MA%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso.torrent",
+            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MDYyMDE5Nw%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MDYyMDE5Nw%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso.torrent",
             "checksumUrl": null
           },
           {
@@ -3052,10 +4267,10 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://dl.elementaryos.org/MTc5MDYxODU2MA==/elementaryos-8.1-stable-amd64.20260219.iso"
+                "url": "https://dl.elementaryos.org/MTc5MDYyMDE5Nw==/elementaryos-8.1-stable-amd64.20260219.iso"
               }
             ],
-            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MDYxODU2MA%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MDYxODU2MA%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso.torrent",
+            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MDYyMDE5Nw%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MDYyMDE5Nw%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso.torrent",
             "checksumUrl": null
           }
         ]
@@ -3698,6 +4913,24 @@
               {
                 "name": "官方下载（自动就近）",
                 "url": "https://cdimage.openkylin.top/3.0/openKylin-Desktop-V3.0-20260905-loong64.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://www.openkylin.top/md5.html"
+          }
+        ]
+      },
+      {
+        "version": "2.0 SP2",
+        "lts": false,
+        "files": [
+          {
+            "variant": "Desktop",
+            "arch": "loong64",
+            "mirrors": [
+              {
+                "name": "官方下载（自动就近）",
+                "url": "https://mirrors.dotsrc.org/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-loong64.iso"
               }
             ],
             "torrent": null,

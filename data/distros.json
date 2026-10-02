@@ -1660,6 +1660,12 @@
     "logo": "/logos/ubuntu.svg",
     "versions": [
       {
+        "version": "26.10",
+        "lts": false,
+        "edition": "主线版（GNOME 桌面）",
+        "files": []
+      },
+      {
         "version": "26.04.1",
         "lts": true,
         "edition": "主线版（GNOME 桌面）",
@@ -1703,53 +1709,6 @@
             ],
             "torrent": "https://mirrors.ustc.edu.cn/ubuntu-releases/26.04.1/ubuntu-26.04.1-desktop-amd64.iso.torrent",
             "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-releases/26.04.1/SHA256SUMS"
-          }
-        ]
-      },
-      {
-        "version": "25.10",
-        "lts": false,
-        "edition": "主线版（GNOME 桌面）",
-        "files": [
-          {
-            "variant": "Desktop",
-            "arch": "amd64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
-              },
-              {
-                "name": "kernel.org（国际）",
-                "url": "https://mirrors.edge.kernel.org/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
-              },
-              {
-                "name": "Leaseweb（国际）",
-                "url": "https://mirror.leaseweb.net/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
-              },
-              {
-                "name": "官方源",
-                "url": "https://releases.ubuntu.com/25.10/ubuntu-25.10-desktop-amd64.iso"
-              }
-            ],
-            "torrent": "https://mirrors.ustc.edu.cn/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso.torrent",
-            "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-releases/25.10/SHA256SUMS"
           }
         ]
       },
@@ -3040,10 +2999,10 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://dl.elementaryos.org/MTc5MDg2MTUxNA==/elementaryos-8.1-stable-arm64.20260219.iso"
+                "url": "https://dl.elementaryos.org/MTc5MDk0Nzg5NA==/elementaryos-8.1-stable-arm64.20260219.iso"
               }
             ],
-            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MDg2MTUxNA%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MDg2MTUxNA%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso.torrent",
+            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MDk0Nzg5NA%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MDk0Nzg5NA%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso.torrent",
             "checksumUrl": null
           },
           {
@@ -3052,10 +3011,10 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://dl.elementaryos.org/MTc5MDg2MTUxNA==/elementaryos-8.1-stable-amd64.20260219.iso"
+                "url": "https://dl.elementaryos.org/MTc5MDk0Nzg5NA==/elementaryos-8.1-stable-amd64.20260219.iso"
               }
             ],
-            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MDg2MTUxNA%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MDg2MTUxNA%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso.torrent",
+            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MDk0Nzg5NA%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MDk0Nzg5NA%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso.torrent",
             "checksumUrl": null
           }
         ]
@@ -3727,7 +3686,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirrors.hust.edu.cn/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-arm64.iso"
+                "url": "https://mirrors.163.com/openkylin-cd/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-arm64.iso"
               }
             ],
             "torrent": null,
@@ -3739,7 +3698,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirrors.hust.edu.cn/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-loong64.iso"
+                "url": "https://mirrors.dotsrc.org/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-loong64.iso"
               }
             ],
             "torrent": null,
@@ -4623,6 +4582,10 @@
                 "url": "https://mirrors.rit.edu/haiku/r1beta6/haiku-r1beta6-x86_64-anyboot.iso"
               },
               {
+                "name": "AARNet（国际）",
+                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta6/haiku-r1beta6-x86_64-anyboot.iso"
+              },
+              {
                 "name": "tnonline（国际）",
                 "url": "https://mirrors.tnonline.net/haiku/haiku-release/r1beta6/haiku-r1beta6-x86_64-anyboot.iso"
               }
@@ -4645,6 +4608,10 @@
               {
                 "name": "RIT（国际）",
                 "url": "https://mirrors.rit.edu/haiku/r1beta6/haiku-r1beta6-x86_gcc2h-anyboot.iso"
+              },
+              {
+                "name": "AARNet（国际）",
+                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta6/haiku-r1beta6-x86_gcc2h-anyboot.iso"
               },
               {
                 "name": "tnonline（国际）",
@@ -4703,6 +4670,10 @@
               {
                 "name": "RIT（国际）",
                 "url": "https://mirrors.rit.edu/haiku/r1beta5/haiku-r1beta5-x86_gcc2h-anyboot.iso"
+              },
+              {
+                "name": "AARNet（国际）",
+                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta5/haiku-r1beta5-x86_gcc2h-anyboot.iso"
               },
               {
                 "name": "tnonline（国际）",

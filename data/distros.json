@@ -26,10 +26,6 @@
             "arch": "x86_64",
             "mirrors": [
               {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/cachyos/ISO/desktop/260809/cachyos-desktop-linux-260809.iso"
-              },
-              {
                 "name": "南京大学镜像",
                 "url": "https://mirror.nju.edu.cn/cachyos/ISO/desktop/260809/cachyos-desktop-linux-260809.iso"
               },
@@ -45,10 +41,6 @@
             "variant": "Handheld（掌机版）",
             "arch": "x86_64",
             "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/cachyos/ISO/handheld/260628/cachyos-handheld-linux-260628.iso"
-              },
               {
                 "name": "南京大学镜像",
                 "url": "https://mirror.nju.edu.cn/cachyos/ISO/handheld/260628/cachyos-handheld-linux-260628.iso"
@@ -798,48 +790,6 @@
             ],
             "torrent": null,
             "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.6.0-live/amd64/iso-hybrid/SHA256SUMS"
-          }
-        ]
-      },
-      {
-        "version": "12.15",
-        "lts": true,
-        "files": [
-          {
-            "variant": "DVD (netinst 推荐)",
-            "arch": "amd64",
-            "mirrors": [
-              {
-                "name": "官方归档",
-                "url": "https://cdimage.debian.org/cdimage/archive/12.15.0/amd64/iso-cd/debian-12.15.0-amd64-netinst.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/cdimage/archive/12.15.0/amd64/iso-cd/SHA256SUMS"
-          },
-          {
-            "variant": "DVD (netinst 推荐)",
-            "arch": "arm64",
-            "mirrors": [
-              {
-                "name": "官方归档",
-                "url": "https://cdimage.debian.org/cdimage/archive/12.15.0/arm64/iso-cd/debian-12.15.0-arm64-netinst.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/cdimage/archive/12.15.0/arm64/iso-cd/SHA256SUMS"
-          },
-          {
-            "variant": "DVD (完整 DVD-1)",
-            "arch": "amd64",
-            "mirrors": [
-              {
-                "name": "官方归档",
-                "url": "https://cdimage.debian.org/cdimage/archive/12.15.0/amd64/iso-dvd/debian-12.15.0-amd64-DVD-1.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/cdimage/archive/12.15.0/amd64/iso-dvd/SHA256SUMS"
           }
         ]
       }
@@ -2196,7 +2146,7 @@
     ],
     "versions": [
       {
-        "version": "rolling（44.20260929）",
+        "version": "rolling（44.20261006）",
         "lts": false,
         "files": [
           {
@@ -2209,7 +2159,7 @@
               },
               {
                 "name": "GitHub Releases",
-                "url": "https://github.com/ublue-os/bazzite/releases/tag/44.20260929"
+                "url": "https://github.com/ublue-os/bazzite/releases/tag/44.20261006"
               }
             ],
             "torrent": null,
@@ -3007,10 +2957,10 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://dl.elementaryos.org/MTc5MTIwNzEwMA==/elementaryos-8.1-stable-arm64.20260219.iso"
+                "url": "https://dl.elementaryos.org/MTc5MTI5MzUwNA==/elementaryos-8.1-stable-arm64.20260219.iso"
               }
             ],
-            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MTIwNzEwMA%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MTIwNzEwMA%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso.torrent",
+            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MTI5MzUwNA%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MTI5MzUwNA%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso.torrent",
             "checksumUrl": null
           },
           {
@@ -3019,10 +2969,10 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://dl.elementaryos.org/MTc5MTIwNzEwMA==/elementaryos-8.1-stable-amd64.20260219.iso"
+                "url": "https://dl.elementaryos.org/MTc5MTI5MzUwNA==/elementaryos-8.1-stable-amd64.20260219.iso"
               }
             ],
-            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MTIwNzEwMA%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MTIwNzEwMA%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso.torrent",
+            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MTI5MzUwNA%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MTI5MzUwNA%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso.torrent",
             "checksumUrl": null
           }
         ]
@@ -3682,7 +3632,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirrors.hust.edu.cn/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-x86_64.iso"
+                "url": "https://mirror.nju.edu.cn/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-x86_64.iso"
               }
             ],
             "torrent": null,
@@ -3706,7 +3656,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirrors.163.com/openkylin-cd/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-loong64.iso"
+                "url": "https://mirrors.dotsrc.org/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-loong64.iso"
               }
             ],
             "torrent": null,
@@ -4614,6 +4564,10 @@
                 "url": "https://mirrors.rit.edu/haiku/r1beta6/haiku-r1beta6-x86_gcc2h-anyboot.iso"
               },
               {
+                "name": "AARNet（国际）",
+                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta6/haiku-r1beta6-x86_gcc2h-anyboot.iso"
+              },
+              {
                 "name": "tnonline（国际）",
                 "url": "https://mirrors.tnonline.net/haiku/haiku-release/r1beta6/haiku-r1beta6-x86_gcc2h-anyboot.iso"
               }
@@ -4666,10 +4620,6 @@
               {
                 "name": "RIT（国际）",
                 "url": "https://mirrors.rit.edu/haiku/r1beta5/haiku-r1beta5-x86_gcc2h-anyboot.iso"
-              },
-              {
-                "name": "AARNet（国际）",
-                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta5/haiku-r1beta5-x86_gcc2h-anyboot.iso"
               },
               {
                 "name": "tnonline（国际）",

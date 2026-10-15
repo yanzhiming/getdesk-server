@@ -2,14 +2,15 @@
 
 
 export default async function () {
-  const res = await fetch('https://api.github.com/repos/Vanilla-OS/os/releases?per_page=15', {
-    headers: { 'User-Agent': 'getdesk-updater/0.1', Accept: 'application/vnd.github+json' },
-    redirect: 'follow',
-    signal: AbortSignal.timeout(20000),
-  });
-  if (!res.ok) throw new Error(`GitHub HTTP ${res.status}`);
-  const releases = await res.json();
-  const out = [];
+  const headers = { 'User-Agent': 'getdesk-updater/0.1 (+https://getdesk.top)', Accept: 'application/vnd.github+json' };
+  if (process.env.GITHUB_TOKEN) headers.Authorization = 'Bearer ' + process.env.GITHUB_TOKEN;
+  try {
+    const res = await fetch('https://api.github.com/repos/Vanilla-OS/os/releases?per_page=15', {
+      headers, redirect: 'follow', signal: AbortSignal.timeout(20000),
+    });
+    if (!res.ok) { console.warn(`⚠ vanilla-os: GitHub HTTP ${res.status}，保留原数据`); return []; }
+    const releases = await res.json();
+    const out = [];
   for (const r of releases) {
     if (/rc|beta|alpha/i.test(r.tag_name)) continue;
     const files = [];
@@ -29,6 +30,10 @@ export default async function () {
     if (out.length >= 2) break;
   }
   return out;
+  } catch (e) {
+    console.warn(`⚠ vanilla-os: 抓取失败(${e.message})，保留原数据`);
+    return [];
+  }
 }
 
 // Linux Mint：一个发行版两条产品线——主线（/stable/，基于 Ubuntu）与 LMDE（/debian/，基于 Debian）

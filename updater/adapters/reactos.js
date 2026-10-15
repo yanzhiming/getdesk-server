@@ -5,14 +5,15 @@
 // 另提供 SourceForge 官方镜像入口。
 
 export default async function () {
-  const res = await fetch('https://api.github.com/repos/reactos/reactos/releases?per_page=10', {
-    headers: { 'User-Agent': 'getdesk-updater/0.1', Accept: 'application/vnd.github+json' },
-    redirect: 'follow',
-    signal: AbortSignal.timeout(20000),
-  });
-  if (!res.ok) throw new Error('GitHub HTTP ' + res.status);
-  const releases = await res.json();
-  const out = [];
+  const headers = { 'User-Agent': 'getdesk-updater/0.1 (+https://getdesk.top)', Accept: 'application/vnd.github+json' };
+  if (process.env.GITHUB_TOKEN) headers.Authorization = 'Bearer ' + process.env.GITHUB_TOKEN;
+  try {
+    const res = await fetch('https://api.github.com/repos/reactos/reactos/releases?per_page=10', {
+      headers, redirect: 'follow', signal: AbortSignal.timeout(20000),
+    });
+    if (!res.ok) { console.warn(`⚠ reactos: GitHub HTTP ${res.status}，保留原数据`); return []; }
+    const releases = await res.json();
+    const out = [];
   for (const r of releases) {
     if (r.prerelease || !/-release$/.test(r.tag_name)) continue;
     const files = [];
@@ -35,4 +36,8 @@ export default async function () {
     if (out.length >= 2) break;
   }
   return out;
+  } catch (e) {
+    console.warn(`⚠ reactos: 抓取失败(${e.message})，保留原数据`);
+    return [];
+  }
 }

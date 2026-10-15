@@ -24,7 +24,11 @@ export async function runUpdate() {
     if (!adapter) continue;
     try {
       const versions = await adapter();
-      if (versions?.length && versions.some((v) => v.files.length)) {
+      // 丢弃未解析到任何 ISO 的版本：镜像目录可能只有 Beta/快照 ISO（如 Ubuntu 26.10
+      // 处于 Beta 阶段、稳定版 ISO 尚未发布），适配器匹配不到时不应写入空 files 的条目，
+      // 否则前端会显示一个“没有匹配的镜像”的版本。待正式版 ISO 上线后该版本会自动出现。
+      const valid = (versions ?? []).filter((v) => v.files?.length);
+      if (valid.length) {
         // 版本级 specs 属于人工维护内容，适配器不产出；替换前先记录下来，
         // 之后按“版本号相同优先、否则按原索引回填”，避免每日更新把它们冲掉
         const prevVersions = d.versions ?? [];
@@ -32,13 +36,13 @@ export async function runUpdate() {
           prevVersions.filter((v) => v.specs).map((v) => [v.version, v.specs])
         );
         const prevSpecsByIndex = prevVersions.filter((v) => v.specs).map((v) => v.specs);
-        d.versions = versions.map(({ released, eol, codename, ...v }) => v);
+        d.versions = valid.map(({ released, eol, codename, ...v }) => v);
         d.versions.forEach((v, i) => {
           if (v.specs) return;
           const specs = prevSpecsByVersion.get(v.version) ?? prevSpecsByIndex[i];
           if (specs) v.specs = specs;
         });
-        console.log(`✓ ${d.slug}: ${versions.map((v) => `${v.version}(${v.files.length} 文件)`).join(', ')}`);
+        console.log(`✓ ${d.slug}: ${valid.map((v) => `${v.version}(${v.files.length} 文件)`).join(', ')}`);
       } else {
         console.warn(`⚠ ${d.slug}: 未发现文件，保留原数据`);
       }

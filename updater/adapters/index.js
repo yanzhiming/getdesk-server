@@ -47,16 +47,18 @@ const ADAPTERS = {
   ubuntu,
   debian,
   fedora,
+  // 故意休眠（搁置）：暂不符合桌面发行收录标准，勿擅自接线或删除
   'rocky-linux': rockyLinux,
-  almalinux,
+  almalinux, // 故意休眠（搁置）
   opensuse: openSuse,
   'linux-mint': mint,
+  // 故意休眠（搁置）：暂不符合桌面发行收录标准，勿擅自接线或删除
   'arch-linux': arch,
   'centos-stream': centosStream,
-  gentoo,
-  mageia,
+  gentoo, // 故意休眠（搁置）
+  mageia, // 故意休眠（搁置）
   'kde-neon': kdeNeon,
-  pureos,
+  pureos, // 故意休眠（搁置）：暂不符合桌面发行收录标准，勿擅自接线或删除
   'vanilla-os': vanillaOs,
   deepin,
   'kali-linux': kali,
@@ -72,7 +74,7 @@ const ADAPTERS = {
   'mx-linux': mxLinux,
   openkylin: openKylin,
   nixos,
-  steamos,
+  steamos, // 故意休眠（搁置）：暂不符合桌面发行收录标准，勿擅自接线或删除
   cachyos,
   omarchy,
   endeavouros,

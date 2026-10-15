@@ -21,6 +21,8 @@ const ARCH = {
 };
 // 预发布/其它产品线目录不收录
 const SKIP = /(beta|alpha|rc\d*|deepin|maintenance|daily)/i;
+// 明确废弃/误发布/需下架的版本：避免更新时被重新抓回（如 25.4.1 为旧版本）
+const SKIP_VERSIONS = new Set(['25.4.1']);
 
 // 镜像站是 Apache 目录索引（href="./xxx.iso"），SourceForge 的 href 里 ISO 名在中间
 // （/files/<版本>/<ISO>/download），故都从 href 中正则提取文件名而不是取末段
@@ -67,7 +69,7 @@ async function headOk2(url) {
 export default async function () {
   const rootHtml = await fetchText(CHANNELS[0].base);
   const versions = [...new Set([...rootHtml.matchAll(/href="\.\/([^"/]+)\/"/g)].map((m) => m[1]))]
-    .filter((v) => /^\d+(\.\d+)*$/.test(v) && !SKIP.test(v))
+    .filter((v) => /^\d+(\.\d+)*$/.test(v) && !SKIP.test(v) && !SKIP_VERSIONS.has(v))
     .sort((a, b) => b.localeCompare(a, undefined, { numeric: true }))
     .slice(0, 2);
 

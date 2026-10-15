@@ -3,21 +3,25 @@ import { USTC, sleep, listDir, buildFile, top2ByMajor } from '../lib.js';
 export default async function () {
   const top2 = top2ByMajor((await listDir(USTC, '/ubuntu-releases/')).dirs
     .filter((v) => /^\d{2}\.\d{2}(\.\d+)?$/.test(v)));
-  const main = await Promise.all(top2.map(async (v) => {
+  // 未发布版本（如 26.10 处于 Beta）目录只有带 -beta- 的快照 ISO，正则匹配不到，
+  // 此时不应写入一个 files 为空的版本条目，返回 null 由下方 filter 丢弃；
+  // 待正式版稳定 ISO 上线后该版本会自动出现。
+  const main = (await Promise.all(top2.map(async (v) => {
     const dirPath = `/ubuntu-releases/${v}/`;
     const { files } = await listDir(USTC, dirPath);
-    const ver = { version: v, lts: /\d+[02468]\.04/.test(v), edition: '主线版（GNOME 桌面）', files: [] };
     // 目录里可能同时有原始版与点版本 ISO（26.04 与 26.04.1），每个架构只保留文件名最新的
     const byArch = new Map();
     for (const f of files) {
       const m = f.match(/^ubuntu-[\d.]+-desktop-(amd64|arm64)\.iso$/);
       if (m && (!byArch.has(m[1]) || f > byArch.get(m[1]))) byArch.set(m[1], f);
     }
+    if (!byArch.size) return null;
+    const ver = { version: v, lts: /\d+[02468]\.04/.test(v), edition: '主线版（GNOME 桌面）', files: [] };
     for (const [arch, f] of byArch) {
       ver.files.push(buildFile({ variant: 'Desktop', arch, mirrorPath: dirPath + f, names: files, dirPath }));
     }
     return ver;
-  }));
+  }))).filter(Boolean);
 
   // 官方风味版：/ubuntu-cdimage/<flavor>/releases/<版本>/release/
   // （26.10 等未发布版本目录只有 snapshot-N/ 快照，ISO 正则不匹配会被自然跳过）

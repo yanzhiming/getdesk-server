@@ -18,7 +18,9 @@ export default async function () {
         'curl', ['-s', '-I', '-L', '--max-time', '15', '-o', '/dev/null', '-w', '%{url_effective}', url],
         { timeout: 20000 }
       );
-      return /^https?:\/\//i.test(stdout) ? stdout : null;
+      const u = stdout.trim();
+      // 仅当最终跳转目标是真实 ISO 才采用，避免把 PHP 下载页（200 而非 302）当 ISO 写入
+      return /^https?:\/\//i.test(u) && /\.iso$/i.test(u) ? u : null;
     } catch { return null; }
   }
   const byVersion = new Map();

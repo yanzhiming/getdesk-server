@@ -16,12 +16,12 @@ function curlText(url) {
     .then(({ stdout }) => stdout);
 }
 
-export async function fetchText(url) {
+export async function fetchText(url, headers) {
   // 本机直连部分海外源（如 cdimage.debian.org）会超时，curl 可达时兜底
   try {
     const res = await fetch(url, {
       redirect: 'follow',
-      headers: { 'User-Agent': 'getdesk-updater/0.1 (+https://getdesk.top)' },
+      headers: { 'User-Agent': 'getdesk-updater/0.1 (+https://getdesk.top)', ...(headers || {}) },
       signal: AbortSignal.timeout(20000),
     });
     if (res.ok) return res.text();

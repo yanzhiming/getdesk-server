@@ -5,7 +5,7 @@ import { fetchText } from '../lib.js';
 
 export default async function () {
   const html = await fetchText('https://nixos.org/download/');
-  const m = html.match(/channels\.nixos\.org\/(nixos-(\d{2}\.0[15]))\/latest-nixos-graphical-x86_64-linux\.iso/);
+  const m = html.match(/channels\.nixos\.org\/(nixos-(\d{2}\.(0[15]|11)))\/latest-nixos-graphical-x86_64-linux\.iso/);
   if (!m) return [];
   const ver = m[2];
   const [yy, mm] = ver.split('.').map(Number);

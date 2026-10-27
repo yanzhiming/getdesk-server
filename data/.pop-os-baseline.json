@@ -14,5 +14,15 @@
       "intel": 58,
       "nvidia": 58
     }
+  },
+  "26.04": {
+    "amd64": {
+      "generic": 1,
+      "nvidia": 1
+    },
+    "arm64": {
+      "generic": 1,
+      "nvidia": 1
+    }
   }
 }

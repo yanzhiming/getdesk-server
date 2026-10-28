@@ -3390,10 +3390,10 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://dl.elementaryos.org/MTc5MzEwNzkxMw==/elementaryos-8.1-stable-arm64.20260219.iso"
+                "url": "https://dl.elementaryos.org/MTc5MzE5NDM1NA==/elementaryos-8.1-stable-arm64.20260219.iso"
               }
             ],
-            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MzEwNzkxMw%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MzEwNzkxMw%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso.torrent",
+            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MzE5NDM1NA%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MzE5NDM1NA%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso.torrent",
             "checksumUrl": null
           },
           {
@@ -3402,10 +3402,10 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://dl.elementaryos.org/MTc5MzEwNzkxMw==/elementaryos-8.1-stable-amd64.20260219.iso"
+                "url": "https://dl.elementaryos.org/MTc5MzE5NDM1NA==/elementaryos-8.1-stable-amd64.20260219.iso"
               }
             ],
-            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MzEwNzkxMw%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MzEwNzkxMw%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso.torrent",
+            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MzE5NDM1NA%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MzE5NDM1NA%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso.torrent",
             "checksumUrl": null
           }
         ]
@@ -4065,7 +4065,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirrors.hust.edu.cn/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-x86_64.iso"
+                "url": "https://mirrors.dotsrc.org/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-x86_64.iso"
               }
             ],
             "torrent": null,
@@ -4077,7 +4077,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirrors.163.com/openkylin-cd/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-arm64.iso"
+                "url": "https://mirrors.dotsrc.org/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-arm64.iso"
               }
             ],
             "torrent": null,
@@ -4089,7 +4089,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirrors.hust.edu.cn/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-loong64.iso"
+                "url": "https://mirrors.dotsrc.org/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-loong64.iso"
               }
             ],
             "torrent": null,
@@ -4901,10 +4901,6 @@
                 "url": "https://mirrors.rit.edu/haiku/r1beta5/haiku-r1beta5-x86_64-anyboot.iso"
               },
               {
-                "name": "AARNet（国际）",
-                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta5/haiku-r1beta5-x86_64-anyboot.iso"
-              },
-              {
                 "name": "tnonline（国际）",
                 "url": "https://mirrors.tnonline.net/haiku/haiku-release/r1beta5/haiku-r1beta5-x86_64-anyboot.iso"
               }
@@ -4923,6 +4919,10 @@
               {
                 "name": "OSUOSL（国际）",
                 "url": "https://ftp.osuosl.org/pub/haiku/r1beta5/haiku-r1beta5-x86_gcc2h-anyboot.iso"
+              },
+              {
+                "name": "RIT（国际）",
+                "url": "https://mirrors.rit.edu/haiku/r1beta5/haiku-r1beta5-x86_gcc2h-anyboot.iso"
               },
               {
                 "name": "tnonline（国际）",
@@ -4959,6 +4959,44 @@
       "beginner"
     ],
     "versions": [
+      {
+        "version": "26.2-R15.1p6",
+        "lts": false,
+        "files": [
+          {
+            "variant": "MATE 桌面",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://download.ghostbsd.org/releases/amd64/26.2-R15.1p6/GhostBSD-26.2-R15.1p6.iso"
+              },
+              {
+                "name": "官方镜像（法国）",
+                "url": "https://download.fr.ghostbsd.org/releases/amd64/26.2-R15.1p6/GhostBSD-26.2-R15.1p6.iso"
+              }
+            ],
+            "torrent": "https://download.ghostbsd.org/releases/amd64/26.2-R15.1p6/GhostBSD-26.2-R15.1p6.iso.torrent",
+            "checksumUrl": "https://download.ghostbsd.org/releases/amd64/26.2-R15.1p6/GhostBSD-26.2-R15.1p6.iso.sha256"
+          },
+          {
+            "variant": "XFCE 桌面",
+            "arch": "amd64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://download.ghostbsd.org/releases/amd64/26.2-R15.1p6/GhostBSD-26.2-R15.1p6-XFCE.iso"
+              },
+              {
+                "name": "官方镜像（法国）",
+                "url": "https://download.fr.ghostbsd.org/releases/amd64/26.2-R15.1p6/GhostBSD-26.2-R15.1p6-XFCE.iso"
+              }
+            ],
+            "torrent": "https://download.ghostbsd.org/releases/amd64/26.2-R15.1p6/GhostBSD-26.2-R15.1p6-XFCE.iso.torrent",
+            "checksumUrl": "https://download.ghostbsd.org/releases/amd64/26.2-R15.1p6/GhostBSD-26.2-R15.1p6-XFCE.iso.sha256"
+          }
+        ]
+      },
       {
         "version": "26.1-R15.0p2",
         "lts": false,
@@ -5010,60 +5048,6 @@
             ],
             "torrent": "https://download.ghostbsd.org/releases/amd64/26.1-R15.0p2/GhostBSD-26.1-R15.0p2-GERSHWIN.iso.torrent",
             "checksumUrl": "https://download.ghostbsd.org/releases/amd64/26.1-R15.0p2/GhostBSD-26.1-R15.0p2-GERSHWIN.iso.sha256"
-          }
-        ]
-      },
-      {
-        "version": "25.02-R14.3p2",
-        "lts": false,
-        "files": [
-          {
-            "variant": "MATE 桌面",
-            "arch": "amd64",
-            "mirrors": [
-              {
-                "name": "官方源",
-                "url": "https://download.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2.iso"
-              },
-              {
-                "name": "官方镜像（法国）",
-                "url": "https://download.fr.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2.iso"
-              }
-            ],
-            "torrent": "https://download.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2.iso.torrent",
-            "checksumUrl": "https://download.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2.iso.sha256"
-          },
-          {
-            "variant": "XFCE 桌面",
-            "arch": "amd64",
-            "mirrors": [
-              {
-                "name": "官方源",
-                "url": "https://download.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2-XFCE.iso"
-              },
-              {
-                "name": "官方镜像（法国）",
-                "url": "https://download.fr.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2-XFCE.iso"
-              }
-            ],
-            "torrent": "https://download.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2-XFCE.iso.torrent",
-            "checksumUrl": "https://download.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2-XFCE.iso.sha256"
-          },
-          {
-            "variant": "Gershwin 桌面",
-            "arch": "amd64",
-            "mirrors": [
-              {
-                "name": "官方源",
-                "url": "https://download.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2-GERSHWIN.iso"
-              },
-              {
-                "name": "官方镜像（法国）",
-                "url": "https://download.fr.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2-GERSHWIN.iso"
-              }
-            ],
-            "torrent": "https://download.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2-GERSHWIN.iso.torrent",
-            "checksumUrl": "https://download.ghostbsd.org/releases/amd64/25.02-R14.3p2/GhostBSD-25.02-R14.3p2-GERSHWIN.iso.sha256"
           }
         ]
       }

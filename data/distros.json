@@ -1249,332 +1249,6 @@
             "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/44/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-44-1.7-x86_64-CHECKSUM"
           }
         ]
-      },
-      {
-        "version": "43",
-        "lts": false,
-        "files": [
-          {
-            "variant": "Workstation",
-            "arch": "x86_64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/fedora/releases/43/Workstation/x86_64/iso/Fedora-Workstation-Live-43-1.6.x86_64.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/43/Workstation/x86_64/iso/Fedora-Workstation-Live-43-1.6.x86_64.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/fedora/releases/43/Workstation/x86_64/iso/Fedora-Workstation-Live-43-1.6.x86_64.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/fedora/releases/43/Workstation/x86_64/iso/Fedora-Workstation-Live-43-1.6.x86_64.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/fedora/releases/43/Workstation/x86_64/iso/Fedora-Workstation-Live-43-1.6.x86_64.iso"
-              },
-              {
-                "name": "腾讯云镜像",
-                "url": "https://mirrors.cloud.tencent.com/fedora/releases/43/Workstation/x86_64/iso/Fedora-Workstation-Live-43-1.6.x86_64.iso"
-              },
-              {
-                "name": "Leaseweb（国际）",
-                "url": "https://mirror.leaseweb.net/fedora/releases/43/Workstation/x86_64/iso/Fedora-Workstation-Live-43-1.6.x86_64.iso"
-              },
-              {
-                "name": "官方源",
-                "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/43/Workstation/x86_64/iso/Fedora-Workstation-Live-43-1.6.x86_64.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/43/Workstation/x86_64/iso/Fedora-Workstation-43-1.6-x86_64-CHECKSUM"
-          },
-          {
-            "variant": "Workstation",
-            "arch": "aarch64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/fedora/releases/43/Workstation/aarch64/iso/Fedora-Workstation-Live-43-1.6.aarch64.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/43/Workstation/aarch64/iso/Fedora-Workstation-Live-43-1.6.aarch64.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/fedora/releases/43/Workstation/aarch64/iso/Fedora-Workstation-Live-43-1.6.aarch64.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/fedora/releases/43/Workstation/aarch64/iso/Fedora-Workstation-Live-43-1.6.aarch64.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/fedora/releases/43/Workstation/aarch64/iso/Fedora-Workstation-Live-43-1.6.aarch64.iso"
-              },
-              {
-                "name": "腾讯云镜像",
-                "url": "https://mirrors.cloud.tencent.com/fedora/releases/43/Workstation/aarch64/iso/Fedora-Workstation-Live-43-1.6.aarch64.iso"
-              },
-              {
-                "name": "Leaseweb（国际）",
-                "url": "https://mirror.leaseweb.net/fedora/releases/43/Workstation/aarch64/iso/Fedora-Workstation-Live-43-1.6.aarch64.iso"
-              },
-              {
-                "name": "官方源",
-                "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/43/Workstation/aarch64/iso/Fedora-Workstation-Live-43-1.6.aarch64.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/43/Workstation/aarch64/iso/Fedora-Workstation-43-1.6-aarch64-CHECKSUM"
-          },
-          {
-            "variant": "KDE Plasma",
-            "arch": "x86_64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/fedora/releases/43/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-43-1.6.x86_64.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/43/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-43-1.6.x86_64.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/fedora/releases/43/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-43-1.6.x86_64.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/fedora/releases/43/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-43-1.6.x86_64.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/fedora/releases/43/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-43-1.6.x86_64.iso"
-              },
-              {
-                "name": "腾讯云镜像",
-                "url": "https://mirrors.cloud.tencent.com/fedora/releases/43/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-43-1.6.x86_64.iso"
-              },
-              {
-                "name": "Leaseweb（国际）",
-                "url": "https://mirror.leaseweb.net/fedora/releases/43/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-43-1.6.x86_64.iso"
-              },
-              {
-                "name": "官方源",
-                "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/43/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-43-1.6.x86_64.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/43/KDE/x86_64/iso/Fedora-KDE-43-1.6-x86_64-CHECKSUM"
-          },
-          {
-            "variant": "Silverblue（原子·GNOME）",
-            "arch": "x86_64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/fedora/releases/43/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/43/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/fedora/releases/43/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/fedora/releases/43/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/fedora/releases/43/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "腾讯云镜像",
-                "url": "https://mirrors.cloud.tencent.com/fedora/releases/43/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "Leaseweb（国际）",
-                "url": "https://mirror.leaseweb.net/fedora/releases/43/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "官方源",
-                "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/43/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-43-1.6.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/43/Silverblue/x86_64/iso/Fedora-Silverblue-43-1.6-x86_64-CHECKSUM"
-          },
-          {
-            "variant": "Kinoite（原子·KDE Plasma）",
-            "arch": "x86_64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/fedora/releases/43/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/43/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/fedora/releases/43/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/fedora/releases/43/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/fedora/releases/43/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "腾讯云镜像",
-                "url": "https://mirrors.cloud.tencent.com/fedora/releases/43/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "Leaseweb（国际）",
-                "url": "https://mirror.leaseweb.net/fedora/releases/43/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "官方源",
-                "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/43/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-43-1.6.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/43/Kinoite/x86_64/iso/Fedora-Kinoite-43-1.6-x86_64-CHECKSUM"
-          },
-          {
-            "variant": "Sericea（原子·Sway）",
-            "arch": "x86_64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/fedora/releases/43/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/43/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/fedora/releases/43/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/fedora/releases/43/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/fedora/releases/43/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "腾讯云镜像",
-                "url": "https://mirrors.cloud.tencent.com/fedora/releases/43/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "Leaseweb（国际）",
-                "url": "https://mirror.leaseweb.net/fedora/releases/43/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "官方源",
-                "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/43/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-43-1.6.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/43/Sericea/x86_64/iso/Fedora-Sericea-43-1.6-x86_64-CHECKSUM"
-          },
-          {
-            "variant": "Onyx（原子·Budgie）",
-            "arch": "x86_64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/fedora/releases/43/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/43/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/fedora/releases/43/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/fedora/releases/43/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/fedora/releases/43/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "腾讯云镜像",
-                "url": "https://mirrors.cloud.tencent.com/fedora/releases/43/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "Leaseweb（国际）",
-                "url": "https://mirror.leaseweb.net/fedora/releases/43/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "官方源",
-                "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/43/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-43-1.6.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/43/Onyx/x86_64/iso/Fedora-Onyx-43-1.6-x86_64-CHECKSUM"
-          },
-          {
-            "variant": "COSMIC Atomic（原子·COSMIC）",
-            "arch": "x86_64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/fedora/releases/43/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/43/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/fedora/releases/43/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/fedora/releases/43/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/fedora/releases/43/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "腾讯云镜像",
-                "url": "https://mirrors.cloud.tencent.com/fedora/releases/43/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "Leaseweb（国际）",
-                "url": "https://mirror.leaseweb.net/fedora/releases/43/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-43-1.6.iso"
-              },
-              {
-                "name": "官方源",
-                "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/43/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-43-1.6.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/fedora/releases/43/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-43-1.6-x86_64-CHECKSUM"
-          }
-        ]
       }
     ],
     "specs": {
@@ -3390,10 +3064,10 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://dl.elementaryos.org/MTc5MzYyNjMxNw==/elementaryos-8.1-stable-arm64.20260219.iso"
+                "url": "https://dl.elementaryos.org/MTc5MzcxMjcyOQ==/elementaryos-8.1-stable-arm64.20260219.iso"
               }
             ],
-            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MzYyNjMxNw%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MzYyNjMxNw%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso.torrent",
+            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MzcxMjcyOQ%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MzcxMjcyOQ%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso.torrent",
             "checksumUrl": null
           },
           {
@@ -3402,10 +3076,10 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://dl.elementaryos.org/MTc5MzYyNjMxNw==/elementaryos-8.1-stable-amd64.20260219.iso"
+                "url": "https://dl.elementaryos.org/MTc5MzcxMjcyOQ==/elementaryos-8.1-stable-amd64.20260219.iso"
               }
             ],
-            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MzYyNjMxNw%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MzYyNjMxNw%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso.torrent",
+            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MzcxMjcyOQ%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5MzcxMjcyOQ%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso.torrent",
             "checksumUrl": null
           }
         ]
@@ -4077,7 +3751,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirrors.hust.edu.cn/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-arm64.iso"
+                "url": "https://mirrors.dotsrc.org/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-arm64.iso"
               }
             ],
             "torrent": null,
@@ -4089,7 +3763,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirrors.dotsrc.org/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-loong64.iso"
+                "url": "https://mirrors.hust.edu.cn/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-loong64.iso"
               }
             ],
             "torrent": null,
@@ -4847,10 +4521,6 @@
                 "url": "https://mirrors.rit.edu/haiku/r1beta6/haiku-r1beta6-x86_64-anyboot.iso"
               },
               {
-                "name": "AARNet（国际）",
-                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta6/haiku-r1beta6-x86_64-anyboot.iso"
-              },
-              {
                 "name": "tnonline（国际）",
                 "url": "https://mirrors.tnonline.net/haiku/haiku-release/r1beta6/haiku-r1beta6-x86_64-anyboot.iso"
               }
@@ -4873,6 +4543,10 @@
               {
                 "name": "RIT（国际）",
                 "url": "https://mirrors.rit.edu/haiku/r1beta6/haiku-r1beta6-x86_gcc2h-anyboot.iso"
+              },
+              {
+                "name": "AARNet（国际）",
+                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta6/haiku-r1beta6-x86_gcc2h-anyboot.iso"
               },
               {
                 "name": "tnonline（国际）",
@@ -4931,6 +4605,10 @@
               {
                 "name": "RIT（国际）",
                 "url": "https://mirrors.rit.edu/haiku/r1beta5/haiku-r1beta5-x86_gcc2h-anyboot.iso"
+              },
+              {
+                "name": "AARNet（国际）",
+                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta5/haiku-r1beta5-x86_gcc2h-anyboot.iso"
               },
               {
                 "name": "tnonline（国际）",

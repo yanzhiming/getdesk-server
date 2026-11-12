@@ -463,7 +463,7 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://iso.pop-os.org/26.04/amd64/generic/2/pop-os_26.04_amd64_generic_2.iso"
+                "url": "https://iso.pop-os.org/26.04/amd64/generic/4/pop-os_26.04_amd64_generic_4.iso"
               }
             ],
             "torrent": null,
@@ -475,7 +475,7 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://iso.pop-os.org/26.04/amd64/nvidia/2/pop-os_26.04_amd64_nvidia_2.iso"
+                "url": "https://iso.pop-os.org/26.04/amd64/nvidia/4/pop-os_26.04_amd64_nvidia_4.iso"
               }
             ],
             "torrent": null,
@@ -2531,7 +2531,7 @@
     ],
     "versions": [
       {
-        "version": "rolling（45.20261111）",
+        "version": "rolling（45.20261112）",
         "lts": false,
         "files": [
           {
@@ -2544,7 +2544,7 @@
               },
               {
                 "name": "GitHub Releases",
-                "url": "https://github.com/ublue-os/bazzite/releases/tag/45.20261111"
+                "url": "https://github.com/ublue-os/bazzite/releases/tag/45.20261112"
               }
             ],
             "torrent": null,
@@ -3342,10 +3342,10 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://dl.elementaryos.org/MTc5NDQwMzkyOA==/elementaryos-8.1-stable-arm64.20260219.iso"
+                "url": "https://dl.elementaryos.org/MTc5NDQ5MDMxNw==/elementaryos-8.1-stable-arm64.20260219.iso"
               }
             ],
-            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5NDQwMzkyOA%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5NDQwMzkyOA%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso.torrent",
+            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5NDQ5MDMxNw%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5NDQ5MDMxNw%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso.torrent",
             "checksumUrl": null
           },
           {
@@ -3354,10 +3354,10 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://dl.elementaryos.org/MTc5NDQwMzkyOA==/elementaryos-8.1-stable-amd64.20260219.iso"
+                "url": "https://dl.elementaryos.org/MTc5NDQ5MDMxNw==/elementaryos-8.1-stable-amd64.20260219.iso"
               }
             ],
-            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5NDQwMzkyOA%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5NDQwMzkyOA%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso.torrent",
+            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5NDQ5MDMxNw%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5NDQ5MDMxNw%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso.torrent",
             "checksumUrl": null
           }
         ]
@@ -4041,7 +4041,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirrors.hust.edu.cn/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-loong64.iso"
+                "url": "https://mirrors.163.com/openkylin-cd/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-loong64.iso"
               }
             ],
             "torrent": null,
@@ -4276,7 +4276,7 @@
     "logo": "/logos/deepin.svg",
     "versions": [
       {
-        "version": "25.2.0",
+        "version": "25.3.0",
         "lts": false,
         "files": [
           {
@@ -4285,31 +4285,31 @@
             "mirrors": [
               {
                 "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/deepin-cd/releases/25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso"
+                "url": "https://mirrors.ustc.edu.cn/deepin-cd/releases/25.3.0/amd64/deepin-desktop-community-25.3.0-amd64.iso"
               },
               {
                 "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/releases/25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso"
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/releases/25.3.0/amd64/deepin-desktop-community-25.3.0-amd64.iso"
               },
               {
                 "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/deepin-cd/releases/25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso"
+                "url": "https://mirror.nju.edu.cn/deepin-cd/releases/25.3.0/amd64/deepin-desktop-community-25.3.0-amd64.iso"
               },
               {
                 "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/deepin-cd/releases/25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso"
+                "url": "https://mirrors.zju.edu.cn/deepin-cd/releases/25.3.0/amd64/deepin-desktop-community-25.3.0-amd64.iso"
               },
               {
                 "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/deepin-cd/releases/25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso"
+                "url": "https://mirrors.hit.edu.cn/deepin-cd/releases/25.3.0/amd64/deepin-desktop-community-25.3.0-amd64.iso"
               },
               {
                 "name": "官方源",
-                "url": "https://cdimage.deepin.com/releases/25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso"
+                "url": "https://cdimage.deepin.com/releases/25.3.0/amd64/deepin-desktop-community-25.3.0-amd64.iso"
               }
             ],
             "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/deepin-cd/releases/25.2.0/amd64/MD5SUMS"
+            "checksumUrl": "https://mirrors.ustc.edu.cn/deepin-cd/releases/25.3.0/amd64/MD5SUMS"
           },
           {
             "variant": "社区版 Desktop",
@@ -4317,31 +4317,31 @@
             "mirrors": [
               {
                 "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/deepin-cd/releases/25.2.0/arm64/deepin-desktop-community-25.2.0-arm64.iso"
+                "url": "https://mirrors.ustc.edu.cn/deepin-cd/releases/25.3.0/arm64/deepin-desktop-community-25.3.0-arm64.iso"
               },
               {
                 "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/releases/25.2.0/arm64/deepin-desktop-community-25.2.0-arm64.iso"
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/releases/25.3.0/arm64/deepin-desktop-community-25.3.0-arm64.iso"
               },
               {
                 "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/deepin-cd/releases/25.2.0/arm64/deepin-desktop-community-25.2.0-arm64.iso"
+                "url": "https://mirror.nju.edu.cn/deepin-cd/releases/25.3.0/arm64/deepin-desktop-community-25.3.0-arm64.iso"
               },
               {
                 "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/deepin-cd/releases/25.2.0/arm64/deepin-desktop-community-25.2.0-arm64.iso"
+                "url": "https://mirrors.zju.edu.cn/deepin-cd/releases/25.3.0/arm64/deepin-desktop-community-25.3.0-arm64.iso"
               },
               {
                 "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/deepin-cd/releases/25.2.0/arm64/deepin-desktop-community-25.2.0-arm64.iso"
+                "url": "https://mirrors.hit.edu.cn/deepin-cd/releases/25.3.0/arm64/deepin-desktop-community-25.3.0-arm64.iso"
               },
               {
                 "name": "官方源",
-                "url": "https://cdimage.deepin.com/releases/25.2.0/arm64/deepin-desktop-community-25.2.0-arm64.iso"
+                "url": "https://cdimage.deepin.com/releases/25.3.0/arm64/deepin-desktop-community-25.3.0-arm64.iso"
               }
             ],
             "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/deepin-cd/releases/25.2.0/arm64/MD5SUMS"
+            "checksumUrl": "https://mirrors.ustc.edu.cn/deepin-cd/releases/25.3.0/arm64/MD5SUMS"
           },
           {
             "variant": "社区版 Desktop",
@@ -4349,31 +4349,31 @@
             "mirrors": [
               {
                 "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/deepin-cd/releases/25.2.0/loong64/deepin-desktop-community-25.2.0-loong64.iso"
+                "url": "https://mirrors.ustc.edu.cn/deepin-cd/releases/25.3.0/loong64/deepin-desktop-community-25.3.0-loong64.iso"
               },
               {
                 "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/releases/25.2.0/loong64/deepin-desktop-community-25.2.0-loong64.iso"
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/releases/25.3.0/loong64/deepin-desktop-community-25.3.0-loong64.iso"
               },
               {
                 "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/deepin-cd/releases/25.2.0/loong64/deepin-desktop-community-25.2.0-loong64.iso"
+                "url": "https://mirror.nju.edu.cn/deepin-cd/releases/25.3.0/loong64/deepin-desktop-community-25.3.0-loong64.iso"
               },
               {
                 "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/deepin-cd/releases/25.2.0/loong64/deepin-desktop-community-25.2.0-loong64.iso"
+                "url": "https://mirrors.zju.edu.cn/deepin-cd/releases/25.3.0/loong64/deepin-desktop-community-25.3.0-loong64.iso"
               },
               {
                 "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/deepin-cd/releases/25.2.0/loong64/deepin-desktop-community-25.2.0-loong64.iso"
+                "url": "https://mirrors.hit.edu.cn/deepin-cd/releases/25.3.0/loong64/deepin-desktop-community-25.3.0-loong64.iso"
               },
               {
                 "name": "官方源",
-                "url": "https://cdimage.deepin.com/releases/25.2.0/loong64/deepin-desktop-community-25.2.0-loong64.iso"
+                "url": "https://cdimage.deepin.com/releases/25.3.0/loong64/deepin-desktop-community-25.3.0-loong64.iso"
               }
             ],
             "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/deepin-cd/releases/25.2.0/loong64/MD5SUMS"
+            "checksumUrl": "https://mirrors.ustc.edu.cn/deepin-cd/releases/25.3.0/loong64/MD5SUMS"
           },
           {
             "variant": "社区版 Desktop",
@@ -4381,31 +4381,31 @@
             "mirrors": [
               {
                 "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/deepin-cd/releases/25.2.0/riscv64/deepin-desktop-community-25.2.0-riscv64.iso"
+                "url": "https://mirrors.ustc.edu.cn/deepin-cd/releases/25.3.0/riscv64/deepin-desktop-community-25.3.0-riscv64.iso"
               },
               {
                 "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/releases/25.2.0/riscv64/deepin-desktop-community-25.2.0-riscv64.iso"
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/releases/25.3.0/riscv64/deepin-desktop-community-25.3.0-riscv64.iso"
               },
               {
                 "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/deepin-cd/releases/25.2.0/riscv64/deepin-desktop-community-25.2.0-riscv64.iso"
+                "url": "https://mirror.nju.edu.cn/deepin-cd/releases/25.3.0/riscv64/deepin-desktop-community-25.3.0-riscv64.iso"
               },
               {
                 "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/deepin-cd/releases/25.2.0/riscv64/deepin-desktop-community-25.2.0-riscv64.iso"
+                "url": "https://mirrors.zju.edu.cn/deepin-cd/releases/25.3.0/riscv64/deepin-desktop-community-25.3.0-riscv64.iso"
               },
               {
                 "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/deepin-cd/releases/25.2.0/riscv64/deepin-desktop-community-25.2.0-riscv64.iso"
+                "url": "https://mirrors.hit.edu.cn/deepin-cd/releases/25.3.0/riscv64/deepin-desktop-community-25.3.0-riscv64.iso"
               },
               {
                 "name": "官方源",
-                "url": "https://cdimage.deepin.com/releases/25.2.0/riscv64/deepin-desktop-community-25.2.0-riscv64.iso"
+                "url": "https://cdimage.deepin.com/releases/25.3.0/riscv64/deepin-desktop-community-25.3.0-riscv64.iso"
               }
             ],
             "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/deepin-cd/releases/25.2.0/riscv64/MD5SUMS"
+            "checksumUrl": "https://mirrors.ustc.edu.cn/deepin-cd/releases/25.3.0/riscv64/MD5SUMS"
           }
         ]
       },
@@ -4799,6 +4799,10 @@
                 "url": "https://mirrors.rit.edu/haiku/r1beta6/haiku-r1beta6-x86_64-anyboot.iso"
               },
               {
+                "name": "AARNet（国际）",
+                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta6/haiku-r1beta6-x86_64-anyboot.iso"
+              },
+              {
                 "name": "tnonline（国际）",
                 "url": "https://mirrors.tnonline.net/haiku/haiku-release/r1beta6/haiku-r1beta6-x86_64-anyboot.iso"
               }
@@ -4821,6 +4825,10 @@
               {
                 "name": "RIT（国际）",
                 "url": "https://mirrors.rit.edu/haiku/r1beta6/haiku-r1beta6-x86_gcc2h-anyboot.iso"
+              },
+              {
+                "name": "AARNet（国际）",
+                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta6/haiku-r1beta6-x86_gcc2h-anyboot.iso"
               },
               {
                 "name": "tnonline（国际）",

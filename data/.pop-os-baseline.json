@@ -17,8 +17,8 @@
   },
   "26.04": {
     "amd64": {
-      "generic": 4,
-      "nvidia": 4
+      "generic": 6,
+      "nvidia": 6
     },
     "arm64": {
       "generic": 1,

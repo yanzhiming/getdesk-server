@@ -1,8 +1,8 @@
 {
   "24.04": {
     "amd64": {
-      "generic": 28,
-      "nvidia": 28
+      "generic": 29,
+      "nvidia": 29
     },
     "arm64": {
       "generic": 3,

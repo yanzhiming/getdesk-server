@@ -109,6 +109,8 @@ export default async function () {
         const arch = archOfIso(iso);
         if (!arch) continue;
         const url = `${SF_BASE}${version}/${iso}/download`;
+        // SourceForge 的 /download 直链并非都真实存在（版本目录与文件层级可能不一致），逐一校验
+        if (!(await headOk2(url))) continue;
         const hit = files.find((f) => f.arch === ARCH[arch] && f.variant === variantOf(iso));
         if (hit) {
           if (!hit.mirrors.some((m) => m.url === url)) hit.mirrors.push({ name: 'SourceForge（官方发布页）', url });

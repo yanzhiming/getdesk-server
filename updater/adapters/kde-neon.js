@@ -1,6 +1,6 @@
 // KDE neon：files.kde.org，各版本目录下日期子目录（目录名大小写不统一，按小写归一）
 
-import { listDir, buildFile } from '../lib.js';
+import { listDir } from '../lib.js';
 
 export default async function () {
   const KDE = 'https://files.kde.org';
@@ -29,10 +29,16 @@ export default async function () {
       if (iso) out.push({
         version: `${labelMap[ed.toLowerCase()] ?? ed} (${latest.slice(0, 8)})`,
         lts: false,
-        files: [buildFile({
-          variant: 'Live 安装镜像', arch: 'amd64',
-          mirrorPath: dirPath + iso, names: files, dirPath,
-        })],
+        // 滚动版文件级深链带构建日期，上游滚动删除旧档后隔天即 404；
+        // 链接改指版本目录页（目录页永远有效，内含最新构建）
+        files: [{
+          variant: 'Live 安装镜像',
+          arch: 'amd64',
+          mirrors: [{ name: '官方源', url: KDE + `/neon/images/${ed}/` }],
+          torrent: null,
+          checksumUrl: null,
+          fallbackUrl: 'https://neon.kde.org/download',
+        }],
       });
     } catch { /* 跳过 */ }
   }

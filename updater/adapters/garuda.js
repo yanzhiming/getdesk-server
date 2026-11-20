@@ -28,9 +28,12 @@ export default async function () {
       files.push({
         variant: editionLabel[ed],
         arch: 'x86_64',
-        mirrors: [{ name: '官方源', url: base + dirPath + iso }],
+        // 滚动版文件级深链带构建日期，上游滚动删除旧档后隔天即 404；
+        // 链接改指桌面目录页（目录页永远有效，内含最新构建）
+        mirrors: [{ name: '官方构建站', url: base + '/iso/garuda/' + ed + '/' }],
         torrent: base + dirPath + iso + '.torrent',
         checksumUrl: base + dirPath + iso + '.sha256',
+        fallbackUrl: 'https://garudalinux.org/downloads/',
       });
     } catch { /* 该桌面无可用构建则跳过 */ }
   }

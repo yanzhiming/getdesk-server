@@ -96,6 +96,12 @@ const OFFICIAL_BUILDERS = [
   ['/gentoo/releases/', (p) => p.replace('/gentoo/', 'https://distfiles.gentoo.org/')],
   ['/tumbleweed/', (p) => 'https://download.opensuse.org' + p],
   ['/neon/', (p) => 'https://files.kde.org' + p],
+  // NixOS：官方通道 CDN 与镜像同构（nixos-images/ 前缀对应 channels 域名）
+  ['/nixos-images/', (p) => 'https://channels.nixos.org/' + p.replace(/^\/nixos-images\//, '')],
+  // Void Linux：官方 repo-default 跳转源与镜像目录布局一致（镜像站多一层 voidlinux/ 前缀）
+  ['/voidlinux/', (p) => 'https://repo-default.voidlinux.org' + p.replace(/^\/voidlinux/, '')],
+  // CachyOS：官方 CDN 与镜像同构
+  ['/cachyos/ISO/', (p) => 'https://cdn77.cachyos.org' + p.replace(/^\/cachyos\//, '/')],
 ];
 
 export function officialUrlFor(mirrorPath) {

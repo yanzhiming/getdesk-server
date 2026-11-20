@@ -1,12 +1,9 @@
 // Void Linux（独立自研滚动发行版）：官方 live/current 目录列出各架构与 glibc/musl 的
-// Base / XFCE 镜像；国内可选清华、南京大学镜像（逐个 HEAD 校验后收录）。
-import { fetchText, headOk } from '../lib.js';
+// Base / XFCE 镜像；国内镜像（清华/南大等）收录 voidlinux/live/<构建日期>/ 同名文件，
+// 链接由 mirrors-merge.js 从 catalog 合入。
+import { fetchText } from '../lib.js';
 
 const OFFICIAL = 'https://repo-default.voidlinux.org/live/current/';
-const MIRRORS = [
-  { name: '清华镜像', base: 'https://mirrors.tuna.tsinghua.edu.cn/voidlinux/live/current/' },
-  { name: '南京大学镜像', base: 'https://mirror.nju.edu.cn/voidlinux/live/current/' },
-];
 // 目标组合：架构 → 展示名与 arch 字段
 const TARGETS = [
   ['x86_64', 'x86_64', 'glibc'],
@@ -33,15 +30,12 @@ export default async function () {
     for (const flavor of FLAVORS) {
       const iso = 'void-live-' + token + '-' + date + '-' + flavor + '.iso';
       if (!files.includes(iso)) continue;
-      const mirrors = [{ name: '官方源', url: OFFICIAL + iso }];
-      for (const m of MIRRORS) {
-        const url = m.base + iso;
-        if (await headOk(url)) mirrors.push({ name: m.name, url });
-      }
       list.push({
         variant: flavorLabel(flavor, libc),
         arch,
-        mirrors,
+        // 镜像站相对路径（/voidlinux/live/<构建日期>/<文件>），供 catalog 合入与官方兜底使用
+        mirrorPath: '/voidlinux/live/' + date + '/' + iso,
+        mirrors: [{ name: '官方源', url: OFFICIAL + iso }],
         torrent: null,
         checksumUrl: OFFICIAL + 'sha256sum.txt',
       });

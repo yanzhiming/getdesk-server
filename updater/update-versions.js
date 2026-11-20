@@ -1,15 +1,18 @@
 // 自动更新脚本：抓取镜像站公开目录列表，发现每个发行版最新两个稳定版本及其 ISO。
 // 防限流策略：抓取源固定用中科大(USTC)（almalinux 例外用官方 repo），
-// 每个目录只请求一次、请求间隔 300ms；官方下载链接直接按同路径生成，不做探测。
-// 抓取失败保留原有数据。用法：npm run update
+// 每个目录只请求一次、请求间隔 300ms。
+// 下载链接架构：适配器只做「版本发现 + 变体/风味识别」，mirrors 字段由 mirrors-merge.js
+// 从 Sync-Mirror-ISO 引擎产出的 catalog.json 合入（真实探测链接）；catalog 未命中的
+// 文件按 mirrorPath 推导官方 URL 做 HEAD 校验兜底。抓取失败保留原有数据。用法：npm run update
 //
 // 结构：lib.js 为公共设施；adapters/<slug>.js 为各发行版适配器（注册表见 adapters/index.js）；
-// 本文件只负责遍历适配器、追加官方源校验、落盘。
+// 本文件只负责遍历适配器、合入镜像目录、追加官方源校验、落盘。
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import ADAPTERS from './adapters/index.js';
 import { officialUrlFor, headOk } from './lib.js';
+import { mergeMirrors } from './mirrors-merge.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_FILE = path.join(__dirname, '../data/distros.json');
@@ -50,14 +53,20 @@ export async function runUpdate() {
       console.warn(`⚠ ${d.slug}: 抓取失败(${e.message})，保留原数据`);
     }
   }
-  // 官方源链接：按 mirrorPath 推导官方 URL，逐一经 HEAD 校验后追加（并发 4）
+  // 镜像目录合入：真实探测链接替换盲推表（catalog 不可用时降级，不阻塞更新）
+  const mergeStats = await mergeMirrors(distros);
+
+  // 官方源链接兜底：catalog 合入后仍无官方源链接的文件，按 mirrorPath 推导官方 URL，
+  // 逐一经 HEAD 校验后追加（并发 4）；catalog 已提供官方源链接（verifiedAt 标记）的跳过
   const tasks = [];
   for (const d of distros) {
     for (const v of d.versions) {
       for (const f of v.files) {
         if (!f.mirrorPath) continue;
+        f.mirrors ??= [];
         const url = officialUrlFor(f.mirrorPath);
         if (!url || f.mirrors.some((m) => m.url === url)) continue;
+        if (f.mirrors.some((m) => m.verifiedAt && m.name === '官方源')) continue;
         tasks.push({ f, url });
       }
     }
@@ -87,7 +96,7 @@ export async function runUpdate() {
       }
     }
   }
-  console.log(`官方源链接: ${officialOk}/${tasks.length} 个可达已追加`);
+  console.log(`镜像合入 ${mergeStats.merged}/${mergeStats.total}，官方兜底 ${officialOk}/${tasks.length} 个可达已追加`);
   // mirrorPath 是构造链接用的内部字段，落盘前删除
   for (const d of distros) for (const v of d.versions) for (const f of v.files) delete f.mirrorPath;
 

@@ -12,7 +12,7 @@ npm run update
 
 git config user.name "getdesk-bot"
 git config user.email "bot@cnb.cool"
-git add data/distros.json data/.pop-os-baseline.json
+git add data/distros.json data/.pop-os-baseline.json data/.catalog-cache.json
 
 if git diff --cached --quiet; then
   echo "版本数据无变化，无需提交"

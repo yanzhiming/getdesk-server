@@ -1,5 +1,5 @@
-// 公共设施：网络抓取（fetch + curl 兜底）、目录列表解析、镜像源表与官方源推导、
-// 下载文件构造、大版本去重。各发行版适配器（adapters/*.js）从这里导入。
+// 公共设施：网络抓取（fetch + curl 兜底）、目录列表解析（发现源故障转移）、
+// 官方源 URL 推导、下载文件构造、大版本去重。各发行版适配器（adapters/*.js）从这里导入。
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 
@@ -47,59 +47,27 @@ function parseEntries(html) {
     .map(({ raw, name }) => ({ name, dir: raw.endsWith('/') }));
 }
 
+// 发现源故障转移：USTC 抓取失败时依次尝试 TUNA、NJU（目录布局与 USTC 一致），
+// 任一源成功即用，避免发现源单点故障导致当天静默保留旧数据
+const DISCOVERY_FALLBACK_BASES = [TUNA, 'https://mirror.nju.edu.cn'];
+
 export async function listDir(baseUrl, dirPath) {
-  await sleep(DELAY_MS);
-  const entries = parseEntries(await fetchText(baseUrl + dirPath));
-  // 同一目录可能同时以相对/绝对 href 出现，按名字去重
-  return {
-    files: [...new Set(entries.filter((e) => !e.dir).map((e) => e.name))],
-    dirs: [...new Set(entries.filter((e) => e.dir).map((e) => e.name))],
-  };
-}
-
-// ---------- 镜像源表 ----------
-// 国内镜像按“仓库根 → 收录镜像”生成下载链接（路径布局与上游一致，2026-09 逐一探测验证；
-// 镜像收录变化时需人工复核此表）。以下厂商镜像经验证后不收录/部分收录：
-// - 阿里云：ISO 深链 302 跳到 ECS 内网端点 mirrors.aliyuncs.com，公网用户不可达；
-// - 华为云：WAF 对数据中心 IP 返回 418，链接可达性无法验证；
-// - 腾讯云：仅 fedora、archlinux 的文件真实存在，其余仓库目录树不同步（根目录 200 但文件 404）；
-// - 上海交大全站 302 跳转疑似停服；字节/网易收录过少。
-const CN_MIRRORS = {
-  ustc: { name: '中科大镜像', base: 'https://mirrors.ustc.edu.cn' },
-  tuna: { name: '清华镜像', base: 'https://mirrors.tuna.tsinghua.edu.cn' },
-  nju: { name: '南京大学镜像', base: 'https://mirror.nju.edu.cn' },
-  zju: { name: '浙江大学镜像', base: 'https://mirrors.zju.edu.cn' },
-  hit: { name: '哈工大镜像', base: 'https://mirrors.hit.edu.cn' },
-  tencent: { name: '腾讯云镜像', base: 'https://mirrors.cloud.tencent.com' },
-  kernel: { name: 'kernel.org（国际）', base: 'https://mirrors.edge.kernel.org' },
-  leaseweb: { name: 'Leaseweb（国际）', base: 'https://mirror.leaseweb.net' },
-};
-
-const REPO_MIRRORS = [
-  ['/ubuntu-releases/', ['ustc', 'tuna', 'nju', 'zju', 'hit', 'kernel', 'leaseweb']],
-  ['/ubuntu-cdimage/', ['ustc', 'tuna', 'nju', 'hit']],
-  ['/debian-cd/', ['ustc', 'tuna', 'nju', 'zju', 'hit']],
-  ['/fedora/releases/', ['ustc', 'tuna', 'nju', 'zju', 'hit', 'tencent', 'leaseweb']],
-  ['/rocky/', ['ustc', 'tuna', 'nju', 'zju', 'hit']],
-  // kernel.org/Leaseweb 等不收录 Leap 安装盘目录（官方 download.opensuse.org 亦 404），只留国内镜像
-  ['/opensuse/distribution/', ['ustc', 'tuna', 'nju', 'zju', 'hit', 'leaseweb']],
-  // kernel.org 的 linuxmint 布局根为 /linuxmint/（官方源规则会补上），故不在此列 kernel
-  ['/linuxmint-cd/', ['ustc', 'tuna', 'nju', 'hit']],
-  ['/archlinux/', ['ustc', 'tuna', 'nju', 'zju', 'hit', 'tencent', 'kernel', 'leaseweb']],
-  ['/deepin-cd/', ['ustc', 'tuna', 'nju', 'zju', 'hit']],
-  ['/kali-images/', ['ustc', 'tuna', 'nju', 'zju', 'hit']],
-  ['/centos-stream/', ['ustc', 'tuna', 'nju', 'hit']],
-  ['/gentoo/releases/', ['ustc', 'tuna', 'nju', 'zju', 'hit', 'kernel', 'leaseweb']],
-  ['/mageia/', ['kernel']],
-];
-
-export function cnMirrorsFor(mirrorPath) {
-  for (const [prefix, keys] of REPO_MIRRORS) {
-    if (mirrorPath.startsWith(prefix)) {
-      return keys.map((k) => ({ name: CN_MIRRORS[k].name, url: CN_MIRRORS[k].base + mirrorPath }));
+  const bases = baseUrl === USTC ? [baseUrl, ...DISCOVERY_FALLBACK_BASES] : [baseUrl];
+  let lastErr;
+  for (const base of bases) {
+    try {
+      await sleep(DELAY_MS);
+      const entries = parseEntries(await fetchText(base + dirPath));
+      // 同一目录可能同时以相对/绝对 href 出现，按名字去重
+      return {
+        files: [...new Set(entries.filter((e) => !e.dir).map((e) => e.name))],
+        dirs: [...new Set(entries.filter((e) => e.dir).map((e) => e.name))],
+      };
+    } catch (e) {
+      lastErr = e;
     }
   }
-  return [];
+  throw lastErr;
 }
 
 // 官方源：由 mirrorPath 推导官方 URL，更新时 HEAD 校验，仅保留可达链接
@@ -160,18 +128,39 @@ export function buildFile({ variant, arch, mirrorPath, names, dirPath, mirrors }
     variant,
     arch,
     mirrorPath,
-    mirrors: mirrors ?? cnMirrorsFor(mirrorPath),
+    // 镜像链接由 mirrors-merge.js 从 catalog 合入；此处默认空，官方源兜底在 update-versions.js
+    mirrors: mirrors ?? [],
+    // torrent/校验值先按发现源(USTC)拼接，随后由 mirrors-merge.js 重定向到真实可用源
     torrent: torrent ? USTC + dirPath + torrent : null,
     checksumUrl: checksum ? USTC + dirPath + checksum.split('/').pop() : null,
   };
 }
 
-// 大版本去重后取最新：['13.6.0','12.9.0','13.5.0'] -> ['13.6.0','12.9.0']
+// 数值感知的版本比较：按 . 分段比较数字，避免 "9.9" > "9.10" 这类字符串误判
+function compareNumeric(a, b) {
+  const pa = String(a).split('.');
+  const pb = String(b).split('.');
+  for (let i = 0; i < Math.max(pa.length, pb.length); i++) {
+    const na = Number(pa[i] ?? 0);
+    const nb = Number(pb[i] ?? 0);
+    if (Number.isNaN(na) || Number.isNaN(nb)) {
+      const sa = pa[i] ?? '';
+      const sb = pb[i] ?? '';
+      if (sa !== sb) return sa < sb ? -1 : 1;
+      continue;
+    }
+    if (na !== nb) return na - nb;
+  }
+  return 0;
+}
+
+// 大版本（前两段）去重后取最新：['26.10','26.04.1','25.10'] -> ['26.10','26.04.1']；
+// 数值感知比较，"9.10" > "9.9" 不再依赖字符串比较排错
 export function top2ByMajor(versions) {
   const byMajor = new Map();
   for (const v of versions) {
     const major = v.split('.').slice(0, 2).join('.');
-    if (!byMajor.has(major) || v > byMajor.get(major)) byMajor.set(major, v);
+    if (!byMajor.has(major) || compareNumeric(v, byMajor.get(major)) > 0) byMajor.set(major, v);
   }
-  return [...byMajor.values()].sort((a, b) => b.localeCompare(a, undefined, { numeric: true })).slice(0, 2);
+  return [...byMajor.values()].sort((a, b) => compareNumeric(b, a)).slice(0, 2);
 }

@@ -564,7 +564,7 @@
     "logo": "/logos/debian.svg",
     "versions": [
       {
-        "version": "13.7",
+        "version": "13.8",
         "lts": true,
         "files": [
           {
@@ -573,27 +573,31 @@
             "mirrors": [
               {
                 "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.7.0/amd64/iso-cd/debian-13.7.0-amd64-netinst.iso"
+                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.8.0/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso"
               },
               {
                 "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.7.0/amd64/iso-cd/debian-13.7.0-amd64-netinst.iso"
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.8.0/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso"
               },
               {
                 "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/debian-cd/13.7.0/amd64/iso-cd/debian-13.7.0-amd64-netinst.iso"
+                "url": "https://mirror.nju.edu.cn/debian-cd/13.8.0/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso"
               },
               {
                 "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/debian-cd/13.7.0/amd64/iso-cd/debian-13.7.0-amd64-netinst.iso"
+                "url": "https://mirrors.zju.edu.cn/debian-cd/13.8.0/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso"
               },
               {
                 "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/debian-cd/13.7.0/amd64/iso-cd/debian-13.7.0-amd64-netinst.iso"
+                "url": "https://mirrors.hit.edu.cn/debian-cd/13.8.0/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.debian.org/debian-cd/13.8.0/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso"
               }
             ],
             "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.7.0/amd64/iso-cd/SHA256SUMS"
+            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.8.0/amd64/iso-cd/SHA256SUMS"
           },
           {
             "variant": "DVD (netinst 推荐)",
@@ -601,27 +605,31 @@
             "mirrors": [
               {
                 "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.7.0/arm64/iso-cd/debian-13.7.0-arm64-netinst.iso"
+                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.8.0/arm64/iso-cd/debian-13.8.0-arm64-netinst.iso"
               },
               {
                 "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.7.0/arm64/iso-cd/debian-13.7.0-arm64-netinst.iso"
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.8.0/arm64/iso-cd/debian-13.8.0-arm64-netinst.iso"
               },
               {
                 "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/debian-cd/13.7.0/arm64/iso-cd/debian-13.7.0-arm64-netinst.iso"
+                "url": "https://mirror.nju.edu.cn/debian-cd/13.8.0/arm64/iso-cd/debian-13.8.0-arm64-netinst.iso"
               },
               {
                 "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/debian-cd/13.7.0/arm64/iso-cd/debian-13.7.0-arm64-netinst.iso"
+                "url": "https://mirrors.zju.edu.cn/debian-cd/13.8.0/arm64/iso-cd/debian-13.8.0-arm64-netinst.iso"
               },
               {
                 "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/debian-cd/13.7.0/arm64/iso-cd/debian-13.7.0-arm64-netinst.iso"
+                "url": "https://mirrors.hit.edu.cn/debian-cd/13.8.0/arm64/iso-cd/debian-13.8.0-arm64-netinst.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.debian.org/debian-cd/13.8.0/arm64/iso-cd/debian-13.8.0-arm64-netinst.iso"
               }
             ],
             "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.7.0/arm64/iso-cd/SHA256SUMS"
+            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.8.0/arm64/iso-cd/SHA256SUMS"
           },
           {
             "variant": "DVD (完整 DVD-1)",
@@ -629,27 +637,31 @@
             "mirrors": [
               {
                 "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.7.0/amd64/iso-dvd/debian-13.7.0-amd64-DVD-1.iso"
+                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.8.0/amd64/iso-dvd/debian-13.8.0-amd64-DVD-1.iso"
               },
               {
                 "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.7.0/amd64/iso-dvd/debian-13.7.0-amd64-DVD-1.iso"
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.8.0/amd64/iso-dvd/debian-13.8.0-amd64-DVD-1.iso"
               },
               {
                 "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/debian-cd/13.7.0/amd64/iso-dvd/debian-13.7.0-amd64-DVD-1.iso"
+                "url": "https://mirror.nju.edu.cn/debian-cd/13.8.0/amd64/iso-dvd/debian-13.8.0-amd64-DVD-1.iso"
               },
               {
                 "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/debian-cd/13.7.0/amd64/iso-dvd/debian-13.7.0-amd64-DVD-1.iso"
+                "url": "https://mirrors.zju.edu.cn/debian-cd/13.8.0/amd64/iso-dvd/debian-13.8.0-amd64-DVD-1.iso"
               },
               {
                 "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/debian-cd/13.7.0/amd64/iso-dvd/debian-13.7.0-amd64-DVD-1.iso"
+                "url": "https://mirrors.hit.edu.cn/debian-cd/13.8.0/amd64/iso-dvd/debian-13.8.0-amd64-DVD-1.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.debian.org/debian-cd/13.8.0/amd64/iso-dvd/debian-13.8.0-amd64-DVD-1.iso"
               }
             ],
             "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.7.0/amd64/iso-dvd/SHA256SUMS"
+            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.8.0/amd64/iso-dvd/SHA256SUMS"
           },
           {
             "variant": "Live (GNOME 桌面)",
@@ -657,27 +669,31 @@
             "mirrors": [
               {
                 "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-gnome.iso"
+                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-gnome.iso"
               },
               {
                 "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-gnome.iso"
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-gnome.iso"
               },
               {
                 "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-gnome.iso"
+                "url": "https://mirror.nju.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-gnome.iso"
               },
               {
                 "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-gnome.iso"
+                "url": "https://mirrors.zju.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-gnome.iso"
               },
               {
                 "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-gnome.iso"
+                "url": "https://mirrors.hit.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-gnome.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.debian.org/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-gnome.iso"
               }
             ],
             "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/SHA256SUMS"
+            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/SHA256SUMS"
           },
           {
             "variant": "Live (KDE Plasma 桌面)",
@@ -685,27 +701,31 @@
             "mirrors": [
               {
                 "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-kde.iso"
+                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-kde.iso"
               },
               {
                 "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-kde.iso"
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-kde.iso"
               },
               {
                 "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-kde.iso"
+                "url": "https://mirror.nju.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-kde.iso"
               },
               {
                 "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-kde.iso"
+                "url": "https://mirrors.zju.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-kde.iso"
               },
               {
                 "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-kde.iso"
+                "url": "https://mirrors.hit.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-kde.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.debian.org/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-kde.iso"
               }
             ],
             "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/SHA256SUMS"
+            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/SHA256SUMS"
           },
           {
             "variant": "Live (XFCE 桌面)",
@@ -713,27 +733,31 @@
             "mirrors": [
               {
                 "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-xfce.iso"
+                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-xfce.iso"
               },
               {
                 "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-xfce.iso"
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-xfce.iso"
               },
               {
                 "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-xfce.iso"
+                "url": "https://mirror.nju.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-xfce.iso"
               },
               {
                 "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-xfce.iso"
+                "url": "https://mirrors.zju.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-xfce.iso"
               },
               {
                 "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-xfce.iso"
+                "url": "https://mirrors.hit.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-xfce.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.debian.org/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-xfce.iso"
               }
             ],
             "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/SHA256SUMS"
+            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/SHA256SUMS"
           },
           {
             "variant": "Live (Cinnamon 桌面)",
@@ -741,27 +765,31 @@
             "mirrors": [
               {
                 "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-cinnamon.iso"
+                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-cinnamon.iso"
               },
               {
                 "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-cinnamon.iso"
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-cinnamon.iso"
               },
               {
                 "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-cinnamon.iso"
+                "url": "https://mirror.nju.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-cinnamon.iso"
               },
               {
                 "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-cinnamon.iso"
+                "url": "https://mirrors.zju.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-cinnamon.iso"
               },
               {
                 "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-cinnamon.iso"
+                "url": "https://mirrors.hit.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-cinnamon.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.debian.org/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-cinnamon.iso"
               }
             ],
             "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/SHA256SUMS"
+            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/SHA256SUMS"
           },
           {
             "variant": "Live (MATE 桌面)",
@@ -769,27 +797,31 @@
             "mirrors": [
               {
                 "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-mate.iso"
+                "url": "https://mirrors.ustc.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-mate.iso"
               },
               {
                 "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-mate.iso"
+                "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-mate.iso"
               },
               {
                 "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-mate.iso"
+                "url": "https://mirror.nju.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-mate.iso"
               },
               {
                 "name": "浙江大学镜像",
-                "url": "https://mirrors.zju.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-mate.iso"
+                "url": "https://mirrors.zju.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-mate.iso"
               },
               {
                 "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/debian-live-13.7.0-amd64-mate.iso"
+                "url": "https://mirrors.hit.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-mate.iso"
+              },
+              {
+                "name": "官方源",
+                "url": "https://cdimage.debian.org/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-mate.iso"
               }
             ],
             "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.7.0-live/amd64/iso-hybrid/SHA256SUMS"
+            "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/SHA256SUMS"
           }
         ]
       },
@@ -2499,7 +2531,7 @@
     ],
     "versions": [
       {
-        "version": "rolling（45.20261117.1）",
+        "version": "rolling（45.20261123）",
         "lts": false,
         "files": [
           {
@@ -2512,7 +2544,7 @@
               },
               {
                 "name": "GitHub Releases",
-                "url": "https://github.com/ublue-os/bazzite/releases/tag/45.20261117.1"
+                "url": "https://github.com/ublue-os/bazzite/releases/tag/45.20261123"
               }
             ],
             "torrent": null,
@@ -3310,10 +3342,10 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://dl.elementaryos.org/MTc5NTM1NDMxMA==/elementaryos-8.1-stable-arm64.20260219.iso"
+                "url": "https://dl.elementaryos.org/MTc5NTQ0MDY5Nw==/elementaryos-8.1-stable-arm64.20260219.iso"
               }
             ],
-            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5NTM1NDMxMA%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5NTM1NDMxMA%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso.torrent",
+            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5NTQ0MDY5Nw%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5NTQ0MDY5Nw%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso.torrent",
             "checksumUrl": null
           },
           {
@@ -3322,10 +3354,10 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://dl.elementaryos.org/MTc5NTM1NDMxMA==/elementaryos-8.1-stable-amd64.20260219.iso"
+                "url": "https://dl.elementaryos.org/MTc5NTQ0MDY5Nw==/elementaryos-8.1-stable-amd64.20260219.iso"
               }
             ],
-            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5NTM1NDMxMA%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5NTM1NDMxMA%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso.torrent",
+            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5NTQ0MDY5Nw%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5NTQ0MDY5Nw%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso.torrent",
             "checksumUrl": null
           }
         ]
@@ -3985,7 +4017,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirrors.hust.edu.cn/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-x86_64.iso"
+                "url": "https://mirrors.dotsrc.org/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-x86_64.iso"
               }
             ],
             "torrent": null,
@@ -4009,7 +4041,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirrors.hust.edu.cn/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-loong64.iso"
+                "url": "https://mirror.nju.edu.cn/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-loong64.iso"
               }
             ],
             "torrent": null,
@@ -4767,6 +4799,10 @@
                 "url": "https://mirrors.rit.edu/haiku/r1beta6/haiku-r1beta6-x86_64-anyboot.iso"
               },
               {
+                "name": "AARNet（国际）",
+                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta6/haiku-r1beta6-x86_64-anyboot.iso"
+              },
+              {
                 "name": "tnonline（国际）",
                 "url": "https://mirrors.tnonline.net/haiku/haiku-release/r1beta6/haiku-r1beta6-x86_64-anyboot.iso"
               }
@@ -4825,10 +4861,6 @@
                 "url": "https://mirrors.rit.edu/haiku/r1beta5/haiku-r1beta5-x86_64-anyboot.iso"
               },
               {
-                "name": "AARNet（国际）",
-                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta5/haiku-r1beta5-x86_64-anyboot.iso"
-              },
-              {
                 "name": "tnonline（国际）",
                 "url": "https://mirrors.tnonline.net/haiku/haiku-release/r1beta5/haiku-r1beta5-x86_64-anyboot.iso"
               }
@@ -4847,10 +4879,6 @@
               {
                 "name": "OSUOSL（国际）",
                 "url": "https://ftp.osuosl.org/pub/haiku/r1beta5/haiku-r1beta5-x86_gcc2h-anyboot.iso"
-              },
-              {
-                "name": "RIT（国际）",
-                "url": "https://mirrors.rit.edu/haiku/r1beta5/haiku-r1beta5-x86_gcc2h-anyboot.iso"
               },
               {
                 "name": "tnonline（国际）",

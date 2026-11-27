@@ -848,48 +848,6 @@
             "checksumUrl": "https://mirrors.ustc.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/SHA256SUMS"
           }
         ]
-      },
-      {
-        "version": "12.15",
-        "lts": true,
-        "files": [
-          {
-            "variant": "DVD (netinst 推荐)",
-            "arch": "amd64",
-            "mirrors": [
-              {
-                "name": "官方归档",
-                "url": "https://cdimage.debian.org/cdimage/archive/12.15.0/amd64/iso-cd/debian-12.15.0-amd64-netinst.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/cdimage/archive/12.15.0/amd64/iso-cd/SHA256SUMS"
-          },
-          {
-            "variant": "DVD (netinst 推荐)",
-            "arch": "arm64",
-            "mirrors": [
-              {
-                "name": "官方归档",
-                "url": "https://cdimage.debian.org/cdimage/archive/12.15.0/arm64/iso-cd/debian-12.15.0-arm64-netinst.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/cdimage/archive/12.15.0/arm64/iso-cd/SHA256SUMS"
-          },
-          {
-            "variant": "DVD (完整 DVD-1)",
-            "arch": "amd64",
-            "mirrors": [
-              {
-                "name": "官方归档",
-                "url": "https://cdimage.debian.org/cdimage/archive/12.15.0/amd64/iso-dvd/debian-12.15.0-amd64-DVD-1.iso"
-              }
-            ],
-            "torrent": null,
-            "checksumUrl": "https://mirrors.ustc.edu.cn/cdimage/archive/12.15.0/amd64/iso-dvd/SHA256SUMS"
-          }
-        ]
       }
     ],
     "specs": {
@@ -1765,41 +1723,6 @@
         ]
       },
       {
-        "version": "26.04.1",
-        "lts": true,
-        "edition": "Kubuntu（KDE Plasma）",
-        "files": [
-          {
-            "variant": "Desktop",
-            "arch": "amd64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/kubuntu/releases/26.04.1/release/kubuntu-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/kubuntu/releases/26.04.1/release/kubuntu-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/ubuntu-cdimage/kubuntu/releases/26.04.1/release/kubuntu-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/kubuntu/releases/26.04.1/release/kubuntu-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "官方源",
-                "url": "https://cdimage.ubuntu.com/kubuntu/releases/26.04.1/release/kubuntu-26.04.1-desktop-amd64.iso"
-              }
-            ],
-            "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/kubuntu/releases/26.04.1/release/kubuntu-26.04.1-desktop-amd64.iso.torrent",
-            "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/kubuntu/releases/26.04.1/release/SHA256SUMS"
-          }
-        ]
-      },
-      {
         "version": "26.10",
         "lts": false,
         "edition": "Xubuntu（XFCE）",
@@ -1831,41 +1754,6 @@
             ],
             "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/xubuntu/releases/26.10/release/xubuntu-26.10-desktop-amd64.iso.torrent",
             "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/xubuntu/releases/26.10/release/SHA256SUMS"
-          }
-        ]
-      },
-      {
-        "version": "26.04.1",
-        "lts": true,
-        "edition": "Xubuntu（XFCE）",
-        "files": [
-          {
-            "variant": "Desktop",
-            "arch": "amd64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/xubuntu/releases/26.04.1/release/xubuntu-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/xubuntu/releases/26.04.1/release/xubuntu-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/ubuntu-cdimage/xubuntu/releases/26.04.1/release/xubuntu-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/xubuntu/releases/26.04.1/release/xubuntu-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "官方源",
-                "url": "https://cdimage.ubuntu.com/xubuntu/releases/26.04.1/release/xubuntu-26.04.1-desktop-amd64.iso"
-              }
-            ],
-            "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/xubuntu/releases/26.04.1/release/xubuntu-26.04.1-desktop-amd64.iso.torrent",
-            "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/xubuntu/releases/26.04.1/release/SHA256SUMS"
           }
         ]
       },
@@ -1905,41 +1793,6 @@
         ]
       },
       {
-        "version": "26.04.1",
-        "lts": true,
-        "edition": "Lubuntu（LXQt 轻量）",
-        "files": [
-          {
-            "variant": "Desktop",
-            "arch": "amd64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/lubuntu/releases/26.04.1/release/lubuntu-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/lubuntu/releases/26.04.1/release/lubuntu-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/ubuntu-cdimage/lubuntu/releases/26.04.1/release/lubuntu-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/lubuntu/releases/26.04.1/release/lubuntu-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "官方源",
-                "url": "https://cdimage.ubuntu.com/lubuntu/releases/26.04.1/release/lubuntu-26.04.1-desktop-amd64.iso"
-              }
-            ],
-            "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/lubuntu/releases/26.04.1/release/lubuntu-26.04.1-desktop-amd64.iso.torrent",
-            "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/lubuntu/releases/26.04.1/release/SHA256SUMS"
-          }
-        ]
-      },
-      {
         "version": "26.10",
         "lts": false,
         "edition": "优麒麟（Ubuntu Kylin）",
@@ -1971,41 +1824,6 @@
             ],
             "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntukylin/releases/26.10/release/ubuntukylin-26.10-desktop-amd64.iso.torrent",
             "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntukylin/releases/26.10/release/SHA256SUMS"
-          }
-        ]
-      },
-      {
-        "version": "26.04.1",
-        "lts": true,
-        "edition": "优麒麟（Ubuntu Kylin）",
-        "files": [
-          {
-            "variant": "Desktop",
-            "arch": "amd64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntukylin/releases/26.04.1/release/ubuntukylin-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/ubuntukylin/releases/26.04.1/release/ubuntukylin-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/ubuntu-cdimage/ubuntukylin/releases/26.04.1/release/ubuntukylin-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/ubuntukylin/releases/26.04.1/release/ubuntukylin-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "官方源",
-                "url": "https://cdimage.ubuntu.com/ubuntukylin/releases/26.04.1/release/ubuntukylin-26.04.1-desktop-amd64.iso"
-              }
-            ],
-            "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntukylin/releases/26.04.1/release/ubuntukylin-26.04.1-desktop-amd64.iso.torrent",
-            "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntukylin/releases/26.04.1/release/SHA256SUMS"
           }
         ]
       },
@@ -2045,41 +1863,6 @@
         ]
       },
       {
-        "version": "26.04.1",
-        "lts": true,
-        "edition": "Ubuntu Budgie（Budgie 桌面）",
-        "files": [
-          {
-            "variant": "Desktop",
-            "arch": "amd64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-budgie/releases/26.04.1/release/ubuntu-budgie-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/ubuntu-budgie/releases/26.04.1/release/ubuntu-budgie-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/ubuntu-cdimage/ubuntu-budgie/releases/26.04.1/release/ubuntu-budgie-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/ubuntu-budgie/releases/26.04.1/release/ubuntu-budgie-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "官方源",
-                "url": "https://cdimage.ubuntu.com/ubuntu-budgie/releases/26.04.1/release/ubuntu-budgie-26.04.1-desktop-amd64.iso"
-              }
-            ],
-            "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-budgie/releases/26.04.1/release/ubuntu-budgie-26.04.1-desktop-amd64.iso.torrent",
-            "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-budgie/releases/26.04.1/release/SHA256SUMS"
-          }
-        ]
-      },
-      {
         "version": "26.10",
         "lts": false,
         "edition": "Ubuntu MATE（MATE 桌面）",
@@ -2111,41 +1894,6 @@
             ],
             "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/26.10/release/ubuntu-mate-26.10-desktop-amd64.iso.torrent",
             "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/26.10/release/SHA256SUMS"
-          }
-        ]
-      },
-      {
-        "version": "25.10",
-        "lts": false,
-        "edition": "Ubuntu MATE（MATE 桌面）",
-        "files": [
-          {
-            "variant": "Desktop",
-            "arch": "amd64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/25.10/release/ubuntu-mate-25.10-desktop-amd64.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/25.10/release/ubuntu-mate-25.10-desktop-amd64.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/25.10/release/ubuntu-mate-25.10-desktop-amd64.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/25.10/release/ubuntu-mate-25.10-desktop-amd64.iso"
-              },
-              {
-                "name": "官方源",
-                "url": "https://cdimage.ubuntu.com/ubuntu-mate/releases/25.10/release/ubuntu-mate-25.10-desktop-amd64.iso"
-              }
-            ],
-            "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/25.10/release/ubuntu-mate-25.10-desktop-amd64.iso.torrent",
-            "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/25.10/release/SHA256SUMS"
           }
         ]
       },
@@ -2185,41 +1933,6 @@
         ]
       },
       {
-        "version": "26.04.1",
-        "lts": true,
-        "edition": "Ubuntu Studio（创作·KDE Plasma）",
-        "files": [
-          {
-            "variant": "Desktop",
-            "arch": "amd64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntustudio/releases/26.04.1/release/ubuntustudio-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/ubuntustudio/releases/26.04.1/release/ubuntustudio-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/ubuntu-cdimage/ubuntustudio/releases/26.04.1/release/ubuntustudio-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/ubuntustudio/releases/26.04.1/release/ubuntustudio-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "官方源",
-                "url": "https://cdimage.ubuntu.com/ubuntustudio/releases/26.04.1/release/ubuntustudio-26.04.1-desktop-amd64.iso"
-              }
-            ],
-            "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntustudio/releases/26.04.1/release/ubuntustudio-26.04.1-desktop-amd64.iso.torrent",
-            "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntustudio/releases/26.04.1/release/SHA256SUMS"
-          }
-        ]
-      },
-      {
         "version": "26.10",
         "lts": false,
         "edition": "Ubuntu Cinnamon（Cinnamon 桌面）",
@@ -2251,41 +1964,6 @@
             ],
             "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntucinnamon/releases/26.10/release/ubuntucinnamon-26.10-desktop-amd64.iso.torrent",
             "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntucinnamon/releases/26.10/release/SHA256SUMS"
-          }
-        ]
-      },
-      {
-        "version": "26.04.1",
-        "lts": true,
-        "edition": "Ubuntu Cinnamon（Cinnamon 桌面）",
-        "files": [
-          {
-            "variant": "Desktop",
-            "arch": "amd64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntucinnamon/releases/26.04.1/release/ubuntucinnamon-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/ubuntucinnamon/releases/26.04.1/release/ubuntucinnamon-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/ubuntu-cdimage/ubuntucinnamon/releases/26.04.1/release/ubuntucinnamon-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/ubuntucinnamon/releases/26.04.1/release/ubuntucinnamon-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "官方源",
-                "url": "https://cdimage.ubuntu.com/ubuntucinnamon/releases/26.04.1/release/ubuntucinnamon-26.04.1-desktop-amd64.iso"
-              }
-            ],
-            "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntucinnamon/releases/26.04.1/release/ubuntucinnamon-26.04.1-desktop-amd64.iso.torrent",
-            "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntucinnamon/releases/26.04.1/release/SHA256SUMS"
           }
         ]
       },
@@ -2325,41 +2003,6 @@
         ]
       },
       {
-        "version": "26.04",
-        "lts": true,
-        "edition": "Ubuntu Unity（Unity 桌面）",
-        "files": [
-          {
-            "variant": "Desktop",
-            "arch": "amd64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-unity/releases/26.04/release/ubuntu-unity-26.04-desktop-amd64.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/ubuntu-unity/releases/26.04/release/ubuntu-unity-26.04-desktop-amd64.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/ubuntu-cdimage/ubuntu-unity/releases/26.04/release/ubuntu-unity-26.04-desktop-amd64.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/ubuntu-unity/releases/26.04/release/ubuntu-unity-26.04-desktop-amd64.iso"
-              },
-              {
-                "name": "官方源",
-                "url": "https://cdimage.ubuntu.com/ubuntu-unity/releases/26.04/release/ubuntu-unity-26.04-desktop-amd64.iso"
-              }
-            ],
-            "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-unity/releases/26.04/release/ubuntu-unity-26.04-desktop-amd64.iso.torrent",
-            "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-unity/releases/26.04/release/SHA256SUMS"
-          }
-        ]
-      },
-      {
         "version": "26.10",
         "lts": false,
         "edition": "Edubuntu（教育版·GNOME）",
@@ -2391,41 +2034,6 @@
             ],
             "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/edubuntu/releases/26.10/release/edubuntu-26.10-desktop-amd64.iso.torrent",
             "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/edubuntu/releases/26.10/release/SHA256SUMS"
-          }
-        ]
-      },
-      {
-        "version": "26.04.1",
-        "lts": true,
-        "edition": "Edubuntu（教育版·GNOME）",
-        "files": [
-          {
-            "variant": "Desktop",
-            "arch": "amd64",
-            "mirrors": [
-              {
-                "name": "中科大镜像",
-                "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/edubuntu/releases/26.04.1/release/edubuntu-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "清华镜像",
-                "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/edubuntu/releases/26.04.1/release/edubuntu-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "南京大学镜像",
-                "url": "https://mirror.nju.edu.cn/ubuntu-cdimage/edubuntu/releases/26.04.1/release/edubuntu-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "哈工大镜像",
-                "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/edubuntu/releases/26.04.1/release/edubuntu-26.04.1-desktop-amd64.iso"
-              },
-              {
-                "name": "官方源",
-                "url": "https://cdimage.ubuntu.com/edubuntu/releases/26.04.1/release/edubuntu-26.04.1-desktop-amd64.iso"
-              }
-            ],
-            "torrent": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/edubuntu/releases/26.04.1/release/edubuntu-26.04.1-desktop-amd64.iso.torrent",
-            "checksumUrl": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/edubuntu/releases/26.04.1/release/SHA256SUMS"
           }
         ]
       }
@@ -3366,10 +2974,10 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://dl.elementaryos.org/MTc5NTY5OTkxMQ==/elementaryos-8.1-stable-arm64.20260219.iso"
+                "url": "https://dl.elementaryos.org/MTc5NTc4NjI5Nw==/elementaryos-8.1-stable-arm64.20260219.iso"
               }
             ],
-            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5NTY5OTkxMQ%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5NTY5OTkxMQ%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso.torrent",
+            "torrent": "magnet:?xt=urn:btih:90b3382caff769f4c7779ef90a5ab30eedda73d4&dn=elementaryos-8.1-stable-arm64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5NTc4NjI5Nw%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5NTc4NjI5Nw%3D%3D%2Felementaryos-8.1-stable-arm64.20260219.iso.torrent",
             "checksumUrl": null
           },
           {
@@ -3378,10 +2986,10 @@
             "mirrors": [
               {
                 "name": "官方源",
-                "url": "https://dl.elementaryos.org/MTc5NTY5OTkxMQ==/elementaryos-8.1-stable-amd64.20260219.iso"
+                "url": "https://dl.elementaryos.org/MTc5NTc4NjI5Nw==/elementaryos-8.1-stable-amd64.20260219.iso"
               }
             ],
-            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5NTY5OTkxMQ%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5NTY5OTkxMQ%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso.torrent",
+            "torrent": "magnet:?xt=urn:btih:03148319face5909b193f1f980d0bcf9139a09ec&dn=elementaryos-8.1-stable-amd64.20260219.iso&tr=https%3A%2F%2Ftracker.ashrise.com%2Fannounce&ws=https%3A%2F%2Fdl.elementaryos.org%2FMTc5NTc4NjI5Nw%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso&xs=https%3A%2F%2Fdl.elementaryos.org%2FMTc5NTc4NjI5Nw%3D%3D%2Felementaryos-8.1-stable-amd64.20260219.iso.torrent",
             "checksumUrl": null
           }
         ]
@@ -4041,7 +3649,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirrors.163.com/openkylin-cd/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-x86_64.iso"
+                "url": "https://mirrors.dotsrc.org/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-x86_64.iso"
               }
             ],
             "torrent": null,
@@ -4053,7 +3661,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirrors.hust.edu.cn/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-arm64.iso"
+                "url": "https://mirror.nju.edu.cn/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-arm64.iso"
               }
             ],
             "torrent": null,
@@ -4065,7 +3673,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirrors.163.com/openkylin-cd/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-loong64.iso"
+                "url": "https://mirror.nju.edu.cn/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-loong64.iso"
               }
             ],
             "torrent": null,
@@ -4847,10 +4455,6 @@
                 "url": "https://mirrors.rit.edu/haiku/r1beta6/haiku-r1beta6-x86_gcc2h-anyboot.iso"
               },
               {
-                "name": "AARNet（国际）",
-                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta6/haiku-r1beta6-x86_gcc2h-anyboot.iso"
-              },
-              {
                 "name": "tnonline（国际）",
                 "url": "https://mirrors.tnonline.net/haiku/haiku-release/r1beta6/haiku-r1beta6-x86_gcc2h-anyboot.iso"
               }
@@ -4881,6 +4485,10 @@
                 "url": "https://mirrors.rit.edu/haiku/r1beta5/haiku-r1beta5-x86_64-anyboot.iso"
               },
               {
+                "name": "AARNet（国际）",
+                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta5/haiku-r1beta5-x86_64-anyboot.iso"
+              },
+              {
                 "name": "tnonline（国际）",
                 "url": "https://mirrors.tnonline.net/haiku/haiku-release/r1beta5/haiku-r1beta5-x86_64-anyboot.iso"
               }
@@ -4903,10 +4511,6 @@
               {
                 "name": "RIT（国际）",
                 "url": "https://mirrors.rit.edu/haiku/r1beta5/haiku-r1beta5-x86_gcc2h-anyboot.iso"
-              },
-              {
-                "name": "AARNet（国际）",
-                "url": "https://mirror.aarnet.edu.au/pub/haiku/r1beta5/haiku-r1beta5-x86_gcc2h-anyboot.iso"
               },
               {
                 "name": "tnonline（国际）",

@@ -4741,6 +4741,48 @@
     "logo": "/logos/nixos.svg",
     "versions": [
       {
+        "version": "26.11",
+        "lts": false,
+        "files": [
+          {
+            "variant": "GNOME 图形化安装",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-x86_64-linux.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-x86_64-linux.iso.sha256"
+          },
+          {
+            "variant": "GNOME 图形化安装",
+            "arch": "aarch64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-aarch64-linux.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-aarch64-linux.iso.sha256"
+          },
+          {
+            "variant": "Minimal 最小安装",
+            "arch": "x86_64",
+            "mirrors": [
+              {
+                "name": "官方源",
+                "url": "https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-x86_64-linux.iso"
+              }
+            ],
+            "torrent": null,
+            "checksumUrl": "https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-x86_64-linux.iso.sha256"
+          }
+        ]
+      },
+      {
         "version": "26.05",
         "lts": false,
         "files": [
@@ -6253,7 +6295,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirrors.hust.edu.cn/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-x86_64.iso"
+                "url": "https://mirrors.163.com/openkylin-cd/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-x86_64.iso"
               }
             ],
             "torrent": null,
@@ -6277,7 +6319,7 @@
             "mirrors": [
               {
                 "name": "官方下载（自动就近）",
-                "url": "https://mirror.nju.edu.cn/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-loong64.iso"
+                "url": "https://mirrors.dotsrc.org/openkylin-cdimage/2.0-SP2/openKylin-Desktop-V2.0-SP2-20260813-loong64.iso"
               }
             ],
             "torrent": null,

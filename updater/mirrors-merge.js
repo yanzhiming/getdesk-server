@@ -14,34 +14,50 @@ const execFileAsync = promisify(execFile);
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 // 上次 catalog 的本地缓存：拉取失败时的降级数据源（随 data 一起提交回仓库，跨流水线生效）
 const CACHE_FILE = path.join(__dirname, '../data/.catalog-cache.json');
+// 本地开发/调试兜底：同工作区存在 Sync-Mirror-ISO 产出的 catalog.json 时可直接使用
+const SIBLING_CATALOG = path.join(__dirname, '../../Sync-Mirror-ISO/catalog.json');
 const CATALOG_URL = 'https://api.cnb.cool/yanzhiming/getdesk/Sync-Mirror-ISO/-/git/raw/main/catalog.json';
 
-// server slug → 引擎 distro id（opensuse 一对二展开）
+// server slug → 引擎 distro id（opensuse 一对二展开；仅列出引擎已配置 ISO 规则的发行版）
 const CATALOG_SLUG_MAP = {
   ubuntu: ['ubuntu'],
   debian: ['debian'],
   fedora: ['fedora'],
   'linux-mint': ['linuxmint'],
+  'mx-linux': ['mxlinux'],
   deepin: ['deepin'],
   'kali-linux': ['kali'],
   opensuse: ['opensuse-leap', 'opensuse-tumbleweed'],
-  garuda: ['garuda'],
   endeavouros: ['endeavouros'],
   nixos: ['nixos'],
-  manjaro: ['manjaro'],
   'void-linux': ['void-linux'],
   cachyos: ['cachyos'],
-  omarchy: ['omarchy'],
   haiku: ['haiku'],
 };
 
-function loadCache(reason) {
+function loadLocalCatalog(filePath) {
   try {
-    return JSON.parse(readFileSync(CACHE_FILE, 'utf8'));
+    return JSON.parse(readFileSync(filePath, 'utf8'));
   } catch {
-    console.warn(`⚠ catalog 不可用（${reason}），本次不合入镜像链接`);
     return null;
   }
+}
+
+function loadCache(reason) {
+  const localPath = process.env.CATALOG_FILE || SIBLING_CATALOG;
+  const local = loadLocalCatalog(localPath);
+  if (local?.distros) {
+    try {
+      writeFileSync(CACHE_FILE, JSON.stringify(local));
+    } catch {
+      /* 缓存写失败不影响本次合入 */
+    }
+    return local;
+  }
+  const cached = loadLocalCatalog(CACHE_FILE);
+  if (cached) return cached;
+  console.warn(`⚠ catalog 不可用（${reason}），本次不合入镜像链接`);
+  return null;
 }
 
 async function fetchCatalog() {

@@ -28,9 +28,11 @@ export default async function () {
       files.push({
         variant: editionLabel[ed],
         arch: 'x86_64',
-        // 滚动版文件级深链带构建日期，上游滚动删除旧档后隔天即 404；
-        // 链接改指桌面目录页（目录页永远有效，内含最新构建）
-        mirrors: [{ name: '官方构建站', url: base + '/iso/garuda/' + ed + '/' }],
+        // 主链接保留当日 ISO 直链供用户直接下载，并附目录页作备用（上线前 verify-mirrors.mjs 会校验剔除失效直链）
+        mirrors: [
+          { name: '官方构建站', url: base + dirPath + iso },
+          { name: '版本目录页（备用）', url: base + '/iso/garuda/' + ed + '/' },
+        ],
         torrent: base + dirPath + iso + '.torrent',
         checksumUrl: base + dirPath + iso + '.sha256',
         fallbackUrl: 'https://garudalinux.org/downloads/',

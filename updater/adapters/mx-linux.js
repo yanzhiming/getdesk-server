@@ -45,6 +45,8 @@ export default async function () {
       files: list.map(({ variant, arch, relPath, dirPath, iso }) => ({
         variant,
         arch,
+        // 供 catalog.json 按文件名匹配合入更多国内镜像（TUNA/BFSU/ZJU/SJTUG 等）
+        mirrorPath: '/mxlinux-isos/' + relPath,
         mirrors: BASES.map(({ name, base }) => ({ name, url: base + relPath })),
         torrent: null,
         checksumUrl: BASES[0].base + dirPath + iso + '.sha256',

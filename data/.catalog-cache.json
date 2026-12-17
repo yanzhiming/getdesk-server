@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:09:56.758Z",
+  "generatedAt": "2026-12-17T13:10:00.224Z",
   "verifiedMirrorIds": [
     "tuna",
     "ustc",
@@ -10,14 +10,138 @@
   ],
   "stats": {
     "distroCount": 24,
-    "fileCount": 853,
-    "linkCount": 3811,
-    "checkedCount": 1269,
+    "fileCount": 859,
+    "linkCount": 3922,
+    "checkedCount": 1275,
     "deadCount": 24
   },
   "distros": {
     "ubuntu": {
       "files": {
+        "edubuntu-27.04-snapshot1-desktop-amd64.iso": {
+          "version": "27.04",
+          "arch": "x86_64",
+          "links": [
+            {
+              "mirrorId": "tuna",
+              "name": "清华镜像",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/edubuntu/releases/27.04/release/snapshot-1/edubuntu-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "ustc",
+              "name": "中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/edubuntu/releases/27.04/release/snapshot-1/edubuntu-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "huawei",
+              "name": "华为云镜像",
+              "region": "cn",
+              "url": "https://mirrors.huaweicloud.com/ubuntu-cdimage/edubuntu/releases/27.04/release/snapshot-1/edubuntu-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "nju",
+              "name": "南京大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.nju.edu.cn/ubuntu-cdimage/edubuntu/releases/27.04/release/snapshot-1/edubuntu-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "bfsu",
+              "name": "北外镜像",
+              "region": "cn",
+              "url": "https://mirrors.bfsu.edu.cn/ubuntu-cdimage/edubuntu/releases/27.04/release/snapshot-1/edubuntu-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "hit",
+              "name": "哈工大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/edubuntu/releases/27.04/release/snapshot-1/edubuntu-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "iscas",
+              "name": "中科院镜像",
+              "region": "cn",
+              "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/edubuntu/releases/27.04/release/snapshot-1/edubuntu-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "mit",
+              "name": "MIT（国际）",
+              "region": "global",
+              "url": "https://mirrors.mit.edu/ubuntu-cdimage/edubuntu/releases/27.04/release/snapshot-1/edubuntu-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            }
+          ]
+        },
+        "kubuntu-27.04-snapshot1-desktop-amd64.iso": {
+          "version": "27.04",
+          "arch": "x86_64",
+          "links": [
+            {
+              "mirrorId": "tuna",
+              "name": "清华镜像",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/kubuntu/releases/27.04/release/snapshot-1/kubuntu-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "ustc",
+              "name": "中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/kubuntu/releases/27.04/release/snapshot-1/kubuntu-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "huawei",
+              "name": "华为云镜像",
+              "region": "cn",
+              "url": "https://mirrors.huaweicloud.com/ubuntu-cdimage/kubuntu/releases/27.04/release/snapshot-1/kubuntu-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "nju",
+              "name": "南京大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.nju.edu.cn/ubuntu-cdimage/kubuntu/releases/27.04/release/snapshot-1/kubuntu-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "bfsu",
+              "name": "北外镜像",
+              "region": "cn",
+              "url": "https://mirrors.bfsu.edu.cn/ubuntu-cdimage/kubuntu/releases/27.04/release/snapshot-1/kubuntu-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "hit",
+              "name": "哈工大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/kubuntu/releases/27.04/release/snapshot-1/kubuntu-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "iscas",
+              "name": "中科院镜像",
+              "region": "cn",
+              "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/kubuntu/releases/27.04/release/snapshot-1/kubuntu-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "mit",
+              "name": "MIT（国际）",
+              "region": "global",
+              "url": "https://mirrors.mit.edu/ubuntu-cdimage/kubuntu/releases/27.04/release/snapshot-1/kubuntu-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            }
+          ]
+        },
         "lubuntu-27.04-snapshot1-desktop-amd64.iso": {
           "version": "27.04",
           "arch": "x86_64",
@@ -76,6 +200,130 @@
               "name": "MIT（国际）",
               "region": "global",
               "url": "https://mirrors.mit.edu/ubuntu-cdimage/lubuntu/releases/27.04/release/snapshot-1/lubuntu-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            }
+          ]
+        },
+        "ubuntu-budgie-27.04-snapshot1-desktop-amd64.iso": {
+          "version": "27.04",
+          "arch": "x86_64",
+          "links": [
+            {
+              "mirrorId": "tuna",
+              "name": "清华镜像",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/ubuntu-budgie/releases/27.04/release/snapshot-1/ubuntu-budgie-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "ustc",
+              "name": "中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-budgie/releases/27.04/release/snapshot-1/ubuntu-budgie-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "huawei",
+              "name": "华为云镜像",
+              "region": "cn",
+              "url": "https://mirrors.huaweicloud.com/ubuntu-cdimage/ubuntu-budgie/releases/27.04/release/snapshot-1/ubuntu-budgie-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "nju",
+              "name": "南京大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.nju.edu.cn/ubuntu-cdimage/ubuntu-budgie/releases/27.04/release/snapshot-1/ubuntu-budgie-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "bfsu",
+              "name": "北外镜像",
+              "region": "cn",
+              "url": "https://mirrors.bfsu.edu.cn/ubuntu-cdimage/ubuntu-budgie/releases/27.04/release/snapshot-1/ubuntu-budgie-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "hit",
+              "name": "哈工大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/ubuntu-budgie/releases/27.04/release/snapshot-1/ubuntu-budgie-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "iscas",
+              "name": "中科院镜像",
+              "region": "cn",
+              "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/ubuntu-budgie/releases/27.04/release/snapshot-1/ubuntu-budgie-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "mit",
+              "name": "MIT（国际）",
+              "region": "global",
+              "url": "https://mirrors.mit.edu/ubuntu-cdimage/ubuntu-budgie/releases/27.04/release/snapshot-1/ubuntu-budgie-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            }
+          ]
+        },
+        "ubuntu-mate-27.04-snapshot1-desktop-amd64.iso": {
+          "version": "27.04",
+          "arch": "x86_64",
+          "links": [
+            {
+              "mirrorId": "tuna",
+              "name": "清华镜像",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/27.04/release/snapshot-1/ubuntu-mate-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "ustc",
+              "name": "中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/27.04/release/snapshot-1/ubuntu-mate-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "huawei",
+              "name": "华为云镜像",
+              "region": "cn",
+              "url": "https://mirrors.huaweicloud.com/ubuntu-cdimage/ubuntu-mate/releases/27.04/release/snapshot-1/ubuntu-mate-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "nju",
+              "name": "南京大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.nju.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/27.04/release/snapshot-1/ubuntu-mate-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "bfsu",
+              "name": "北外镜像",
+              "region": "cn",
+              "url": "https://mirrors.bfsu.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/27.04/release/snapshot-1/ubuntu-mate-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "hit",
+              "name": "哈工大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/27.04/release/snapshot-1/ubuntu-mate-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "iscas",
+              "name": "中科院镜像",
+              "region": "cn",
+              "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/ubuntu-mate/releases/27.04/release/snapshot-1/ubuntu-mate-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "mit",
+              "name": "MIT（国际）",
+              "region": "global",
+              "url": "https://mirrors.mit.edu/ubuntu-cdimage/ubuntu-mate/releases/27.04/release/snapshot-1/ubuntu-mate-27.04-snapshot1-desktop-amd64.iso",
               "dir": "27.04"
             }
           ]
@@ -142,226 +390,6 @@
             }
           ]
         },
-        "edubuntu-27.04-snapshot1-desktop-amd64.iso": {
-          "version": "27.04",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "tuna",
-              "name": "清华镜像",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/edubuntu/releases/27.04/release/snapshot-1/edubuntu-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "ustc",
-              "name": "中科大镜像",
-              "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/edubuntu/releases/27.04/release/snapshot-1/edubuntu-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "huawei",
-              "name": "华为云镜像",
-              "region": "cn",
-              "url": "https://mirrors.huaweicloud.com/ubuntu-cdimage/edubuntu/releases/27.04/release/snapshot-1/edubuntu-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/ubuntu-cdimage/edubuntu/releases/27.04/release/snapshot-1/edubuntu-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "bfsu",
-              "name": "北外镜像",
-              "region": "cn",
-              "url": "https://mirrors.bfsu.edu.cn/ubuntu-cdimage/edubuntu/releases/27.04/release/snapshot-1/edubuntu-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "iscas",
-              "name": "中科院镜像",
-              "region": "cn",
-              "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/edubuntu/releases/27.04/release/snapshot-1/edubuntu-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/edubuntu/releases/27.04/release/snapshot-1/edubuntu-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            }
-          ]
-        },
-        "kubuntu-27.04-snapshot1-desktop-amd64.iso": {
-          "version": "27.04",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "tuna",
-              "name": "清华镜像",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/kubuntu/releases/27.04/release/snapshot-1/kubuntu-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "ustc",
-              "name": "中科大镜像",
-              "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/kubuntu/releases/27.04/release/snapshot-1/kubuntu-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "huawei",
-              "name": "华为云镜像",
-              "region": "cn",
-              "url": "https://mirrors.huaweicloud.com/ubuntu-cdimage/kubuntu/releases/27.04/release/snapshot-1/kubuntu-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/ubuntu-cdimage/kubuntu/releases/27.04/release/snapshot-1/kubuntu-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "bfsu",
-              "name": "北外镜像",
-              "region": "cn",
-              "url": "https://mirrors.bfsu.edu.cn/ubuntu-cdimage/kubuntu/releases/27.04/release/snapshot-1/kubuntu-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "iscas",
-              "name": "中科院镜像",
-              "region": "cn",
-              "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/kubuntu/releases/27.04/release/snapshot-1/kubuntu-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/kubuntu/releases/27.04/release/snapshot-1/kubuntu-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            }
-          ]
-        },
-        "ubuntu-budgie-27.04-snapshot1-desktop-amd64.iso": {
-          "version": "27.04",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "tuna",
-              "name": "清华镜像",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/ubuntu-budgie/releases/27.04/release/snapshot-1/ubuntu-budgie-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "ustc",
-              "name": "中科大镜像",
-              "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-budgie/releases/27.04/release/snapshot-1/ubuntu-budgie-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "huawei",
-              "name": "华为云镜像",
-              "region": "cn",
-              "url": "https://mirrors.huaweicloud.com/ubuntu-cdimage/ubuntu-budgie/releases/27.04/release/snapshot-1/ubuntu-budgie-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/ubuntu-cdimage/ubuntu-budgie/releases/27.04/release/snapshot-1/ubuntu-budgie-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "bfsu",
-              "name": "北外镜像",
-              "region": "cn",
-              "url": "https://mirrors.bfsu.edu.cn/ubuntu-cdimage/ubuntu-budgie/releases/27.04/release/snapshot-1/ubuntu-budgie-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "iscas",
-              "name": "中科院镜像",
-              "region": "cn",
-              "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/ubuntu-budgie/releases/27.04/release/snapshot-1/ubuntu-budgie-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/ubuntu-budgie/releases/27.04/release/snapshot-1/ubuntu-budgie-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            }
-          ]
-        },
-        "ubuntu-mate-27.04-snapshot1-desktop-amd64.iso": {
-          "version": "27.04",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "tuna",
-              "name": "清华镜像",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/27.04/release/snapshot-1/ubuntu-mate-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "ustc",
-              "name": "中科大镜像",
-              "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/27.04/release/snapshot-1/ubuntu-mate-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "huawei",
-              "name": "华为云镜像",
-              "region": "cn",
-              "url": "https://mirrors.huaweicloud.com/ubuntu-cdimage/ubuntu-mate/releases/27.04/release/snapshot-1/ubuntu-mate-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/27.04/release/snapshot-1/ubuntu-mate-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "bfsu",
-              "name": "北外镜像",
-              "region": "cn",
-              "url": "https://mirrors.bfsu.edu.cn/ubuntu-cdimage/ubuntu-mate/releases/27.04/release/snapshot-1/ubuntu-mate-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "iscas",
-              "name": "中科院镜像",
-              "region": "cn",
-              "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/ubuntu-mate/releases/27.04/release/snapshot-1/ubuntu-mate-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/ubuntu-mate/releases/27.04/release/snapshot-1/ubuntu-mate-27.04-snapshot1-desktop-amd64.iso",
-              "dir": "27.04"
-            }
-          ]
-        },
         "ubuntucinnamon-27.04-snapshot1-desktop-amd64.iso": {
           "version": "27.04",
           "arch": "x86_64",
@@ -399,6 +427,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/ubuntu-cdimage/ubuntucinnamon/releases/27.04/release/snapshot-1/ubuntucinnamon-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "hit",
+              "name": "哈工大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/ubuntucinnamon/releases/27.04/release/snapshot-1/ubuntucinnamon-27.04-snapshot1-desktop-amd64.iso",
               "dir": "27.04"
             },
             {
@@ -457,6 +492,13 @@
               "dir": "27.04"
             },
             {
+              "mirrorId": "hit",
+              "name": "哈工大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/ubuntukylin/releases/27.04/release/snapshot-1/ubuntukylin-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
               "mirrorId": "iscas",
               "name": "中科院镜像",
               "region": "cn",
@@ -509,6 +551,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/ubuntu-cdimage/ubuntustudio/releases/27.04/release/snapshot-1/ubuntustudio-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "hit",
+              "name": "哈工大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/ubuntustudio/releases/27.04/release/snapshot-1/ubuntustudio-27.04-snapshot1-desktop-amd64.iso",
               "dir": "27.04"
             },
             {
@@ -567,6 +616,13 @@
               "dir": "27.04"
             },
             {
+              "mirrorId": "hit",
+              "name": "哈工大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/xubuntu/releases/27.04/release/snapshot-1/xubuntu-27.04-snapshot1-desktop-amd64.iso",
+              "dir": "27.04"
+            },
+            {
               "mirrorId": "iscas",
               "name": "中科院镜像",
               "region": "cn",
@@ -622,6 +678,13 @@
               "dir": "27.04"
             },
             {
+              "mirrorId": "hit",
+              "name": "哈工大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/xubuntu/releases/27.04/release/snapshot-1/xubuntu-27.04-snapshot1-minimal-amd64.iso",
+              "dir": "27.04"
+            },
+            {
               "mirrorId": "iscas",
               "name": "中科院镜像",
               "region": "cn",
@@ -674,6 +737,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/ubuntu-cdimage/xubuntu/releases/27.04/release/snapshot-1/xubuntu-27.04-snapshot1-minimal-riscv64.iso",
+              "dir": "27.04"
+            },
+            {
+              "mirrorId": "hit",
+              "name": "哈工大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hit.edu.cn/ubuntu-cdimage/xubuntu/releases/27.04/release/snapshot-1/xubuntu-27.04-snapshot1-minimal-riscv64.iso",
               "dir": "27.04"
             },
             {
@@ -750,6 +820,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/ubuntu-releases/26.10/ubuntu-26.10-beta-desktop-amd64.iso",
+              "dir": "26.10"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/ubuntu-releases/26.10/ubuntu-26.10-beta-desktop-amd64.iso",
               "dir": "26.10"
             },
             {
@@ -857,6 +934,13 @@
               "dir": "26.10"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/ubuntu-releases/26.10/ubuntu-26.10-beta-live-server-amd64.iso",
+              "dir": "26.10"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -961,6 +1045,13 @@
               "dir": "26.10"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/ubuntu-releases/26.10/ubuntu-26.10-desktop-amd64.iso",
+              "dir": "26.10"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -1062,6 +1153,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/ubuntu-releases/26.10/ubuntu-26.10-live-server-amd64.iso",
+              "dir": "26.10"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/ubuntu-releases/26.10/ubuntu-26.10-live-server-amd64.iso",
               "dir": "26.10"
             },
             {
@@ -2115,6 +2213,13 @@
               "dir": "26.04.1"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/ubuntu-releases/26.04.1/ubuntu-26.04-desktop-amd64.iso",
+              "dir": "26.04.1"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -2216,6 +2321,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/ubuntu-releases/26.04.1/ubuntu-26.04-live-server-amd64.iso",
+              "dir": "26.04.1"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/ubuntu-releases/26.04.1/ubuntu-26.04-live-server-amd64.iso",
               "dir": "26.04.1"
             },
             {
@@ -2323,6 +2435,13 @@
               "dir": "26.04.1"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/ubuntu-releases/26.04.1/ubuntu-26.04.1-desktop-amd64.iso",
+              "dir": "26.04.1"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -2424,6 +2543,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/ubuntu-releases/26.04.1/ubuntu-26.04.1-live-server-amd64.iso",
+              "dir": "26.04.1"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/ubuntu-releases/26.04.1/ubuntu-26.04.1-live-server-amd64.iso",
               "dir": "26.04.1"
             },
             {
@@ -3581,6 +3707,13 @@
               "dir": "13.8.0"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/debian-cd/13.8.0/amd64/iso-dvd/debian-13.8.0-amd64-DVD-1.iso",
+              "dir": "13.8.0"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -3682,6 +3815,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/debian-cd/13.8.0/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso",
+              "dir": "13.8.0"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/debian-cd/13.8.0/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso",
               "dir": "13.8.0"
             },
             {
@@ -3789,6 +3929,13 @@
               "dir": "13.8.0"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/debian-cd/13.8.0/arm64/iso-cd/debian-13.8.0-arm64-netinst.iso",
+              "dir": "13.8.0"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -3890,6 +4037,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/debian-cd/13.8.0/amd64/iso-cd/debian-edu-13.8.0-amd64-netinst.iso",
+              "dir": "13.8.0"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/debian-cd/13.8.0/amd64/iso-cd/debian-edu-13.8.0-amd64-netinst.iso",
               "dir": "13.8.0"
             },
             {
@@ -3997,6 +4151,13 @@
               "dir": "13.8.0"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/debian-cd/13.8.0/amd64/iso-cd/debian-mac-13.8.0-amd64-netinst.iso",
+              "dir": "13.8.0"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -4098,6 +4259,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-cinnamon.iso",
+              "dir": "13.8.0-live"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-cinnamon.iso",
               "dir": "13.8.0-live"
             },
             {
@@ -4205,6 +4373,13 @@
               "dir": "13.8.0-live"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-debian-junior.iso",
+              "dir": "13.8.0-live"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -4306,6 +4481,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-gnome.iso",
+              "dir": "13.8.0-live"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-gnome.iso",
               "dir": "13.8.0-live"
             },
             {
@@ -4413,6 +4595,13 @@
               "dir": "13.8.0-live"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-kde.iso",
+              "dir": "13.8.0-live"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -4514,6 +4703,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-lxde.iso",
+              "dir": "13.8.0-live"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-lxde.iso",
               "dir": "13.8.0-live"
             },
             {
@@ -4621,6 +4817,13 @@
               "dir": "13.8.0-live"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-lxqt.iso",
+              "dir": "13.8.0-live"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -4722,6 +4925,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-mate.iso",
+              "dir": "13.8.0-live"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-mate.iso",
               "dir": "13.8.0-live"
             },
             {
@@ -4829,6 +5039,13 @@
               "dir": "13.8.0-live"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-standard.iso",
+              "dir": "13.8.0-live"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -4930,6 +5147,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-xfce.iso",
+              "dir": "13.8.0-live"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-xfce.iso",
               "dir": "13.8.0-live"
             },
             {
@@ -5385,6 +5609,13 @@
               "dir": "current"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/kali-images/current/kali-linux-2026.3-installer-amd64.iso",
+              "dir": "current"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -5469,6 +5700,13 @@
               "dir": "kali-2026.3"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/kali-images/kali-2026.3/kali-linux-2026.3-installer-amd64.iso",
+              "dir": "kali-2026.3"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -5549,6 +5787,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/kali-images/current/kali-linux-2026.3-installer-arm64.iso",
+              "dir": "current"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/kali-images/current/kali-linux-2026.3-installer-arm64.iso",
               "dir": "current"
             },
             {
@@ -5636,6 +5881,13 @@
               "dir": "kali-2026.3"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/kali-images/kali-2026.3/kali-linux-2026.3-installer-arm64.iso",
+              "dir": "kali-2026.3"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -5716,6 +5968,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/kali-images/current/kali-linux-2026.3-installer-netinst-amd64.iso",
+              "dir": "current"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/kali-images/current/kali-linux-2026.3-installer-netinst-amd64.iso",
               "dir": "current"
             },
             {
@@ -5803,6 +6062,13 @@
               "dir": "kali-2026.3"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/kali-images/kali-2026.3/kali-linux-2026.3-installer-netinst-amd64.iso",
+              "dir": "kali-2026.3"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -5883,6 +6149,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/kali-images/current/kali-linux-2026.3-installer-netinst-arm64.iso",
+              "dir": "current"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/kali-images/current/kali-linux-2026.3-installer-netinst-arm64.iso",
               "dir": "current"
             },
             {
@@ -5970,6 +6243,13 @@
               "dir": "kali-2026.3"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/kali-images/kali-2026.3/kali-linux-2026.3-installer-netinst-arm64.iso",
+              "dir": "kali-2026.3"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -6050,6 +6330,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/kali-images/current/kali-linux-2026.3-installer-purple-amd64.iso",
+              "dir": "current"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/kali-images/current/kali-linux-2026.3-installer-purple-amd64.iso",
               "dir": "current"
             },
             {
@@ -6134,6 +6421,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/kali-images/kali-2026.3/kali-linux-2026.3-installer-purple-amd64.iso",
+              "dir": "kali-2026.3"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/kali-images/kali-2026.3/kali-linux-2026.3-installer-purple-amd64.iso",
               "dir": "kali-2026.3"
             },
             {
@@ -6475,6 +6769,13 @@
               "dir": "latest"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/linuxmint-cd/debian/lmde-4-cinnamon-32bit.iso",
+              "dir": "latest"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -6534,6 +6835,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/linuxmint-cd/debian/lmde-4-cinnamon-64bit.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/linuxmint-cd/debian/lmde-4-cinnamon-64bit.iso",
               "dir": "latest"
             },
             {
@@ -6599,6 +6907,13 @@
               "dir": "latest"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/linuxmint-cd/debian/lmde-5-cinnamon-32bit.iso",
+              "dir": "latest"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -6658,6 +6973,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/linuxmint-cd/debian/lmde-5-cinnamon-64bit.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/linuxmint-cd/debian/lmde-5-cinnamon-64bit.iso",
               "dir": "latest"
             },
             {
@@ -6723,6 +7045,13 @@
               "dir": "latest"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/linuxmint-cd/debian/lmde-6-cinnamon-32bit.iso",
+              "dir": "latest"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -6785,6 +7114,13 @@
               "dir": "latest"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/linuxmint-cd/debian/lmde-6-cinnamon-64bit.iso",
+              "dir": "latest"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -6844,6 +7180,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/linuxmint-cd/debian/lmde-7-cinnamon-64bit.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/linuxmint-cd/debian/lmde-7-cinnamon-64bit.iso",
               "dir": "latest"
             },
             {
@@ -6992,6 +7335,129 @@
             }
           ]
         },
+        "linuxmint-27-cinnamon-64bit.iso": {
+          "version": "27",
+          "arch": null,
+          "links": [
+            {
+              "mirrorId": "tuna",
+              "name": "清华镜像",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/linuxmint-cd/stable/27/linuxmint-27-cinnamon-64bit.iso",
+              "dir": "27"
+            },
+            {
+              "mirrorId": "ustc",
+              "name": "中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/27/linuxmint-27-cinnamon-64bit.iso",
+              "dir": "27"
+            },
+            {
+              "mirrorId": "huawei",
+              "name": "华为云镜像",
+              "region": "cn",
+              "url": "https://mirrors.huaweicloud.com/linuxmint-cd/stable/27/linuxmint-27-cinnamon-64bit.iso",
+              "dir": "27"
+            },
+            {
+              "mirrorId": "hit",
+              "name": "哈工大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hit.edu.cn/linuxmint-cd/stable/27/linuxmint-27-cinnamon-64bit.iso",
+              "dir": "27"
+            },
+            {
+              "mirrorId": "jlu",
+              "name": "吉林大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.jlu.edu.cn/linuxmint-cd/stable/27/linuxmint-27-cinnamon-64bit.iso",
+              "dir": "27"
+            }
+          ]
+        },
+        "linuxmint-27-mate-64bit.iso": {
+          "version": "27",
+          "arch": null,
+          "links": [
+            {
+              "mirrorId": "tuna",
+              "name": "清华镜像",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/linuxmint-cd/stable/27/linuxmint-27-mate-64bit.iso",
+              "dir": "27"
+            },
+            {
+              "mirrorId": "ustc",
+              "name": "中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/27/linuxmint-27-mate-64bit.iso",
+              "dir": "27"
+            },
+            {
+              "mirrorId": "huawei",
+              "name": "华为云镜像",
+              "region": "cn",
+              "url": "https://mirrors.huaweicloud.com/linuxmint-cd/stable/27/linuxmint-27-mate-64bit.iso",
+              "dir": "27"
+            },
+            {
+              "mirrorId": "hit",
+              "name": "哈工大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hit.edu.cn/linuxmint-cd/stable/27/linuxmint-27-mate-64bit.iso",
+              "dir": "27"
+            },
+            {
+              "mirrorId": "jlu",
+              "name": "吉林大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.jlu.edu.cn/linuxmint-cd/stable/27/linuxmint-27-mate-64bit.iso",
+              "dir": "27"
+            }
+          ]
+        },
+        "linuxmint-27-xfce-64bit.iso": {
+          "version": "27",
+          "arch": null,
+          "links": [
+            {
+              "mirrorId": "tuna",
+              "name": "清华镜像",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/linuxmint-cd/stable/27/linuxmint-27-xfce-64bit.iso",
+              "dir": "27"
+            },
+            {
+              "mirrorId": "ustc",
+              "name": "中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/27/linuxmint-27-xfce-64bit.iso",
+              "dir": "27"
+            },
+            {
+              "mirrorId": "huawei",
+              "name": "华为云镜像",
+              "region": "cn",
+              "url": "https://mirrors.huaweicloud.com/linuxmint-cd/stable/27/linuxmint-27-xfce-64bit.iso",
+              "dir": "27"
+            },
+            {
+              "mirrorId": "hit",
+              "name": "哈工大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hit.edu.cn/linuxmint-cd/stable/27/linuxmint-27-xfce-64bit.iso",
+              "dir": "27"
+            },
+            {
+              "mirrorId": "jlu",
+              "name": "吉林大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.jlu.edu.cn/linuxmint-cd/stable/27/linuxmint-27-xfce-64bit.iso",
+              "dir": "27"
+            }
+          ]
+        },
         "linuxmint-22.3-cinnamon-64bit.iso": {
           "version": "22.3",
           "arch": null,
@@ -7036,6 +7502,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/linuxmint-cd/stable/22.3/linuxmint-22.3-cinnamon-64bit.iso",
+              "dir": "22.3"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/linuxmint-cd/stable/22.3/linuxmint-22.3-cinnamon-64bit.iso",
               "dir": "22.3"
             },
             {
@@ -7101,6 +7574,13 @@
               "dir": "22.3"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/linuxmint-cd/stable/22.3/linuxmint-22.3-mate-64bit.iso",
+              "dir": "22.3"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -7163,6 +7643,13 @@
               "dir": "22.3"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/linuxmint-cd/stable/22.3/linuxmint-22.3-xfce-64bit.iso",
+              "dir": "22.3"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -7183,59 +7670,10 @@
           "arch": null,
           "links": [
             {
-              "mirrorId": "tuna",
-              "name": "清华镜像",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-cinnamon-64bit.iso",
-              "dir": "22.2"
-            },
-            {
-              "mirrorId": "ustc",
-              "name": "中科大镜像",
-              "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-cinnamon-64bit.iso",
-              "dir": "22.2"
-            },
-            {
-              "mirrorId": "huawei",
-              "name": "华为云镜像",
-              "region": "cn",
-              "url": "https://mirrors.huaweicloud.com/linuxmint-cd/stable/22.2/linuxmint-22.2-cinnamon-64bit.iso",
-              "dir": "22.2"
-            },
-            {
-              "mirrorId": "sjtu",
-              "name": "上海交大镜像",
-              "region": "cn",
-              "url": "https://ftp.sjtu.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-cinnamon-64bit.iso",
-              "dir": "22.2"
-            },
-            {
               "mirrorId": "nju",
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-cinnamon-64bit.iso",
-              "dir": "22.2"
-            },
-            {
-              "mirrorId": "bfsu",
-              "name": "北外镜像",
-              "region": "cn",
-              "url": "https://mirrors.bfsu.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-cinnamon-64bit.iso",
-              "dir": "22.2"
-            },
-            {
-              "mirrorId": "hit",
-              "name": "哈工大镜像",
-              "region": "cn",
-              "url": "https://mirrors.hit.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-cinnamon-64bit.iso",
-              "dir": "22.2"
-            },
-            {
-              "mirrorId": "jlu",
-              "name": "吉林大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.jlu.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-cinnamon-64bit.iso",
               "dir": "22.2"
             }
           ]
@@ -7245,59 +7683,10 @@
           "arch": null,
           "links": [
             {
-              "mirrorId": "tuna",
-              "name": "清华镜像",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-mate-64bit.iso",
-              "dir": "22.2"
-            },
-            {
-              "mirrorId": "ustc",
-              "name": "中科大镜像",
-              "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-mate-64bit.iso",
-              "dir": "22.2"
-            },
-            {
-              "mirrorId": "huawei",
-              "name": "华为云镜像",
-              "region": "cn",
-              "url": "https://mirrors.huaweicloud.com/linuxmint-cd/stable/22.2/linuxmint-22.2-mate-64bit.iso",
-              "dir": "22.2"
-            },
-            {
-              "mirrorId": "sjtu",
-              "name": "上海交大镜像",
-              "region": "cn",
-              "url": "https://ftp.sjtu.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-mate-64bit.iso",
-              "dir": "22.2"
-            },
-            {
               "mirrorId": "nju",
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-mate-64bit.iso",
-              "dir": "22.2"
-            },
-            {
-              "mirrorId": "bfsu",
-              "name": "北外镜像",
-              "region": "cn",
-              "url": "https://mirrors.bfsu.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-mate-64bit.iso",
-              "dir": "22.2"
-            },
-            {
-              "mirrorId": "hit",
-              "name": "哈工大镜像",
-              "region": "cn",
-              "url": "https://mirrors.hit.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-mate-64bit.iso",
-              "dir": "22.2"
-            },
-            {
-              "mirrorId": "jlu",
-              "name": "吉林大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.jlu.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-mate-64bit.iso",
               "dir": "22.2"
             }
           ]
@@ -7307,59 +7696,10 @@
           "arch": null,
           "links": [
             {
-              "mirrorId": "tuna",
-              "name": "清华镜像",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-xfce-64bit.iso",
-              "dir": "22.2"
-            },
-            {
-              "mirrorId": "ustc",
-              "name": "中科大镜像",
-              "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-xfce-64bit.iso",
-              "dir": "22.2"
-            },
-            {
-              "mirrorId": "huawei",
-              "name": "华为云镜像",
-              "region": "cn",
-              "url": "https://mirrors.huaweicloud.com/linuxmint-cd/stable/22.2/linuxmint-22.2-xfce-64bit.iso",
-              "dir": "22.2"
-            },
-            {
-              "mirrorId": "sjtu",
-              "name": "上海交大镜像",
-              "region": "cn",
-              "url": "https://ftp.sjtu.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-xfce-64bit.iso",
-              "dir": "22.2"
-            },
-            {
               "mirrorId": "nju",
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-xfce-64bit.iso",
-              "dir": "22.2"
-            },
-            {
-              "mirrorId": "bfsu",
-              "name": "北外镜像",
-              "region": "cn",
-              "url": "https://mirrors.bfsu.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-xfce-64bit.iso",
-              "dir": "22.2"
-            },
-            {
-              "mirrorId": "hit",
-              "name": "哈工大镜像",
-              "region": "cn",
-              "url": "https://mirrors.hit.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-xfce-64bit.iso",
-              "dir": "22.2"
-            },
-            {
-              "mirrorId": "jlu",
-              "name": "吉林大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.jlu.edu.cn/linuxmint-cd/stable/22.2/linuxmint-22.2-xfce-64bit.iso",
               "dir": "22.2"
             }
           ]
@@ -7426,6 +7766,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/deepin-cd/25.3.0/amd64/deepin-desktop-community-25.3.0-amd64.iso",
+              "dir": "25.3.0"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/deepin-cd/25.3.0/amd64/deepin-desktop-community-25.3.0-amd64.iso",
               "dir": "25.3.0"
             },
             {
@@ -7502,6 +7849,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/deepin-cd/25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso",
+              "dir": "25.2.0"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/deepin-cd/25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso",
               "dir": "25.2.0"
             },
             {
@@ -7590,6 +7944,13 @@
               "dir": "latest"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/proxmox/iso/proxmox-backup-server_2.4-1.iso",
+              "dir": "latest"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -7635,6 +7996,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/proxmox/iso/proxmox-backup-server_3.4-1.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/proxmox/iso/proxmox-backup-server_3.4-1.iso",
               "dir": "latest"
             },
             {
@@ -7686,6 +8054,13 @@
               "dir": "latest"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/proxmox/iso/proxmox-backup-server_4.1-1.iso",
+              "dir": "latest"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -7731,6 +8106,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/proxmox/iso/proxmox-backup-server_4.2-1.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/proxmox/iso/proxmox-backup-server_4.2-1.iso",
               "dir": "latest"
             },
             {
@@ -7782,6 +8164,13 @@
               "dir": "latest"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/proxmox/iso/proxmox-datacenter-manager_1.0-2.iso",
+              "dir": "latest"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -7827,6 +8216,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/proxmox/iso/proxmox-datacenter-manager_1.1-1.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/proxmox/iso/proxmox-datacenter-manager_1.1-1.iso",
               "dir": "latest"
             },
             {
@@ -7878,6 +8274,13 @@
               "dir": "latest"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/proxmox/iso/proxmox-mail-gateway_8.2-1.iso",
+              "dir": "latest"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -7923,6 +8326,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/proxmox/iso/proxmox-mail-gateway_9.0-1.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/proxmox/iso/proxmox-mail-gateway_9.0-1.iso",
               "dir": "latest"
             },
             {
@@ -7974,6 +8384,13 @@
               "dir": "latest"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/proxmox/iso/proxmox-mail-gateway_9.1-1.iso",
+              "dir": "latest"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -8019,6 +8436,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/proxmox/iso/proxmox-mailgateway_7.3-1.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/proxmox/iso/proxmox-mailgateway_7.3-1.iso",
               "dir": "latest"
             },
             {
@@ -8070,6 +8494,13 @@
               "dir": "latest"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/proxmox/iso/proxmox-ve_7.4-1.iso",
+              "dir": "latest"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -8115,6 +8546,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/proxmox/iso/proxmox-ve_8.4-1.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/proxmox/iso/proxmox-ve_8.4-1.iso",
               "dir": "latest"
             },
             {
@@ -8166,6 +8604,13 @@
               "dir": "latest"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/proxmox/iso/proxmox-ve_9.1-1.iso",
+              "dir": "latest"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -8214,6 +8659,13 @@
               "dir": "latest"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/proxmox/iso/proxmox-ve_9.2-1.iso",
+              "dir": "latest"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -8252,6 +8704,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/proxmox/iso/proxmox-datacenter-manager_1.2-1.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/proxmox/iso/proxmox-datacenter-manager_1.2-1.iso",
               "dir": "latest"
             },
             {
@@ -8296,6 +8755,13 @@
               "dir": "latest"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/proxmox/iso/proxmox-ve_9.2-1-arm64.iso",
+              "dir": "latest"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -8337,6 +8803,13 @@
               "dir": "latest"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/proxmox/iso/proxmox-ve_9.3-1-arm64.iso",
+              "dir": "latest"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -8375,6 +8848,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/proxmox/iso/proxmox-ve_9.3-1.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/proxmox/iso/proxmox-ve_9.3-1.iso",
               "dir": "latest"
             },
             {
@@ -8506,6 +8986,13 @@
           "arch": "x86_64",
           "links": [
             {
+              "mirrorId": "tuna",
+              "name": "清华镜像",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-latest-x86_64-boot.iso",
+              "dir": "10-stream"
+            },
+            {
               "mirrorId": "aliyun",
               "name": "阿里云镜像",
               "region": "cn",
@@ -8548,6 +9035,13 @@
               "dir": "10-stream"
             },
             {
+              "mirrorId": "hit",
+              "name": "哈工大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hit.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-latest-x86_64-boot.iso",
+              "dir": "10-stream"
+            },
+            {
               "mirrorId": "iscas",
               "name": "中科院镜像",
               "region": "cn",
@@ -8567,6 +9061,13 @@
           "version": "10",
           "arch": "x86_64",
           "links": [
+            {
+              "mirrorId": "tuna",
+              "name": "清华镜像",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-latest-x86_64-dvd1.iso",
+              "dir": "10-stream"
+            },
             {
               "mirrorId": "aliyun",
               "name": "阿里云镜像",
@@ -8610,6 +9111,13 @@
               "dir": "10-stream"
             },
             {
+              "mirrorId": "hit",
+              "name": "哈工大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hit.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-latest-x86_64-dvd1.iso",
+              "dir": "10-stream"
+            },
+            {
               "mirrorId": "iscas",
               "name": "中科院镜像",
               "region": "cn",
@@ -8625,70 +9133,112 @@
             }
           ]
         },
-        "CentOS-Stream-10-20261207.0-x86_64-boot.iso": {
+        "CentOS-Stream-10-20261215.0-x86_64-boot.iso": {
           "version": "10",
           "arch": "x86_64",
           "links": [
             {
+              "mirrorId": "tuna",
+              "name": "清华镜像",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-boot.iso",
+              "dir": "10-stream"
+            },
+            {
+              "mirrorId": "aliyun",
+              "name": "阿里云镜像",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-boot.iso",
+              "dir": "10-stream"
+            },
+            {
               "mirrorId": "tencent",
               "name": "腾讯云镜像",
               "region": "cn",
-              "url": "https://mirrors.cloud.tencent.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-boot.iso",
+              "url": "https://mirrors.cloud.tencent.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-boot.iso",
               "dir": "10-stream"
             },
             {
               "mirrorId": "huawei",
               "name": "华为云镜像",
               "region": "cn",
-              "url": "https://mirrors.huaweicloud.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-boot.iso",
-              "dir": "10-stream"
-            },
-            {
-              "mirrorId": "volces",
-              "name": "火山引擎镜像",
-              "region": "cn",
-              "url": "https://mirrors.volces.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-boot.iso",
+              "url": "https://mirrors.huaweicloud.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-boot.iso",
               "dir": "10-stream"
             },
             {
               "mirrorId": "nju",
               "name": "南京大学镜像",
               "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-boot.iso",
+              "url": "https://mirrors.nju.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-boot.iso",
+              "dir": "10-stream"
+            },
+            {
+              "mirrorId": "bfsu",
+              "name": "北外镜像",
+              "region": "cn",
+              "url": "https://mirrors.bfsu.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-boot.iso",
+              "dir": "10-stream"
+            },
+            {
+              "mirrorId": "mit",
+              "name": "MIT（国际）",
+              "region": "global",
+              "url": "https://mirrors.mit.edu/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-boot.iso",
               "dir": "10-stream"
             }
           ]
         },
-        "CentOS-Stream-10-20261207.0-x86_64-dvd1.iso": {
+        "CentOS-Stream-10-20261215.0-x86_64-dvd1.iso": {
           "version": "10",
           "arch": "x86_64",
           "links": [
             {
+              "mirrorId": "tuna",
+              "name": "清华镜像",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-dvd1.iso",
+              "dir": "10-stream"
+            },
+            {
+              "mirrorId": "aliyun",
+              "name": "阿里云镜像",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-dvd1.iso",
+              "dir": "10-stream"
+            },
+            {
               "mirrorId": "tencent",
               "name": "腾讯云镜像",
               "region": "cn",
-              "url": "https://mirrors.cloud.tencent.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-dvd1.iso",
+              "url": "https://mirrors.cloud.tencent.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-dvd1.iso",
               "dir": "10-stream"
             },
             {
               "mirrorId": "huawei",
               "name": "华为云镜像",
               "region": "cn",
-              "url": "https://mirrors.huaweicloud.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-dvd1.iso",
-              "dir": "10-stream"
-            },
-            {
-              "mirrorId": "volces",
-              "name": "火山引擎镜像",
-              "region": "cn",
-              "url": "https://mirrors.volces.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-dvd1.iso",
+              "url": "https://mirrors.huaweicloud.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-dvd1.iso",
               "dir": "10-stream"
             },
             {
               "mirrorId": "nju",
               "name": "南京大学镜像",
               "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-dvd1.iso",
+              "url": "https://mirrors.nju.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-dvd1.iso",
+              "dir": "10-stream"
+            },
+            {
+              "mirrorId": "bfsu",
+              "name": "北外镜像",
+              "region": "cn",
+              "url": "https://mirrors.bfsu.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-dvd1.iso",
+              "dir": "10-stream"
+            },
+            {
+              "mirrorId": "mit",
+              "name": "MIT（国际）",
+              "region": "global",
+              "url": "https://mirrors.mit.edu/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-dvd1.iso",
               "dir": "10-stream"
             }
           ]
@@ -8733,7 +9283,7 @@
             }
           ]
         },
-        "CentOS-Stream-10-20261130.0-x86_64-boot.iso": {
+        "CentOS-Stream-10-20261207.0-x86_64-boot.iso": {
           "version": "10",
           "arch": "x86_64",
           "links": [
@@ -8741,19 +9291,19 @@
               "mirrorId": "volces",
               "name": "火山引擎镜像",
               "region": "cn",
-              "url": "https://mirrors.volces.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-boot.iso",
+              "url": "https://mirrors.volces.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-boot.iso",
               "dir": "10-stream"
             },
             {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
-              "url": "https://mirrors.hit.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-boot.iso",
+              "url": "https://mirrors.hit.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-boot.iso",
               "dir": "10-stream"
             }
           ]
         },
-        "CentOS-Stream-10-20261130.0-x86_64-dvd1.iso": {
+        "CentOS-Stream-10-20261207.0-x86_64-dvd1.iso": {
           "version": "10",
           "arch": "x86_64",
           "links": [
@@ -8761,54 +9311,14 @@
               "mirrorId": "volces",
               "name": "火山引擎镜像",
               "region": "cn",
-              "url": "https://mirrors.volces.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-dvd1.iso",
+              "url": "https://mirrors.volces.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-dvd1.iso",
               "dir": "10-stream"
             },
             {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
-              "url": "https://mirrors.hit.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-dvd1.iso",
-              "dir": "10-stream"
-            }
-          ]
-        },
-        "CentOS-Stream-10-20261215.0-x86_64-boot.iso": {
-          "version": "10",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "aliyun",
-              "name": "阿里云镜像",
-              "region": "cn",
-              "url": "https://mirrors.aliyun.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-boot.iso",
-              "dir": "10-stream"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-boot.iso",
-              "dir": "10-stream"
-            }
-          ]
-        },
-        "CentOS-Stream-10-20261215.0-x86_64-dvd1.iso": {
-          "version": "10",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "aliyun",
-              "name": "阿里云镜像",
-              "region": "cn",
-              "url": "https://mirrors.aliyun.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-dvd1.iso",
-              "dir": "10-stream"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-dvd1.iso",
+              "url": "https://mirrors.hit.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-dvd1.iso",
               "dir": "10-stream"
             }
           ]
@@ -9151,10 +9661,43 @@
             }
           ]
         },
+        "CentOS-Stream-10-20261130.0-x86_64-boot.iso": {
+          "version": "10",
+          "arch": "x86_64",
+          "links": [
+            {
+              "mirrorId": "volces",
+              "name": "火山引擎镜像",
+              "region": "cn",
+              "url": "https://mirrors.volces.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-boot.iso",
+              "dir": "10-stream"
+            }
+          ]
+        },
+        "CentOS-Stream-10-20261130.0-x86_64-dvd1.iso": {
+          "version": "10",
+          "arch": "x86_64",
+          "links": [
+            {
+              "mirrorId": "volces",
+              "name": "火山引擎镜像",
+              "region": "cn",
+              "url": "https://mirrors.volces.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-dvd1.iso",
+              "dir": "10-stream"
+            }
+          ]
+        },
         "CentOS-Stream-9-latest-x86_64-boot.iso": {
           "version": "9",
           "arch": "x86_64",
           "links": [
+            {
+              "mirrorId": "tuna",
+              "name": "清华镜像",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-latest-x86_64-boot.iso",
+              "dir": "9-stream"
+            },
             {
               "mirrorId": "aliyun",
               "name": "阿里云镜像",
@@ -9198,6 +9741,13 @@
               "dir": "9-stream"
             },
             {
+              "mirrorId": "hit",
+              "name": "哈工大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hit.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-latest-x86_64-boot.iso",
+              "dir": "9-stream"
+            },
+            {
               "mirrorId": "iscas",
               "name": "中科院镜像",
               "region": "cn",
@@ -9217,6 +9767,13 @@
           "version": "9",
           "arch": "x86_64",
           "links": [
+            {
+              "mirrorId": "tuna",
+              "name": "清华镜像",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-latest-x86_64-dvd1.iso",
+              "dir": "9-stream"
+            },
             {
               "mirrorId": "aliyun",
               "name": "阿里云镜像",
@@ -9260,6 +9817,13 @@
               "dir": "9-stream"
             },
             {
+              "mirrorId": "hit",
+              "name": "哈工大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hit.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-latest-x86_64-dvd1.iso",
+              "dir": "9-stream"
+            },
+            {
               "mirrorId": "iscas",
               "name": "中科院镜像",
               "region": "cn",
@@ -9271,6 +9835,116 @@
               "name": "MIT（国际）",
               "region": "global",
               "url": "https://mirrors.mit.edu/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-latest-x86_64-dvd1.iso",
+              "dir": "9-stream"
+            }
+          ]
+        },
+        "CentOS-Stream-9-20261215.0-x86_64-boot.iso": {
+          "version": "9",
+          "arch": "x86_64",
+          "links": [
+            {
+              "mirrorId": "tuna",
+              "name": "清华镜像",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261215.0-x86_64-boot.iso",
+              "dir": "9-stream"
+            },
+            {
+              "mirrorId": "aliyun",
+              "name": "阿里云镜像",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261215.0-x86_64-boot.iso",
+              "dir": "9-stream"
+            },
+            {
+              "mirrorId": "tencent",
+              "name": "腾讯云镜像",
+              "region": "cn",
+              "url": "https://mirrors.cloud.tencent.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261215.0-x86_64-boot.iso",
+              "dir": "9-stream"
+            },
+            {
+              "mirrorId": "huawei",
+              "name": "华为云镜像",
+              "region": "cn",
+              "url": "https://mirrors.huaweicloud.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261215.0-x86_64-boot.iso",
+              "dir": "9-stream"
+            },
+            {
+              "mirrorId": "nju",
+              "name": "南京大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.nju.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261215.0-x86_64-boot.iso",
+              "dir": "9-stream"
+            },
+            {
+              "mirrorId": "bfsu",
+              "name": "北外镜像",
+              "region": "cn",
+              "url": "https://mirrors.bfsu.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261215.0-x86_64-boot.iso",
+              "dir": "9-stream"
+            },
+            {
+              "mirrorId": "mit",
+              "name": "MIT（国际）",
+              "region": "global",
+              "url": "https://mirrors.mit.edu/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261215.0-x86_64-boot.iso",
+              "dir": "9-stream"
+            }
+          ]
+        },
+        "CentOS-Stream-9-20261215.0-x86_64-dvd1.iso": {
+          "version": "9",
+          "arch": "x86_64",
+          "links": [
+            {
+              "mirrorId": "tuna",
+              "name": "清华镜像",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261215.0-x86_64-dvd1.iso",
+              "dir": "9-stream"
+            },
+            {
+              "mirrorId": "aliyun",
+              "name": "阿里云镜像",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261215.0-x86_64-dvd1.iso",
+              "dir": "9-stream"
+            },
+            {
+              "mirrorId": "tencent",
+              "name": "腾讯云镜像",
+              "region": "cn",
+              "url": "https://mirrors.cloud.tencent.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261215.0-x86_64-dvd1.iso",
+              "dir": "9-stream"
+            },
+            {
+              "mirrorId": "huawei",
+              "name": "华为云镜像",
+              "region": "cn",
+              "url": "https://mirrors.huaweicloud.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261215.0-x86_64-dvd1.iso",
+              "dir": "9-stream"
+            },
+            {
+              "mirrorId": "nju",
+              "name": "南京大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.nju.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261215.0-x86_64-dvd1.iso",
+              "dir": "9-stream"
+            },
+            {
+              "mirrorId": "bfsu",
+              "name": "北外镜像",
+              "region": "cn",
+              "url": "https://mirrors.bfsu.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261215.0-x86_64-dvd1.iso",
+              "dir": "9-stream"
+            },
+            {
+              "mirrorId": "mit",
+              "name": "MIT（国际）",
+              "region": "global",
+              "url": "https://mirrors.mit.edu/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261215.0-x86_64-dvd1.iso",
               "dir": "9-stream"
             }
           ]
@@ -9287,27 +9961,6 @@
               "dir": "9-stream"
             },
             {
-              "mirrorId": "aliyun",
-              "name": "阿里云镜像",
-              "region": "cn",
-              "url": "https://mirrors.aliyun.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-boot.iso",
-              "dir": "9-stream"
-            },
-            {
-              "mirrorId": "tencent",
-              "name": "腾讯云镜像",
-              "region": "cn",
-              "url": "https://mirrors.cloud.tencent.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-boot.iso",
-              "dir": "9-stream"
-            },
-            {
-              "mirrorId": "huawei",
-              "name": "华为云镜像",
-              "region": "cn",
-              "url": "https://mirrors.huaweicloud.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-boot.iso",
-              "dir": "9-stream"
-            },
-            {
               "mirrorId": "volces",
               "name": "火山引擎镜像",
               "region": "cn",
@@ -9315,10 +9968,10 @@
               "dir": "9-stream"
             },
             {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
+              "mirrorId": "hit",
+              "name": "哈工大镜像",
               "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-boot.iso",
+              "url": "https://mirrors.hit.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-boot.iso",
               "dir": "9-stream"
             }
           ]
@@ -9335,27 +9988,6 @@
               "dir": "9-stream"
             },
             {
-              "mirrorId": "aliyun",
-              "name": "阿里云镜像",
-              "region": "cn",
-              "url": "https://mirrors.aliyun.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-dvd1.iso",
-              "dir": "9-stream"
-            },
-            {
-              "mirrorId": "tencent",
-              "name": "腾讯云镜像",
-              "region": "cn",
-              "url": "https://mirrors.cloud.tencent.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-dvd1.iso",
-              "dir": "9-stream"
-            },
-            {
-              "mirrorId": "huawei",
-              "name": "华为云镜像",
-              "region": "cn",
-              "url": "https://mirrors.huaweicloud.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-dvd1.iso",
-              "dir": "9-stream"
-            },
-            {
               "mirrorId": "volces",
               "name": "火山引擎镜像",
               "region": "cn",
@@ -9363,10 +9995,10 @@
               "dir": "9-stream"
             },
             {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
+              "mirrorId": "hit",
+              "name": "哈工大镜像",
               "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-dvd1.iso",
+              "url": "https://mirrors.hit.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-dvd1.iso",
               "dir": "9-stream"
             }
           ]
@@ -9407,46 +10039,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261013.0-x86_64-dvd1.iso",
-              "dir": "9-stream"
-            }
-          ]
-        },
-        "CentOS-Stream-9-20261130.0-x86_64-boot.iso": {
-          "version": "9",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "volces",
-              "name": "火山引擎镜像",
-              "region": "cn",
-              "url": "https://mirrors.volces.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-boot.iso",
-              "dir": "9-stream"
-            },
-            {
-              "mirrorId": "hit",
-              "name": "哈工大镜像",
-              "region": "cn",
-              "url": "https://mirrors.hit.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-boot.iso",
-              "dir": "9-stream"
-            }
-          ]
-        },
-        "CentOS-Stream-9-20261130.0-x86_64-dvd1.iso": {
-          "version": "9",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "volces",
-              "name": "火山引擎镜像",
-              "region": "cn",
-              "url": "https://mirrors.volces.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-dvd1.iso",
-              "dir": "9-stream"
-            },
-            {
-              "mirrorId": "hit",
-              "name": "哈工大镜像",
-              "region": "cn",
-              "url": "https://mirrors.hit.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-dvd1.iso",
               "dir": "9-stream"
             }
           ]
@@ -9789,28 +10381,28 @@
             }
           ]
         },
-        "CentOS-Stream-9-20261215.0-x86_64-boot.iso": {
+        "CentOS-Stream-9-20261130.0-x86_64-boot.iso": {
           "version": "9",
           "arch": "x86_64",
           "links": [
             {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261215.0-x86_64-boot.iso",
+              "mirrorId": "volces",
+              "name": "火山引擎镜像",
+              "region": "cn",
+              "url": "https://mirrors.volces.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-boot.iso",
               "dir": "9-stream"
             }
           ]
         },
-        "CentOS-Stream-9-20261215.0-x86_64-dvd1.iso": {
+        "CentOS-Stream-9-20261130.0-x86_64-dvd1.iso": {
           "version": "9",
           "arch": "x86_64",
           "links": [
             {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261215.0-x86_64-dvd1.iso",
+              "mirrorId": "volces",
+              "name": "火山引擎镜像",
+              "region": "cn",
+              "url": "https://mirrors.volces.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-dvd1.iso",
               "dir": "9-stream"
             }
           ]
@@ -9958,6 +10550,13 @@
               "dir": "45"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/fedora/releases/45/COSMIC-Atomic/x86_64/iso/Fedora-CosmicAtomic-Installer-45-1.4.x86_64.iso",
+              "dir": "45"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -9983,13 +10582,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/fedora/releases/45/COSMIC-Atomic/x86_64/iso/Fedora-CosmicAtomic-Installer-45-1.4.x86_64.iso",
-              "dir": "45"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/45/COSMIC-Atomic/x86_64/iso/Fedora-CosmicAtomic-Installer-45-1.4.x86_64.iso",
               "dir": "45"
             },
             {
@@ -10069,6 +10661,13 @@
               "dir": "45"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/fedora/releases/45/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-45-1.4.x86_64.iso",
+              "dir": "45"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -10094,13 +10693,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/fedora/releases/45/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-45-1.4.x86_64.iso",
-              "dir": "45"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/45/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-45-1.4.x86_64.iso",
               "dir": "45"
             },
             {
@@ -10180,6 +10772,13 @@
               "dir": "45"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/fedora/releases/45/Kinoite/x86_64/iso/Fedora-Kinoite-Installer-45-1.4.x86_64.iso",
+              "dir": "45"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -10205,13 +10804,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/fedora/releases/45/Kinoite/x86_64/iso/Fedora-Kinoite-Installer-45-1.4.x86_64.iso",
-              "dir": "45"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/45/Kinoite/x86_64/iso/Fedora-Kinoite-Installer-45-1.4.x86_64.iso",
               "dir": "45"
             },
             {
@@ -10291,6 +10883,13 @@
               "dir": "45"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/fedora/releases/45/Silverblue/x86_64/iso/Fedora-Silverblue-Installer-45-1.4.x86_64.iso",
+              "dir": "45"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -10316,13 +10915,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/fedora/releases/45/Silverblue/x86_64/iso/Fedora-Silverblue-Installer-45-1.4.x86_64.iso",
-              "dir": "45"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/45/Silverblue/x86_64/iso/Fedora-Silverblue-Installer-45-1.4.x86_64.iso",
               "dir": "45"
             },
             {
@@ -10402,6 +10994,13 @@
               "dir": "45"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/fedora/releases/45/Workstation/aarch64/iso/Fedora-Workstation-Live-45-1.4.aarch64.iso",
+              "dir": "45"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -10427,13 +11026,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/fedora/releases/45/Workstation/aarch64/iso/Fedora-Workstation-Live-45-1.4.aarch64.iso",
-              "dir": "45"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/45/Workstation/aarch64/iso/Fedora-Workstation-Live-45-1.4.aarch64.iso",
               "dir": "45"
             },
             {
@@ -10513,6 +11105,13 @@
               "dir": "45"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/fedora/releases/45/Workstation/x86_64/iso/Fedora-Workstation-Live-45-1.4.x86_64.iso",
+              "dir": "45"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -10538,13 +11137,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/fedora/releases/45/Workstation/x86_64/iso/Fedora-Workstation-Live-45-1.4.x86_64.iso",
-              "dir": "45"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/45/Workstation/x86_64/iso/Fedora-Workstation-Live-45-1.4.x86_64.iso",
               "dir": "45"
             },
             {
@@ -10624,6 +11216,13 @@
               "dir": "44"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/fedora/releases/44/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-44-1.7.iso",
+              "dir": "44"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -10656,13 +11255,6 @@
               "name": "搜狐镜像",
               "region": "cn",
               "url": "https://mirrors.sohu.com/fedora/releases/44/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-44-1.7.iso",
-              "dir": "44"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/44/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-44-1.7.iso",
               "dir": "44"
             },
             {
@@ -10742,6 +11334,13 @@
               "dir": "44"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/fedora/releases/44/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-44-1.7.x86_64.iso",
+              "dir": "44"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -10774,13 +11373,6 @@
               "name": "搜狐镜像",
               "region": "cn",
               "url": "https://mirrors.sohu.com/fedora/releases/44/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-44-1.7.x86_64.iso",
-              "dir": "44"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/44/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-44-1.7.x86_64.iso",
               "dir": "44"
             },
             {
@@ -10860,6 +11452,13 @@
               "dir": "44"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/fedora/releases/44/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-44-1.7.iso",
+              "dir": "44"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -10892,13 +11491,6 @@
               "name": "搜狐镜像",
               "region": "cn",
               "url": "https://mirrors.sohu.com/fedora/releases/44/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-44-1.7.iso",
-              "dir": "44"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/44/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-44-1.7.iso",
               "dir": "44"
             },
             {
@@ -10978,6 +11570,13 @@
               "dir": "44"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/fedora/releases/44/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-44-1.7.iso",
+              "dir": "44"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -11010,13 +11609,6 @@
               "name": "搜狐镜像",
               "region": "cn",
               "url": "https://mirrors.sohu.com/fedora/releases/44/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-44-1.7.iso",
-              "dir": "44"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/44/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-44-1.7.iso",
               "dir": "44"
             },
             {
@@ -11096,6 +11688,13 @@
               "dir": "44"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/fedora/releases/44/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-44-1.7.iso",
+              "dir": "44"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -11128,13 +11727,6 @@
               "name": "搜狐镜像",
               "region": "cn",
               "url": "https://mirrors.sohu.com/fedora/releases/44/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-44-1.7.iso",
-              "dir": "44"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/44/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-44-1.7.iso",
               "dir": "44"
             },
             {
@@ -11214,6 +11806,13 @@
               "dir": "44"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/fedora/releases/44/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-44-1.7.iso",
+              "dir": "44"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -11246,13 +11845,6 @@
               "name": "搜狐镜像",
               "region": "cn",
               "url": "https://mirrors.sohu.com/fedora/releases/44/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-44-1.7.iso",
-              "dir": "44"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/44/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-44-1.7.iso",
               "dir": "44"
             },
             {
@@ -11332,6 +11924,13 @@
               "dir": "44"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/fedora/releases/44/Workstation/aarch64/iso/Fedora-Workstation-Live-44-1.7.aarch64.iso",
+              "dir": "44"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -11364,13 +11963,6 @@
               "name": "搜狐镜像",
               "region": "cn",
               "url": "https://mirrors.sohu.com/fedora/releases/44/Workstation/aarch64/iso/Fedora-Workstation-Live-44-1.7.aarch64.iso",
-              "dir": "44"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/44/Workstation/aarch64/iso/Fedora-Workstation-Live-44-1.7.aarch64.iso",
               "dir": "44"
             },
             {
@@ -11450,6 +12042,13 @@
               "dir": "44"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/fedora/releases/44/Workstation/x86_64/iso/Fedora-Workstation-Live-44-1.7.x86_64.iso",
+              "dir": "44"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -11482,13 +12081,6 @@
               "name": "搜狐镜像",
               "region": "cn",
               "url": "https://mirrors.sohu.com/fedora/releases/44/Workstation/x86_64/iso/Fedora-Workstation-Live-44-1.7.x86_64.iso",
-              "dir": "44"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/44/Workstation/x86_64/iso/Fedora-Workstation-Live-44-1.7.x86_64.iso",
               "dir": "44"
             },
             {
@@ -11754,6 +12346,19 @@
               "name": "华为云镜像",
               "region": "cn",
               "url": "https://mirrors.huaweicloud.com/openeuler/openEuler-preview/sw_arch/openEuler-22.03-LTS/ISO/openEuler-Server-OS-isoe-sw_64-20220811.iso",
+              "dir": "openEuler-preview"
+            }
+          ]
+        },
+        "openEuler-22-03-LTS-ppc64le-dvd-alpha.iso": {
+          "version": "preview",
+          "arch": null,
+          "links": [
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/openeuler/openEuler-preview/power/ISO/openEuler-22-03-LTS-ppc64le-dvd-alpha.iso",
               "dir": "openEuler-preview"
             }
           ]
@@ -15503,13 +16108,6 @@
               "dir": "latest"
             },
             {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso",
-              "dir": "latest"
-            },
-            {
               "mirrorId": "lzu",
               "name": "兰州大学镜像",
               "region": "cn",
@@ -15562,13 +16160,6 @@
               "name": "火山引擎镜像",
               "region": "cn",
               "url": "https://mirrors.volces.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Current.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Current.iso",
               "dir": "latest"
             },
             {
@@ -15627,13 +16218,6 @@
               "dir": "latest"
             },
             {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso",
-              "dir": "latest"
-            },
-            {
               "mirrorId": "lzu",
               "name": "兰州大学镜像",
               "region": "cn",
@@ -15686,13 +16270,6 @@
               "name": "火山引擎镜像",
               "region": "cn",
               "url": "https://mirrors.volces.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso",
               "dir": "latest"
             },
             {
@@ -15751,13 +16328,6 @@
               "dir": "latest"
             },
             {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso",
-              "dir": "latest"
-            },
-            {
               "mirrorId": "lzu",
               "name": "兰州大学镜像",
               "region": "cn",
@@ -15810,13 +16380,6 @@
               "name": "火山引擎镜像",
               "region": "cn",
               "url": "https://mirrors.volces.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso",
               "dir": "latest"
             },
             {
@@ -15875,13 +16438,6 @@
               "dir": "latest"
             },
             {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso",
-              "dir": "latest"
-            },
-            {
               "mirrorId": "lzu",
               "name": "兰州大学镜像",
               "region": "cn",
@@ -15927,13 +16483,6 @@
               "name": "华为云镜像",
               "region": "cn",
               "url": "https://mirrors.huaweicloud.com/opensuse/tumbleweed/iso/TW-offline-installer-x86_64.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/TW-offline-installer-x86_64.iso",
               "dir": "latest"
             },
             {
@@ -15985,13 +16534,6 @@
               "dir": "latest"
             },
             {
-              "mirrorId": "sjtu",
-              "name": "上海交大镜像",
-              "region": "cn",
-              "url": "https://ftp.sjtu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261210-Media.iso",
-              "dir": "latest"
-            },
-            {
               "mirrorId": "lzu",
               "name": "兰州大学镜像",
               "region": "cn",
@@ -16033,13 +16575,6 @@
               "dir": "latest"
             },
             {
-              "mirrorId": "sjtu",
-              "name": "上海交大镜像",
-              "region": "cn",
-              "url": "https://ftp.sjtu.edu.cn/opensuse/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261210.install.iso",
-              "dir": "latest"
-            },
-            {
               "mirrorId": "lzu",
               "name": "兰州大学镜像",
               "region": "cn",
@@ -16071,13 +16606,6 @@
               "name": "清华镜像",
               "region": "cn",
               "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261210-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sjtu",
-              "name": "上海交大镜像",
-              "region": "cn",
-              "url": "https://ftp.sjtu.edu.cn/opensuse/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261210-Media.iso",
               "dir": "latest"
             },
             {
@@ -16115,13 +16643,6 @@
               "dir": "latest"
             },
             {
-              "mirrorId": "sjtu",
-              "name": "上海交大镜像",
-              "region": "cn",
-              "url": "https://ftp.sjtu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261210-Media.iso",
-              "dir": "latest"
-            },
-            {
               "mirrorId": "lzu",
               "name": "兰州大学镜像",
               "region": "cn",
@@ -16153,13 +16674,6 @@
               "name": "清华镜像",
               "region": "cn",
               "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261210-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sjtu",
-              "name": "上海交大镜像",
-              "region": "cn",
-              "url": "https://ftp.sjtu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261210-Media.iso",
               "dir": "latest"
             },
             {
@@ -16197,13 +16711,6 @@
               "dir": "latest"
             },
             {
-              "mirrorId": "sjtu",
-              "name": "上海交大镜像",
-              "region": "cn",
-              "url": "https://ftp.sjtu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261210-Media.iso",
-              "dir": "latest"
-            },
-            {
               "mirrorId": "lzu",
               "name": "兰州大学镜像",
               "region": "cn",
@@ -16235,13 +16742,6 @@
               "name": "清华镜像",
               "region": "cn",
               "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261210-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sjtu",
-              "name": "上海交大镜像",
-              "region": "cn",
-              "url": "https://ftp.sjtu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261210-Media.iso",
               "dir": "latest"
             },
             {
@@ -16279,13 +16779,6 @@
               "dir": "latest"
             },
             {
-              "mirrorId": "sjtu",
-              "name": "上海交大镜像",
-              "region": "cn",
-              "url": "https://ftp.sjtu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261210-Media.iso",
-              "dir": "latest"
-            },
-            {
               "mirrorId": "lzu",
               "name": "兰州大学镜像",
               "region": "cn",
@@ -16308,392 +16801,162 @@
             }
           ]
         },
-        "openSUSE-MicroOS-DVD-x86_64-Snapshot20261214-Media.iso": {
+        "openSUSE-MicroOS-DVD-x86_64-Snapshot20261215-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
           "links": [
             {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261214-Media.iso",
-              "dir": "latest"
-            },
-            {
               "mirrorId": "bfsu",
               "name": "北外镜像",
               "region": "cn",
-              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261214-Media.iso",
+              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261215-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "opensuse-official",
               "name": "官方源",
               "region": "global",
-              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261214-Media.iso",
+              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261215-Media.iso",
               "dir": "latest"
             }
           ]
         },
-        "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261214-Media.iso": {
+        "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261215-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
           "links": [
             {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261214-Media.iso",
-              "dir": "latest"
-            },
-            {
               "mirrorId": "bfsu",
               "name": "北外镜像",
               "region": "cn",
-              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261214-Media.iso",
+              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261215-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "opensuse-official",
               "name": "官方源",
               "region": "global",
-              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261214-Media.iso",
+              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261215-Media.iso",
               "dir": "latest"
             }
           ]
         },
-        "openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261214-Media.iso": {
+        "openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261215-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
           "links": [
             {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261214-Media.iso",
-              "dir": "latest"
-            },
-            {
               "mirrorId": "bfsu",
               "name": "北外镜像",
               "region": "cn",
-              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261214-Media.iso",
+              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261215-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "opensuse-official",
               "name": "官方源",
               "region": "global",
-              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261214-Media.iso",
+              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261215-Media.iso",
               "dir": "latest"
             }
           ]
         },
-        "openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261214-Media.iso": {
+        "openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261215-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
           "links": [
             {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261214-Media.iso",
-              "dir": "latest"
-            },
-            {
               "mirrorId": "bfsu",
               "name": "北外镜像",
               "region": "cn",
-              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261214-Media.iso",
+              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261215-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "opensuse-official",
               "name": "官方源",
               "region": "global",
-              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261214-Media.iso",
+              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261215-Media.iso",
               "dir": "latest"
             }
           ]
         },
-        "openSUSE-Tumbleweed-NET-x86_64-Snapshot20261214-Media.iso": {
+        "openSUSE-Tumbleweed-NET-x86_64-Snapshot20261215-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
           "links": [
             {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261214-Media.iso",
-              "dir": "latest"
-            },
-            {
               "mirrorId": "bfsu",
               "name": "北外镜像",
               "region": "cn",
-              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261214-Media.iso",
+              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261215-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "opensuse-official",
               "name": "官方源",
               "region": "global",
-              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261214-Media.iso",
+              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261215-Media.iso",
               "dir": "latest"
             }
           ]
         },
-        "openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261214-Media.iso": {
+        "openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261215-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
           "links": [
             {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261214-Media.iso",
-              "dir": "latest"
-            },
-            {
               "mirrorId": "bfsu",
               "name": "北外镜像",
               "region": "cn",
-              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261214-Media.iso",
+              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261215-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "opensuse-official",
               "name": "官方源",
               "region": "global",
-              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261214-Media.iso",
+              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261215-Media.iso",
               "dir": "latest"
             }
           ]
         },
-        "openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261130-Media.iso": {
+        "openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261215-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
           "links": [
-            {
-              "mirrorId": "huawei",
-              "name": "华为云镜像",
-              "region": "cn",
-              "url": "https://mirrors.huaweicloud.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261130-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "lzu",
-              "name": "兰州大学镜像",
-              "region": "cn",
-              "url": "https://mirror.lzu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261130-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261130-Media.iso",
-              "dir": "latest"
-            }
-          ]
-        },
-        "openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261214-Media.iso": {
-          "version": "latest",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261214-Media.iso",
-              "dir": "latest"
-            },
             {
               "mirrorId": "bfsu",
               "name": "北外镜像",
               "region": "cn",
-              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261214-Media.iso",
+              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261215-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "opensuse-official",
               "name": "官方源",
               "region": "global",
-              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261214-Media.iso",
+              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261215-Media.iso",
               "dir": "latest"
             }
           ]
         },
-        "TW-offline-installer-x86_64-Snapshot20261130.install.iso": {
+        "TW-offline-installer-x86_64-Snapshot20261215.install.iso": {
           "version": "latest",
           "arch": "x86_64",
           "links": [
-            {
-              "mirrorId": "huawei",
-              "name": "华为云镜像",
-              "region": "cn",
-              "url": "https://mirrors.huaweicloud.com/opensuse/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261130.install.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "lzu",
-              "name": "兰州大学镜像",
-              "region": "cn",
-              "url": "https://mirror.lzu.edu.cn/opensuse/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261130.install.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261130.install.iso",
-              "dir": "latest"
-            }
-          ]
-        },
-        "TW-offline-installer-x86_64-Snapshot20261214.install.iso": {
-          "version": "latest",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261214.install.iso",
-              "dir": "latest"
-            },
             {
               "mirrorId": "bfsu",
               "name": "北外镜像",
               "region": "cn",
-              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261214.install.iso",
+              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261215.install.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "opensuse-official",
               "name": "官方源",
               "region": "global",
-              "url": "https://download.opensuse.org/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261214.install.iso",
-              "dir": "latest"
-            }
-          ]
-        },
-        "openSUSE-MicroOS-DVD-x86_64-Snapshot20261130-Media.iso": {
-          "version": "latest",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "lzu",
-              "name": "兰州大学镜像",
-              "region": "cn",
-              "url": "https://mirror.lzu.edu.cn/opensuse/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261130-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261130-Media.iso",
-              "dir": "latest"
-            }
-          ]
-        },
-        "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261130-Media.iso": {
-          "version": "latest",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "lzu",
-              "name": "兰州大学镜像",
-              "region": "cn",
-              "url": "https://mirror.lzu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261130-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261130-Media.iso",
-              "dir": "latest"
-            }
-          ]
-        },
-        "openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261130-Media.iso": {
-          "version": "latest",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "lzu",
-              "name": "兰州大学镜像",
-              "region": "cn",
-              "url": "https://mirror.lzu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261130-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261130-Media.iso",
-              "dir": "latest"
-            }
-          ]
-        },
-        "openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261130-Media.iso": {
-          "version": "latest",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "lzu",
-              "name": "兰州大学镜像",
-              "region": "cn",
-              "url": "https://mirror.lzu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261130-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261130-Media.iso",
-              "dir": "latest"
-            }
-          ]
-        },
-        "openSUSE-Tumbleweed-NET-x86_64-Snapshot20261130-Media.iso": {
-          "version": "latest",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "lzu",
-              "name": "兰州大学镜像",
-              "region": "cn",
-              "url": "https://mirror.lzu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261130-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261130-Media.iso",
-              "dir": "latest"
-            }
-          ]
-        },
-        "openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261130-Media.iso": {
-          "version": "latest",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "lzu",
-              "name": "兰州大学镜像",
-              "region": "cn",
-              "url": "https://mirror.lzu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261130-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261130-Media.iso",
+              "url": "https://download.opensuse.org/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261215.install.iso",
               "dir": "latest"
             }
           ]
@@ -16737,6 +17000,19 @@
             }
           ]
         },
+        "openSUSE-MicroOS-DVD-x86_64-Snapshot20261214-Media.iso": {
+          "version": "latest",
+          "arch": "x86_64",
+          "links": [
+            {
+              "mirrorId": "nju",
+              "name": "南京大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261214-Media.iso",
+              "dir": "latest"
+            }
+          ]
+        },
         "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20250216-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
@@ -16772,6 +17048,19 @@
               "name": "火山引擎镜像",
               "region": "cn",
               "url": "https://mirrors.volces.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20251001-Media.iso",
+              "dir": "latest"
+            }
+          ]
+        },
+        "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261214-Media.iso": {
+          "version": "latest",
+          "arch": "x86_64",
+          "links": [
+            {
+              "mirrorId": "nju",
+              "name": "南京大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261214-Media.iso",
               "dir": "latest"
             }
           ]
@@ -16815,6 +17104,19 @@
             }
           ]
         },
+        "openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261214-Media.iso": {
+          "version": "latest",
+          "arch": "x86_64",
+          "links": [
+            {
+              "mirrorId": "nju",
+              "name": "南京大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261214-Media.iso",
+              "dir": "latest"
+            }
+          ]
+        },
         "openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20250216-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
@@ -16850,6 +17152,19 @@
               "name": "火山引擎镜像",
               "region": "cn",
               "url": "https://mirrors.volces.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20251001-Media.iso",
+              "dir": "latest"
+            }
+          ]
+        },
+        "openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261214-Media.iso": {
+          "version": "latest",
+          "arch": "x86_64",
+          "links": [
+            {
+              "mirrorId": "nju",
+              "name": "南京大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261214-Media.iso",
               "dir": "latest"
             }
           ]
@@ -16893,6 +17208,19 @@
             }
           ]
         },
+        "openSUSE-Tumbleweed-NET-x86_64-Snapshot20261214-Media.iso": {
+          "version": "latest",
+          "arch": "x86_64",
+          "links": [
+            {
+              "mirrorId": "nju",
+              "name": "南京大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261214-Media.iso",
+              "dir": "latest"
+            }
+          ]
+        },
         "openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20250216-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
@@ -16928,6 +17256,19 @@
               "name": "火山引擎镜像",
               "region": "cn",
               "url": "https://mirrors.volces.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20251001-Media.iso",
+              "dir": "latest"
+            }
+          ]
+        },
+        "openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261214-Media.iso": {
+          "version": "latest",
+          "arch": "x86_64",
+          "links": [
+            {
+              "mirrorId": "nju",
+              "name": "南京大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261214-Media.iso",
               "dir": "latest"
             }
           ]
@@ -17049,6 +17390,19 @@
             }
           ]
         },
+        "openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261130-Media.iso": {
+          "version": "latest",
+          "arch": "x86_64",
+          "links": [
+            {
+              "mirrorId": "huawei",
+              "name": "华为云镜像",
+              "region": "cn",
+              "url": "https://mirrors.huaweicloud.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261130-Media.iso",
+              "dir": "latest"
+            }
+          ]
+        },
         "openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261201-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
@@ -17123,6 +17477,19 @@
               "name": "华为云镜像",
               "region": "cn",
               "url": "https://mirrors.huaweicloud.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261212-Media.iso",
+              "dir": "latest"
+            }
+          ]
+        },
+        "openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261214-Media.iso": {
+          "version": "latest",
+          "arch": "x86_64",
+          "links": [
+            {
+              "mirrorId": "nju",
+              "name": "南京大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261214-Media.iso",
               "dir": "latest"
             }
           ]
@@ -17348,6 +17715,19 @@
             }
           ]
         },
+        "TW-offline-installer-x86_64-Snapshot20261130.install.iso": {
+          "version": "latest",
+          "arch": "x86_64",
+          "links": [
+            {
+              "mirrorId": "huawei",
+              "name": "华为云镜像",
+              "region": "cn",
+              "url": "https://mirrors.huaweicloud.com/opensuse/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261130.install.iso",
+              "dir": "latest"
+            }
+          ]
+        },
         "TW-offline-installer-x86_64-Snapshot20261201.install.iso": {
           "version": "latest",
           "arch": "x86_64",
@@ -17425,6 +17805,19 @@
               "dir": "latest"
             }
           ]
+        },
+        "TW-offline-installer-x86_64-Snapshot20261214.install.iso": {
+          "version": "latest",
+          "arch": "x86_64",
+          "links": [
+            {
+              "mirrorId": "nju",
+              "name": "南京大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261214.install.iso",
+              "dir": "latest"
+            }
+          ]
         }
       }
     },
@@ -17495,6 +17888,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0_rc1-x86_64.iso",
+              "dir": "v3.25"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0_rc1-x86_64.iso",
               "dir": "v3.25"
             },
             {
@@ -17588,6 +17988,13 @@
               "dir": "v3.25"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0_rc2-x86_64.iso",
+              "dir": "v3.25"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -17675,6 +18082,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0-x86_64.iso",
+              "dir": "v3.25"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0-x86_64.iso",
               "dir": "v3.25"
             },
             {
@@ -17768,6 +18182,13 @@
               "dir": "v3.25"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.25/releases/x86_64/alpine-extended-3.25.1-x86_64.iso",
+              "dir": "v3.25"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -17855,6 +18276,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0_rc1-x86_64.iso",
+              "dir": "v3.25"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0_rc1-x86_64.iso",
               "dir": "v3.25"
             },
             {
@@ -17948,6 +18376,13 @@
               "dir": "v3.25"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0_rc2-x86_64.iso",
+              "dir": "v3.25"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -18035,6 +18470,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0-x86_64.iso",
+              "dir": "v3.25"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0-x86_64.iso",
               "dir": "v3.25"
             },
             {
@@ -18128,6 +18570,13 @@
               "dir": "v3.25"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.25/releases/x86_64/alpine-standard-3.25.1-x86_64.iso",
+              "dir": "v3.25"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -18215,6 +18664,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0_rc1-x86_64.iso",
+              "dir": "v3.25"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0_rc1-x86_64.iso",
               "dir": "v3.25"
             },
             {
@@ -18308,6 +18764,13 @@
               "dir": "v3.25"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0_rc2-x86_64.iso",
+              "dir": "v3.25"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -18395,6 +18858,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0-x86_64.iso",
+              "dir": "v3.25"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0-x86_64.iso",
               "dir": "v3.25"
             },
             {
@@ -18488,6 +18958,13 @@
               "dir": "v3.25"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.25/releases/x86_64/alpine-virt-3.25.1-x86_64.iso",
+              "dir": "v3.25"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -18575,6 +19052,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/alpine/v3.25/releases/x86_64/alpine-xen-3.25.0_rc1-x86_64.iso",
+              "dir": "v3.25"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.25/releases/x86_64/alpine-xen-3.25.0_rc1-x86_64.iso",
               "dir": "v3.25"
             },
             {
@@ -18668,6 +19152,13 @@
               "dir": "v3.25"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.25/releases/x86_64/alpine-xen-3.25.0_rc2-x86_64.iso",
+              "dir": "v3.25"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -18755,6 +19246,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/alpine/v3.25/releases/x86_64/alpine-xen-3.25.0-x86_64.iso",
+              "dir": "v3.25"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.25/releases/x86_64/alpine-xen-3.25.0-x86_64.iso",
               "dir": "v3.25"
             },
             {
@@ -18848,6 +19346,13 @@
               "dir": "v3.25"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.25/releases/x86_64/alpine-xen-3.25.1-x86_64.iso",
+              "dir": "v3.25"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -18935,6 +19440,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/alpine/v3.24/releases/x86_64/alpine-extended-3.24.0_rc1-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-extended-3.24.0_rc1-x86_64.iso",
               "dir": "v3.24"
             },
             {
@@ -19028,6 +19540,13 @@
               "dir": "v3.24"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-extended-3.24.0_rc2-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -19115,6 +19634,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/alpine/v3.24/releases/x86_64/alpine-extended-3.24.0-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-extended-3.24.0-x86_64.iso",
               "dir": "v3.24"
             },
             {
@@ -19208,6 +19734,13 @@
               "dir": "v3.24"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-extended-3.24.1-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -19295,6 +19828,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/alpine/v3.24/releases/x86_64/alpine-extended-3.24.2-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-extended-3.24.2-x86_64.iso",
               "dir": "v3.24"
             },
             {
@@ -19388,6 +19928,13 @@
               "dir": "v3.24"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-extended-3.24.3-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -19475,6 +20022,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/alpine/v3.24/releases/x86_64/alpine-extended-3.24.4-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-extended-3.24.4-x86_64.iso",
               "dir": "v3.24"
             },
             {
@@ -19568,6 +20122,13 @@
               "dir": "v3.24"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-standard-3.24.0_rc1-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -19655,6 +20216,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/alpine/v3.24/releases/x86_64/alpine-standard-3.24.0_rc2-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-standard-3.24.0_rc2-x86_64.iso",
               "dir": "v3.24"
             },
             {
@@ -19748,6 +20316,13 @@
               "dir": "v3.24"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-standard-3.24.0-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -19835,6 +20410,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/alpine/v3.24/releases/x86_64/alpine-standard-3.24.1-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-standard-3.24.1-x86_64.iso",
               "dir": "v3.24"
             },
             {
@@ -19928,6 +20510,13 @@
               "dir": "v3.24"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-standard-3.24.2-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -20015,6 +20604,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/alpine/v3.24/releases/x86_64/alpine-standard-3.24.3-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-standard-3.24.3-x86_64.iso",
               "dir": "v3.24"
             },
             {
@@ -20108,6 +20704,13 @@
               "dir": "v3.24"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-standard-3.24.4-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -20195,6 +20798,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/alpine/v3.24/releases/x86_64/alpine-virt-3.24.0_rc1-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-virt-3.24.0_rc1-x86_64.iso",
               "dir": "v3.24"
             },
             {
@@ -20288,6 +20898,13 @@
               "dir": "v3.24"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-virt-3.24.0_rc2-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -20375,6 +20992,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/alpine/v3.24/releases/x86_64/alpine-virt-3.24.0-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-virt-3.24.0-x86_64.iso",
               "dir": "v3.24"
             },
             {
@@ -20468,6 +21092,13 @@
               "dir": "v3.24"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-virt-3.24.1-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -20555,6 +21186,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/alpine/v3.24/releases/x86_64/alpine-virt-3.24.2-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-virt-3.24.2-x86_64.iso",
               "dir": "v3.24"
             },
             {
@@ -20648,6 +21286,13 @@
               "dir": "v3.24"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-virt-3.24.3-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -20735,6 +21380,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/alpine/v3.24/releases/x86_64/alpine-virt-3.24.4-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-virt-3.24.4-x86_64.iso",
               "dir": "v3.24"
             },
             {
@@ -20828,6 +21480,13 @@
               "dir": "v3.24"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-xen-3.24.0_rc1-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -20915,6 +21574,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/alpine/v3.24/releases/x86_64/alpine-xen-3.24.0_rc2-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-xen-3.24.0_rc2-x86_64.iso",
               "dir": "v3.24"
             },
             {
@@ -21008,6 +21674,13 @@
               "dir": "v3.24"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-xen-3.24.0-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -21095,6 +21768,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/alpine/v3.24/releases/x86_64/alpine-xen-3.24.1-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-xen-3.24.1-x86_64.iso",
               "dir": "v3.24"
             },
             {
@@ -21188,6 +21868,13 @@
               "dir": "v3.24"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-xen-3.24.2-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -21278,6 +21965,13 @@
               "dir": "v3.24"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-xen-3.24.3-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -21365,6 +22059,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/alpine/v3.24/releases/x86_64/alpine-xen-3.24.4-x86_64.iso",
+              "dir": "v3.24"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/alpine/v3.24/releases/x86_64/alpine-xen-3.24.4-x86_64.iso",
               "dir": "v3.24"
             },
             {
@@ -21466,6 +22167,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/archlinux/iso/latest/archlinux-2026.12.01-x86_64.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/archlinux/iso/latest/archlinux-2026.12.01-x86_64.iso",
               "dir": "latest"
             },
             {
@@ -21601,6 +22309,13 @@
               "dir": "latest"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/archlinux/iso/latest/archlinux-x86_64.iso",
+              "dir": "latest"
+            },
+            {
               "mirrorId": "hit",
               "name": "哈工大镜像",
               "region": "cn",
@@ -21720,6 +22435,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/gentoo/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261206T170153Z.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/gentoo/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261206T170153Z.iso",
               "dir": "latest"
             },
             {
@@ -26060,6 +26782,13 @@
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/mxlinux-isos/MX/Final/Xfce/MX-25.3_Xfce_ahs_x64.iso",
               "dir": "Xfce"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/mxlinux-isos/MX/Final/Xfce/MX-25.3_Xfce_ahs_x64.iso",
+              "dir": "Xfce"
             }
           ]
         },
@@ -26086,6 +26815,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/mxlinux-isos/MX/Final/Xfce/MX-25.3_Xfce_x64.iso",
+              "dir": "Xfce"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/mxlinux-isos/MX/Final/Xfce/MX-25.3_Xfce_x64.iso",
               "dir": "Xfce"
             }
           ]
@@ -26114,6 +26850,13 @@
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/mxlinux-isos/MX/Final/KDE/MX-25.3_KDE_x64.iso",
               "dir": "KDE"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/mxlinux-isos/MX/Final/KDE/MX-25.3_KDE_x64.iso",
+              "dir": "KDE"
             }
           ]
         },
@@ -26140,6 +26883,13 @@
               "name": "北外镜像",
               "region": "cn",
               "url": "https://mirrors.bfsu.edu.cn/mxlinux-isos/MX/Final/Fluxbox/MX-25.3_fluxbox_x64.iso",
+              "dir": "Fluxbox"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/mxlinux-isos/MX/Final/Fluxbox/MX-25.3_fluxbox_x64.iso",
               "dir": "Fluxbox"
             }
           ]
@@ -26185,6 +26935,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/rocky/10.3/isos/x86_64/Rocky-10-latest-x86_64-boot.iso",
+              "dir": "10.3"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/rocky/10.3/isos/x86_64/Rocky-10-latest-x86_64-boot.iso",
               "dir": "10.3"
             },
             {
@@ -26257,6 +27014,13 @@
               "dir": "10.3"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/rocky/10.3/isos/x86_64/Rocky-10-latest-x86_64-dvd.iso",
+              "dir": "10.3"
+            },
+            {
               "mirrorId": "jlu",
               "name": "吉林大学镜像",
               "region": "cn",
@@ -26323,6 +27087,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/rocky/10.3/isos/x86_64/Rocky-10-latest-x86_64-minimal.iso",
+              "dir": "10.3"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/rocky/10.3/isos/x86_64/Rocky-10-latest-x86_64-minimal.iso",
               "dir": "10.3"
             },
             {
@@ -26395,6 +27166,13 @@
               "dir": "10.3"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/rocky/10.3/isos/x86_64/Rocky-10.3-20261112.0-x86_64-boot.iso",
+              "dir": "10.3"
+            },
+            {
               "mirrorId": "jlu",
               "name": "吉林大学镜像",
               "region": "cn",
@@ -26461,6 +27239,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/rocky/10.3/isos/x86_64/Rocky-10.3-20261112.0-x86_64-dvd1.iso",
+              "dir": "10.3"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/rocky/10.3/isos/x86_64/Rocky-10.3-20261112.0-x86_64-dvd1.iso",
               "dir": "10.3"
             },
             {
@@ -26533,6 +27318,13 @@
               "dir": "10.3"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/rocky/10.3/isos/x86_64/Rocky-10.3-20261113.0-x86_64-minimal.iso",
+              "dir": "10.3"
+            },
+            {
               "mirrorId": "jlu",
               "name": "吉林大学镜像",
               "region": "cn",
@@ -26599,6 +27391,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/rocky/10.3/isos/x86_64/Rocky-10.3-x86_64-boot.iso",
+              "dir": "10.3"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/rocky/10.3/isos/x86_64/Rocky-10.3-x86_64-boot.iso",
               "dir": "10.3"
             },
             {
@@ -26671,6 +27470,13 @@
               "dir": "10.3"
             },
             {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/rocky/10.3/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso",
+              "dir": "10.3"
+            },
+            {
               "mirrorId": "jlu",
               "name": "吉林大学镜像",
               "region": "cn",
@@ -26737,6 +27543,13 @@
               "name": "兰州大学镜像",
               "region": "cn",
               "url": "https://mirror.lzu.edu.cn/rocky/10.3/isos/x86_64/Rocky-10.3-x86_64-minimal.iso",
+              "dir": "10.3"
+            },
+            {
+              "mirrorId": "hust",
+              "name": "华中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.hust.edu.cn/rocky/10.3/isos/x86_64/Rocky-10.3-x86_64-minimal.iso",
               "dir": "10.3"
             },
             {

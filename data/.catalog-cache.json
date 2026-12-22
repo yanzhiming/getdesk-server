@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:08:33.138Z",
+  "generatedAt": "2026-12-22T13:07:07.614Z",
   "verifiedMirrorIds": [
     "tuna",
     "ustc",
@@ -10,10 +10,10 @@
   ],
   "stats": {
     "distroCount": 24,
-    "fileCount": 836,
-    "linkCount": 3957,
-    "checkedCount": 1274,
-    "deadCount": 1
+    "fileCount": 821,
+    "linkCount": 3745,
+    "checkedCount": 1179,
+    "deadCount": 0
   },
   "distros": {
     "ubuntu": {
@@ -70,13 +70,6 @@
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/edubuntu/releases/27.04/release/snapshot-2/edubuntu-27.04-snapshot2-desktop-amd64.iso",
               "dir": "27.04"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/edubuntu/releases/27.04/release/snapshot-2/edubuntu-27.04-snapshot2-desktop-amd64.iso",
-              "dir": "27.04"
             }
           ]
         },
@@ -131,13 +124,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/kubuntu/releases/27.04/release/snapshot-2/kubuntu-27.04-snapshot2-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/kubuntu/releases/27.04/release/snapshot-2/kubuntu-27.04-snapshot2-desktop-amd64.iso",
               "dir": "27.04"
             }
           ]
@@ -194,13 +180,6 @@
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/lubuntu/releases/27.04/release/snapshot-2/lubuntu-27.04-snapshot2-desktop-amd64.iso",
               "dir": "27.04"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/lubuntu/releases/27.04/release/snapshot-2/lubuntu-27.04-snapshot2-desktop-amd64.iso",
-              "dir": "27.04"
             }
           ]
         },
@@ -255,13 +234,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/ubuntu-budgie/releases/27.04/release/snapshot-2/ubuntu-budgie-27.04-snapshot2-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/ubuntu-budgie/releases/27.04/release/snapshot-2/ubuntu-budgie-27.04-snapshot2-desktop-amd64.iso",
               "dir": "27.04"
             }
           ]
@@ -318,13 +290,6 @@
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/ubuntu-mate/releases/27.04/release/snapshot-2/ubuntu-mate-27.04-snapshot2-desktop-amd64.iso",
               "dir": "27.04"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/ubuntu-mate/releases/27.04/release/snapshot-2/ubuntu-mate-27.04-snapshot2-desktop-amd64.iso",
-              "dir": "27.04"
             }
           ]
         },
@@ -379,13 +344,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/ubuntu-unity/releases/27.04/release/snapshot-2/ubuntu-unity-27.04-snapshot2-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/ubuntu-unity/releases/27.04/release/snapshot-2/ubuntu-unity-27.04-snapshot2-desktop-amd64.iso",
               "dir": "27.04"
             }
           ]
@@ -442,13 +400,6 @@
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/ubuntucinnamon/releases/27.04/release/snapshot-2/ubuntucinnamon-27.04-snapshot2-desktop-amd64.iso",
               "dir": "27.04"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/ubuntucinnamon/releases/27.04/release/snapshot-2/ubuntucinnamon-27.04-snapshot2-desktop-amd64.iso",
-              "dir": "27.04"
             }
           ]
         },
@@ -503,13 +454,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/ubuntukylin/releases/27.04/release/snapshot-2/ubuntukylin-27.04-snapshot2-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/ubuntukylin/releases/27.04/release/snapshot-2/ubuntukylin-27.04-snapshot2-desktop-amd64.iso",
               "dir": "27.04"
             }
           ]
@@ -566,13 +510,6 @@
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/ubuntustudio/releases/27.04/release/snapshot-2/ubuntustudio-27.04-snapshot2-desktop-amd64.iso",
               "dir": "27.04"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/ubuntustudio/releases/27.04/release/snapshot-2/ubuntustudio-27.04-snapshot2-desktop-amd64.iso",
-              "dir": "27.04"
             }
           ]
         },
@@ -627,13 +564,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/xubuntu/releases/27.04/release/snapshot-2/xubuntu-27.04-snapshot2-desktop-amd64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/xubuntu/releases/27.04/release/snapshot-2/xubuntu-27.04-snapshot2-desktop-amd64.iso",
               "dir": "27.04"
             }
           ]
@@ -690,13 +620,6 @@
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/xubuntu/releases/27.04/release/snapshot-2/xubuntu-27.04-snapshot2-minimal-amd64.iso",
               "dir": "27.04"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/xubuntu/releases/27.04/release/snapshot-2/xubuntu-27.04-snapshot2-minimal-amd64.iso",
-              "dir": "27.04"
             }
           ]
         },
@@ -751,13 +674,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/xubuntu/releases/27.04/release/snapshot-2/xubuntu-27.04-snapshot2-minimal-riscv64.iso",
-              "dir": "27.04"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/xubuntu/releases/27.04/release/snapshot-2/xubuntu-27.04-snapshot2-minimal-riscv64.iso",
               "dir": "27.04"
             }
           ]
@@ -863,20 +779,6 @@
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-releases/26.10/ubuntu-26.10-beta-desktop-amd64.iso",
               "dir": "26.10"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/ubuntu-releases/26.10/ubuntu-26.10-beta-desktop-amd64.iso",
-              "dir": "26.10"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-releases/26.10/ubuntu-26.10-beta-desktop-amd64.iso",
-              "dir": "26.10"
             }
           ]
         },
@@ -980,20 +882,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-releases/26.10/ubuntu-26.10-beta-live-server-amd64.iso",
-              "dir": "26.10"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/ubuntu-releases/26.10/ubuntu-26.10-beta-live-server-amd64.iso",
-              "dir": "26.10"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-releases/26.10/ubuntu-26.10-beta-live-server-amd64.iso",
               "dir": "26.10"
             }
           ]
@@ -1099,20 +987,6 @@
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-releases/26.10/ubuntu-26.10-desktop-amd64.iso",
               "dir": "26.10"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/ubuntu-releases/26.10/ubuntu-26.10-desktop-amd64.iso",
-              "dir": "26.10"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-releases/26.10/ubuntu-26.10-desktop-amd64.iso",
-              "dir": "26.10"
             }
           ]
         },
@@ -1217,20 +1091,6 @@
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-releases/26.10/ubuntu-26.10-live-server-amd64.iso",
               "dir": "26.10"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/ubuntu-releases/26.10/ubuntu-26.10-live-server-amd64.iso",
-              "dir": "26.10"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-releases/26.10/ubuntu-26.10-live-server-amd64.iso",
-              "dir": "26.10"
             }
           ]
         },
@@ -1299,13 +1159,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/edubuntu/releases/26.10/release/edubuntu-26.10-desktop-amd64.iso",
-              "dir": "26.10"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/edubuntu/releases/26.10/release/edubuntu-26.10-desktop-amd64.iso",
               "dir": "26.10"
             }
           ]
@@ -1376,13 +1229,6 @@
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/edubuntu/releases/26.10/release/edubuntu-26.10-preinstalled-desktop-arm64+raspi.img.xz",
               "dir": "26.10"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/edubuntu/releases/26.10/release/edubuntu-26.10-preinstalled-desktop-arm64+raspi.img.xz",
-              "dir": "26.10"
             }
           ]
         },
@@ -1451,13 +1297,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/kubuntu/releases/26.10/release/kubuntu-26.10-desktop-amd64.iso",
-              "dir": "26.10"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/kubuntu/releases/26.10/release/kubuntu-26.10-desktop-amd64.iso",
               "dir": "26.10"
             }
           ]
@@ -1528,13 +1367,6 @@
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/lubuntu/releases/26.10/release/lubuntu-26.10-desktop-amd64.iso",
               "dir": "26.10"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/lubuntu/releases/26.10/release/lubuntu-26.10-desktop-amd64.iso",
-              "dir": "26.10"
             }
           ]
         },
@@ -1603,13 +1435,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/ubuntu-budgie/releases/26.10/release/ubuntu-budgie-26.10-desktop-amd64.iso",
-              "dir": "26.10"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/ubuntu-budgie/releases/26.10/release/ubuntu-budgie-26.10-desktop-amd64.iso",
               "dir": "26.10"
             }
           ]
@@ -1680,13 +1505,6 @@
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/ubuntu-mate/releases/26.10/release/ubuntu-mate-26.10-desktop-amd64.iso",
               "dir": "26.10"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/ubuntu-mate/releases/26.10/release/ubuntu-mate-26.10-desktop-amd64.iso",
-              "dir": "26.10"
             }
           ]
         },
@@ -1756,13 +1574,6 @@
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/ubuntu-unity/releases/26.10/release/ubuntu-unity-26.10-desktop-amd64.iso",
               "dir": "26.10"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/ubuntu-unity/releases/26.10/release/ubuntu-unity-26.10-desktop-amd64.iso",
-              "dir": "26.10"
             }
           ]
         },
@@ -1824,13 +1635,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/ubuntucinnamon/releases/26.10/release/ubuntucinnamon-26.10-desktop-amd64.iso",
-              "dir": "26.10"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/ubuntucinnamon/releases/26.10/release/ubuntucinnamon-26.10-desktop-amd64.iso",
               "dir": "26.10"
             }
           ]
@@ -1894,13 +1698,6 @@
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/ubuntukylin/releases/26.10/release/ubuntukylin-26.10-desktop-amd64.iso",
               "dir": "26.10"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/ubuntukylin/releases/26.10/release/ubuntukylin-26.10-desktop-amd64.iso",
-              "dir": "26.10"
             }
           ]
         },
@@ -1962,13 +1759,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/ubuntustudio/releases/26.10/release/ubuntustudio-26.10-desktop-amd64.iso",
-              "dir": "26.10"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/ubuntustudio/releases/26.10/release/ubuntustudio-26.10-desktop-amd64.iso",
               "dir": "26.10"
             }
           ]
@@ -2032,13 +1822,6 @@
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/xubuntu/releases/26.10/release/xubuntu-26.10-desktop-amd64.iso",
               "dir": "26.10"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/xubuntu/releases/26.10/release/xubuntu-26.10-desktop-amd64.iso",
-              "dir": "26.10"
             }
           ]
         },
@@ -2101,13 +1884,6 @@
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/xubuntu/releases/26.10/release/xubuntu-26.10-minimal-amd64.iso",
               "dir": "26.10"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/xubuntu/releases/26.10/release/xubuntu-26.10-minimal-amd64.iso",
-              "dir": "26.10"
             }
           ]
         },
@@ -2169,13 +1945,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-cdimage/xubuntu/releases/26.10/release/xubuntu-26.10-minimal-riscv64.iso",
-              "dir": "26.10"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-cdimage/xubuntu/releases/26.10/release/xubuntu-26.10-minimal-riscv64.iso",
               "dir": "26.10"
             }
           ]
@@ -2281,20 +2050,6 @@
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-releases/26.04.1/ubuntu-26.04-desktop-amd64.iso",
               "dir": "26.04.1"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/ubuntu-releases/26.04.1/ubuntu-26.04-desktop-amd64.iso",
-              "dir": "26.04.1"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-releases/26.04.1/ubuntu-26.04-desktop-amd64.iso",
-              "dir": "26.04.1"
             }
           ]
         },
@@ -2398,20 +2153,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-releases/26.04.1/ubuntu-26.04-live-server-amd64.iso",
-              "dir": "26.04.1"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/ubuntu-releases/26.04.1/ubuntu-26.04-live-server-amd64.iso",
-              "dir": "26.04.1"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-releases/26.04.1/ubuntu-26.04-live-server-amd64.iso",
               "dir": "26.04.1"
             }
           ]
@@ -2517,20 +2258,6 @@
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-releases/26.04.1/ubuntu-26.04.1-desktop-amd64.iso",
               "dir": "26.04.1"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/ubuntu-releases/26.04.1/ubuntu-26.04.1-desktop-amd64.iso",
-              "dir": "26.04.1"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-releases/26.04.1/ubuntu-26.04.1-desktop-amd64.iso",
-              "dir": "26.04.1"
             }
           ]
         },
@@ -2634,20 +2361,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/ubuntu-releases/26.04.1/ubuntu-26.04.1-live-server-amd64.iso",
-              "dir": "26.04.1"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/ubuntu-releases/26.04.1/ubuntu-26.04.1-live-server-amd64.iso",
-              "dir": "26.04.1"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/ubuntu-releases/26.04.1/ubuntu-26.04.1-live-server-amd64.iso",
               "dir": "26.04.1"
             }
           ]
@@ -3739,13 +3452,6 @@
               "dir": "13.8.0"
             },
             {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/debian-cd/13.8.0/amd64/iso-dvd/debian-13.8.0-amd64-DVD-1.iso",
-              "dir": "13.8.0"
-            },
-            {
               "mirrorId": "osuosl",
               "name": "OSUOSL（国际）",
               "region": "global",
@@ -3847,13 +3553,6 @@
               "name": "南科大镜像",
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/debian-cd/13.8.0/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso",
-              "dir": "13.8.0"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/debian-cd/13.8.0/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso",
               "dir": "13.8.0"
             },
             {
@@ -3961,13 +3660,6 @@
               "dir": "13.8.0"
             },
             {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/debian-cd/13.8.0/arm64/iso-cd/debian-13.8.0-arm64-netinst.iso",
-              "dir": "13.8.0"
-            },
-            {
               "mirrorId": "osuosl",
               "name": "OSUOSL（国际）",
               "region": "global",
@@ -4069,13 +3761,6 @@
               "name": "南科大镜像",
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/debian-cd/13.8.0/amd64/iso-cd/debian-edu-13.8.0-amd64-netinst.iso",
-              "dir": "13.8.0"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/debian-cd/13.8.0/amd64/iso-cd/debian-edu-13.8.0-amd64-netinst.iso",
               "dir": "13.8.0"
             },
             {
@@ -4183,13 +3868,6 @@
               "dir": "13.8.0"
             },
             {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/debian-cd/13.8.0/amd64/iso-cd/debian-mac-13.8.0-amd64-netinst.iso",
-              "dir": "13.8.0"
-            },
-            {
               "mirrorId": "osuosl",
               "name": "OSUOSL（国际）",
               "region": "global",
@@ -4291,13 +3969,6 @@
               "name": "南科大镜像",
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-cinnamon.iso",
-              "dir": "13.8.0-live"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-cinnamon.iso",
               "dir": "13.8.0-live"
             },
             {
@@ -4405,13 +4076,6 @@
               "dir": "13.8.0-live"
             },
             {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-debian-junior.iso",
-              "dir": "13.8.0-live"
-            },
-            {
               "mirrorId": "osuosl",
               "name": "OSUOSL（国际）",
               "region": "global",
@@ -4513,13 +4177,6 @@
               "name": "南科大镜像",
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-gnome.iso",
-              "dir": "13.8.0-live"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-gnome.iso",
               "dir": "13.8.0-live"
             },
             {
@@ -4627,13 +4284,6 @@
               "dir": "13.8.0-live"
             },
             {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-kde.iso",
-              "dir": "13.8.0-live"
-            },
-            {
               "mirrorId": "osuosl",
               "name": "OSUOSL（国际）",
               "region": "global",
@@ -4735,13 +4385,6 @@
               "name": "南科大镜像",
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-lxde.iso",
-              "dir": "13.8.0-live"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-lxde.iso",
               "dir": "13.8.0-live"
             },
             {
@@ -4849,13 +4492,6 @@
               "dir": "13.8.0-live"
             },
             {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-lxqt.iso",
-              "dir": "13.8.0-live"
-            },
-            {
               "mirrorId": "osuosl",
               "name": "OSUOSL（国际）",
               "region": "global",
@@ -4957,13 +4593,6 @@
               "name": "南科大镜像",
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-mate.iso",
-              "dir": "13.8.0-live"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-mate.iso",
               "dir": "13.8.0-live"
             },
             {
@@ -5071,13 +4700,6 @@
               "dir": "13.8.0-live"
             },
             {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-standard.iso",
-              "dir": "13.8.0-live"
-            },
-            {
               "mirrorId": "osuosl",
               "name": "OSUOSL（国际）",
               "region": "global",
@@ -5179,13 +4801,6 @@
               "name": "南科大镜像",
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-xfce.iso",
-              "dir": "13.8.0-live"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/debian-cd/13.8.0-live/amd64/iso-hybrid/debian-live-13.8.0-amd64-xfce.iso",
               "dir": "13.8.0-live"
             },
             {
@@ -7920,13 +7535,6 @@
               "region": "cn",
               "url": "https://mirrors.jlu.edu.cn/deepin-cd/25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso",
               "dir": "25.2.0"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/deepin-cd/25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso",
-              "dir": "25.2.0"
             }
           ]
         },
@@ -10553,58 +10161,6 @@
               "dir": "9-stream"
             }
           ]
-        },
-        "CentOS-Stream-8-ppc64le-20220603-boot.iso": {
-          "version": "8",
-          "arch": null,
-          "links": [
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/centos/8-stream/isos/ppc64le/CentOS-Stream-8-ppc64le-20220603-boot.iso",
-              "dir": "8-stream"
-            }
-          ]
-        },
-        "CentOS-Stream-8-ppc64le-20220603-dvd1.iso": {
-          "version": "8",
-          "arch": null,
-          "links": [
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/centos/8-stream/isos/ppc64le/CentOS-Stream-8-ppc64le-20220603-dvd1.iso",
-              "dir": "8-stream"
-            }
-          ]
-        },
-        "CentOS-Stream-8-ppc64le-latest-boot.iso": {
-          "version": "8",
-          "arch": null,
-          "links": [
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/centos/8-stream/isos/ppc64le/CentOS-Stream-8-ppc64le-latest-boot.iso",
-              "dir": "8-stream"
-            }
-          ]
-        },
-        "CentOS-Stream-8-ppc64le-latest-dvd1.iso": {
-          "version": "8",
-          "arch": null,
-          "links": [
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/centos/8-stream/isos/ppc64le/CentOS-Stream-8-ppc64le-latest-dvd1.iso",
-              "dir": "8-stream"
-            }
-          ]
         }
       }
     },
@@ -10710,13 +10266,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/fedora/releases/45/COSMIC-Atomic/x86_64/iso/Fedora-CosmicAtomic-Installer-45-1.4.x86_64.iso",
-              "dir": "45"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/45/COSMIC-Atomic/x86_64/iso/Fedora-CosmicAtomic-Installer-45-1.4.x86_64.iso",
               "dir": "45"
             },
             {
@@ -10838,13 +10387,6 @@
               "dir": "45"
             },
             {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/45/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-45-1.4.x86_64.iso",
-              "dir": "45"
-            },
-            {
               "mirrorId": "mit",
               "name": "MIT（国际）",
               "region": "global",
@@ -10960,13 +10502,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/fedora/releases/45/Kinoite/x86_64/iso/Fedora-Kinoite-Installer-45-1.4.x86_64.iso",
-              "dir": "45"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/45/Kinoite/x86_64/iso/Fedora-Kinoite-Installer-45-1.4.x86_64.iso",
               "dir": "45"
             },
             {
@@ -11088,13 +10623,6 @@
               "dir": "45"
             },
             {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/45/Silverblue/x86_64/iso/Fedora-Silverblue-Installer-45-1.4.x86_64.iso",
-              "dir": "45"
-            },
-            {
               "mirrorId": "mit",
               "name": "MIT（国际）",
               "region": "global",
@@ -11210,13 +10738,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/fedora/releases/45/Workstation/aarch64/iso/Fedora-Workstation-Live-45-1.4.aarch64.iso",
-              "dir": "45"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/45/Workstation/aarch64/iso/Fedora-Workstation-Live-45-1.4.aarch64.iso",
               "dir": "45"
             },
             {
@@ -11338,13 +10859,6 @@
               "dir": "45"
             },
             {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/45/Workstation/x86_64/iso/Fedora-Workstation-Live-45-1.4.x86_64.iso",
-              "dir": "45"
-            },
-            {
               "mirrorId": "mit",
               "name": "MIT（国际）",
               "region": "global",
@@ -11460,20 +10974,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/fedora/releases/44/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-44-1.7.iso",
-              "dir": "44"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/fedora/releases/44/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-44-1.7.iso",
-              "dir": "44"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/44/COSMIC-Atomic/x86_64/iso/Fedora-COSMIC-Atomic-ostree-x86_64-44-1.7.iso",
               "dir": "44"
             },
             {
@@ -11595,20 +11095,6 @@
               "dir": "44"
             },
             {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/fedora/releases/44/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-44-1.7.x86_64.iso",
-              "dir": "44"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/44/KDE/x86_64/iso/Fedora-KDE-Desktop-Live-44-1.7.x86_64.iso",
-              "dir": "44"
-            },
-            {
               "mirrorId": "mit",
               "name": "MIT（国际）",
               "region": "global",
@@ -11724,20 +11210,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/fedora/releases/44/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-44-1.7.iso",
-              "dir": "44"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/fedora/releases/44/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-44-1.7.iso",
-              "dir": "44"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/44/Kinoite/x86_64/iso/Fedora-Kinoite-ostree-x86_64-44-1.7.iso",
               "dir": "44"
             },
             {
@@ -11859,20 +11331,6 @@
               "dir": "44"
             },
             {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/fedora/releases/44/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-44-1.7.iso",
-              "dir": "44"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/44/Onyx/x86_64/iso/Fedora-Onyx-ostree-x86_64-44-1.7.iso",
-              "dir": "44"
-            },
-            {
               "mirrorId": "mit",
               "name": "MIT（国际）",
               "region": "global",
@@ -11988,20 +11446,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/fedora/releases/44/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-44-1.7.iso",
-              "dir": "44"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/fedora/releases/44/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-44-1.7.iso",
-              "dir": "44"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/44/Sericea/x86_64/iso/Fedora-Sericea-ostree-x86_64-44-1.7.iso",
               "dir": "44"
             },
             {
@@ -12123,20 +11567,6 @@
               "dir": "44"
             },
             {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/fedora/releases/44/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-44-1.7.iso",
-              "dir": "44"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/44/Silverblue/x86_64/iso/Fedora-Silverblue-ostree-x86_64-44-1.7.iso",
-              "dir": "44"
-            },
-            {
               "mirrorId": "mit",
               "name": "MIT（国际）",
               "region": "global",
@@ -12255,20 +11685,6 @@
               "dir": "44"
             },
             {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/fedora/releases/44/Workstation/aarch64/iso/Fedora-Workstation-Live-44-1.7.aarch64.iso",
-              "dir": "44"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/44/Workstation/aarch64/iso/Fedora-Workstation-Live-44-1.7.aarch64.iso",
-              "dir": "44"
-            },
-            {
               "mirrorId": "mit",
               "name": "MIT（国际）",
               "region": "global",
@@ -12384,20 +11800,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/fedora/releases/44/Workstation/x86_64/iso/Fedora-Workstation-Live-44-1.7.x86_64.iso",
-              "dir": "44"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/fedora/releases/44/Workstation/x86_64/iso/Fedora-Workstation-Live-44-1.7.x86_64.iso",
-              "dir": "44"
-            },
-            {
-              "mirrorId": "fedora-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://mirror.freedif.org/fedora/fedora/linux/releases/44/Workstation/x86_64/iso/Fedora-Workstation-Live-44-1.7.x86_64.iso",
               "dir": "44"
             },
             {
@@ -12811,13 +12213,6 @@
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-x86_64-Build60.2.install.iso",
               "dir": "16.1"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-x86_64-Build60.2.install.iso",
-              "dir": "16.1"
             }
           ]
         },
@@ -12894,13 +12289,6 @@
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-x86_64.install.iso",
               "dir": "16.1"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-x86_64.install.iso",
-              "dir": "16.1"
             }
           ]
         },
@@ -12969,13 +12357,6 @@
               "name": "南科大镜像",
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-aarch64-Build60.2.install.iso",
-              "dir": "16.1"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-aarch64-Build60.2.install.iso",
               "dir": "16.1"
             }
           ]
@@ -13046,13 +12427,6 @@
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-aarch64.install.iso",
               "dir": "16.1"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-aarch64.install.iso",
-              "dir": "16.1"
             }
           ]
         },
@@ -13114,13 +12488,6 @@
               "name": "南科大镜像",
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-aarch64-Build60.2.install.iso",
-              "dir": "16.1"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-aarch64-Build60.2.install.iso",
               "dir": "16.1"
             }
           ]
@@ -13184,13 +12551,6 @@
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-aarch64.install.iso",
               "dir": "16.1"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-aarch64.install.iso",
-              "dir": "16.1"
             }
           ]
         },
@@ -13252,13 +12612,6 @@
               "name": "南科大镜像",
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-x86_64-Build60.2.install.iso",
-              "dir": "16.1"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-x86_64-Build60.2.install.iso",
               "dir": "16.1"
             }
           ]
@@ -13322,13 +12675,6 @@
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-x86_64.install.iso",
               "dir": "16.1"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-x86_64.install.iso",
-              "dir": "16.1"
             }
           ]
         },
@@ -13390,13 +12736,6 @@
               "name": "南科大镜像",
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-s390x-Build60.2.install.iso",
-              "dir": "16.1"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-s390x-Build60.2.install.iso",
               "dir": "16.1"
             }
           ]
@@ -13460,13 +12799,6 @@
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-s390x.install.iso",
               "dir": "16.1"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-s390x.install.iso",
-              "dir": "16.1"
             }
           ]
         },
@@ -13521,13 +12853,6 @@
               "name": "南科大镜像",
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-ppc64le-Build60.2.install.iso",
-              "dir": "16.1"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-ppc64le-Build60.2.install.iso",
               "dir": "16.1"
             }
           ]
@@ -13584,13 +12909,6 @@
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-ppc64le.install.iso",
               "dir": "16.1"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.1/iso/Leap-16.1-online-installer-ppc64le.install.iso",
-              "dir": "16.1"
             }
           ]
         },
@@ -13638,13 +12956,6 @@
               "name": "南科大镜像",
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-ppc64le-Build60.2.install.iso",
-              "dir": "16.1"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-ppc64le-Build60.2.install.iso",
               "dir": "16.1"
             }
           ]
@@ -13694,13 +13005,6 @@
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-ppc64le.install.iso",
               "dir": "16.1"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-ppc64le.install.iso",
-              "dir": "16.1"
             }
           ]
         },
@@ -13749,13 +13053,6 @@
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-s390x-Build60.2.install.iso",
               "dir": "16.1"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-s390x-Build60.2.install.iso",
-              "dir": "16.1"
             }
           ]
         },
@@ -13803,13 +13100,6 @@
               "name": "南科大镜像",
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-s390x.install.iso",
-              "dir": "16.1"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.1/iso/Leap-16.1-offline-installer-s390x.install.iso",
               "dir": "16.1"
             }
           ]
@@ -14772,13 +14062,6 @@
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-aarch64.install.iso",
               "dir": "16.0"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-aarch64.install.iso",
-              "dir": "16.0"
             }
           ]
         },
@@ -14848,13 +14131,6 @@
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-x86_64.install.iso",
               "dir": "16.0"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-x86_64.install.iso",
-              "dir": "16.0"
             }
           ]
         },
@@ -14916,13 +14192,6 @@
               "name": "南科大镜像",
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-aarch64-Build178.27.install.iso",
-              "dir": "16.0"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-aarch64-Build178.27.install.iso",
               "dir": "16.0"
             }
           ]
@@ -14986,13 +14255,6 @@
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-x86_64-Build178.27.install.iso",
               "dir": "16.0"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-x86_64-Build178.27.install.iso",
-              "dir": "16.0"
             }
           ]
         },
@@ -15054,13 +14316,6 @@
               "name": "南科大镜像",
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-aarch64-Build178.27.install.iso",
-              "dir": "16.0"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-aarch64-Build178.27.install.iso",
               "dir": "16.0"
             }
           ]
@@ -15124,13 +14379,6 @@
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-aarch64.install.iso",
               "dir": "16.0"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-aarch64.install.iso",
-              "dir": "16.0"
             }
           ]
         },
@@ -15192,13 +14440,6 @@
               "name": "南科大镜像",
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-x86_64-Build178.27.install.iso",
-              "dir": "16.0"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-x86_64-Build178.27.install.iso",
               "dir": "16.0"
             }
           ]
@@ -15262,13 +14503,6 @@
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-x86_64.install.iso",
               "dir": "16.0"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-x86_64.install.iso",
-              "dir": "16.0"
             }
           ]
         },
@@ -15323,13 +14557,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-ppc64le.install.iso",
-              "dir": "16.0"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-ppc64le.install.iso",
               "dir": "16.0"
             }
           ]
@@ -15386,13 +14613,6 @@
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-s390x.install.iso",
               "dir": "16.0"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-s390x.install.iso",
-              "dir": "16.0"
             }
           ]
         },
@@ -15440,13 +14660,6 @@
               "name": "南科大镜像",
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-ppc64le-Build178.27.install.iso",
-              "dir": "16.0"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-ppc64le-Build178.27.install.iso",
               "dir": "16.0"
             }
           ]
@@ -15496,13 +14709,6 @@
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-s390x-Build178.27.install.iso",
               "dir": "16.0"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.0/iso/Leap-16.0-offline-installer-s390x-Build178.27.install.iso",
-              "dir": "16.0"
             }
           ]
         },
@@ -15550,13 +14756,6 @@
               "name": "南科大镜像",
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-ppc64le-Build178.27.install.iso",
-              "dir": "16.0"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-ppc64le-Build178.27.install.iso",
               "dir": "16.0"
             }
           ]
@@ -15606,13 +14805,6 @@
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-ppc64le.install.iso",
               "dir": "16.0"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-ppc64le.install.iso",
-              "dir": "16.0"
             }
           ]
         },
@@ -15661,13 +14853,6 @@
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-s390x-Build178.27.install.iso",
               "dir": "16.0"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-s390x-Build178.27.install.iso",
-              "dir": "16.0"
             }
           ]
         },
@@ -15715,13 +14900,6 @@
               "name": "南科大镜像",
               "region": "cn",
               "url": "https://mirrors.sustech.edu.cn/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-s390x.install.iso",
-              "dir": "16.0"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/distribution/leap/16.0/iso/Leap-16.0-online-installer-s390x.install.iso",
               "dir": "16.0"
             }
           ]
@@ -16474,13 +15652,6 @@
               "dir": "latest"
             },
             {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso",
-              "dir": "latest"
-            },
-            {
               "mirrorId": "opensuse-official",
               "name": "官方源",
               "region": "global",
@@ -16554,13 +15725,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Current.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Current.iso",
               "dir": "latest"
             },
             {
@@ -16640,13 +15804,6 @@
               "dir": "latest"
             },
             {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso",
-              "dir": "latest"
-            },
-            {
               "mirrorId": "opensuse-official",
               "name": "官方源",
               "region": "global",
@@ -16720,13 +15877,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso",
               "dir": "latest"
             },
             {
@@ -16806,13 +15956,6 @@
               "dir": "latest"
             },
             {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso",
-              "dir": "latest"
-            },
-            {
               "mirrorId": "opensuse-official",
               "name": "官方源",
               "region": "global",
@@ -16886,13 +16029,6 @@
               "name": "中科院镜像",
               "region": "cn",
               "url": "https://mirror.iscas.ac.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso",
               "dir": "latest"
             },
             {
@@ -16972,13 +16108,6 @@
               "dir": "latest"
             },
             {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso",
-              "dir": "latest"
-            },
-            {
               "mirrorId": "opensuse-official",
               "name": "官方源",
               "region": "global",
@@ -17041,13 +16170,6 @@
               "dir": "latest"
             },
             {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/tumbleweed/iso/TW-offline-installer-x86_64.iso",
-              "dir": "latest"
-            },
-            {
               "mirrorId": "opensuse-official",
               "name": "官方源",
               "region": "global",
@@ -17056,7 +16178,7 @@
             }
           ]
         },
-        "openSUSE-MicroOS-DVD-x86_64-Snapshot20261219-Media.iso": {
+        "openSUSE-MicroOS-DVD-x86_64-Snapshot20261220-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
           "links": [
@@ -17064,33 +16186,47 @@
               "mirrorId": "tuna",
               "name": "清华镜像",
               "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "sjtu",
               "name": "上海交大镜像",
               "region": "cn",
-              "url": "https://ftp.sjtu.edu.cn/opensuse/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://ftp.sjtu.edu.cn/opensuse/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261220-Media.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "nju",
+              "name": "南京大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "bfsu",
               "name": "北外镜像",
               "region": "cn",
-              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261220-Media.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "sustech",
+              "name": "南科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.sustech.edu.cn/opensuse/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "opensuse-official",
               "name": "官方源",
               "region": "global",
-              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             }
           ]
         },
-        "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261219-Media.iso": {
+        "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261220-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
           "links": [
@@ -17098,33 +16234,47 @@
               "mirrorId": "tuna",
               "name": "清华镜像",
               "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "sjtu",
               "name": "上海交大镜像",
               "region": "cn",
-              "url": "https://ftp.sjtu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://ftp.sjtu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261220-Media.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "nju",
+              "name": "南京大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "bfsu",
               "name": "北外镜像",
               "region": "cn",
-              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261220-Media.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "sustech",
+              "name": "南科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.sustech.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "opensuse-official",
               "name": "官方源",
               "region": "global",
-              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             }
           ]
         },
-        "openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261219-Media.iso": {
+        "openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261220-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
           "links": [
@@ -17132,33 +16282,47 @@
               "mirrorId": "tuna",
               "name": "清华镜像",
               "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "sjtu",
               "name": "上海交大镜像",
               "region": "cn",
-              "url": "https://ftp.sjtu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://ftp.sjtu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261220-Media.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "nju",
+              "name": "南京大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "bfsu",
               "name": "北外镜像",
               "region": "cn",
-              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261220-Media.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "sustech",
+              "name": "南科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.sustech.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "opensuse-official",
               "name": "官方源",
               "region": "global",
-              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             }
           ]
         },
-        "openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261219-Media.iso": {
+        "openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261220-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
           "links": [
@@ -17166,33 +16330,47 @@
               "mirrorId": "tuna",
               "name": "清华镜像",
               "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "sjtu",
               "name": "上海交大镜像",
               "region": "cn",
-              "url": "https://ftp.sjtu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://ftp.sjtu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261220-Media.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "nju",
+              "name": "南京大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "bfsu",
               "name": "北外镜像",
               "region": "cn",
-              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261220-Media.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "sustech",
+              "name": "南科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.sustech.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "opensuse-official",
               "name": "官方源",
               "region": "global",
-              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             }
           ]
         },
-        "openSUSE-Tumbleweed-NET-x86_64-Snapshot20261219-Media.iso": {
+        "openSUSE-Tumbleweed-NET-x86_64-Snapshot20261220-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
           "links": [
@@ -17200,33 +16378,47 @@
               "mirrorId": "tuna",
               "name": "清华镜像",
               "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "sjtu",
               "name": "上海交大镜像",
               "region": "cn",
-              "url": "https://ftp.sjtu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://ftp.sjtu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261220-Media.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "nju",
+              "name": "南京大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "bfsu",
               "name": "北外镜像",
               "region": "cn",
-              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261220-Media.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "sustech",
+              "name": "南科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.sustech.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "opensuse-official",
               "name": "官方源",
               "region": "global",
-              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             }
           ]
         },
-        "openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261219-Media.iso": {
+        "openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261220-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
           "links": [
@@ -17234,33 +16426,47 @@
               "mirrorId": "tuna",
               "name": "清华镜像",
               "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "sjtu",
               "name": "上海交大镜像",
               "region": "cn",
-              "url": "https://ftp.sjtu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://ftp.sjtu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261220-Media.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "nju",
+              "name": "南京大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "bfsu",
               "name": "北外镜像",
               "region": "cn",
-              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261220-Media.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "sustech",
+              "name": "南科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.sustech.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "opensuse-official",
               "name": "官方源",
               "region": "global",
-              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             }
           ]
         },
-        "openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261219-Media.iso": {
+        "openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261220-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
           "links": [
@@ -17268,33 +16474,47 @@
               "mirrorId": "tuna",
               "name": "清华镜像",
               "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "sjtu",
               "name": "上海交大镜像",
               "region": "cn",
-              "url": "https://ftp.sjtu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://ftp.sjtu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261220-Media.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "nju",
+              "name": "南京大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "bfsu",
               "name": "北外镜像",
               "region": "cn",
-              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261220-Media.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "sustech",
+              "name": "南科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.sustech.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "opensuse-official",
               "name": "官方源",
               "region": "global",
-              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261219-Media.iso",
+              "url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261220-Media.iso",
               "dir": "latest"
             }
           ]
         },
-        "TW-offline-installer-x86_64-Snapshot20261219.install.iso": {
+        "TW-offline-installer-x86_64-Snapshot20261220.install.iso": {
           "version": "latest",
           "arch": "x86_64",
           "links": [
@@ -17302,258 +16522,42 @@
               "mirrorId": "tuna",
               "name": "清华镜像",
               "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261219.install.iso",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261220.install.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "sjtu",
               "name": "上海交大镜像",
               "region": "cn",
-              "url": "https://ftp.sjtu.edu.cn/opensuse/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261219.install.iso",
+              "url": "https://ftp.sjtu.edu.cn/opensuse/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261220.install.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "nju",
+              "name": "南京大学镜像",
+              "region": "cn",
+              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261220.install.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "bfsu",
               "name": "北外镜像",
               "region": "cn",
-              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261219.install.iso",
+              "url": "https://mirrors.bfsu.edu.cn/opensuse/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261220.install.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "sustech",
+              "name": "南科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.sustech.edu.cn/opensuse/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261220.install.iso",
               "dir": "latest"
             },
             {
               "mirrorId": "opensuse-official",
               "name": "官方源",
               "region": "global",
-              "url": "https://download.opensuse.org/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261219.install.iso",
-              "dir": "latest"
-            }
-          ]
-        },
-        "openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261216-Media.iso": {
-          "version": "latest",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "huawei",
-              "name": "华为云镜像",
-              "region": "cn",
-              "url": "https://mirrors.huaweicloud.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261216-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "lzu",
-              "name": "兰州大学镜像",
-              "region": "cn",
-              "url": "https://mirror.lzu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261216-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sustech",
-              "name": "南科大镜像",
-              "region": "cn",
-              "url": "https://mirrors.sustech.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261216-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261216-Media.iso",
-              "dir": "latest"
-            }
-          ]
-        },
-        "TW-offline-installer-x86_64-Snapshot20261216.install.iso": {
-          "version": "latest",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "huawei",
-              "name": "华为云镜像",
-              "region": "cn",
-              "url": "https://mirrors.huaweicloud.com/opensuse/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261216.install.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "lzu",
-              "name": "兰州大学镜像",
-              "region": "cn",
-              "url": "https://mirror.lzu.edu.cn/opensuse/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261216.install.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sustech",
-              "name": "南科大镜像",
-              "region": "cn",
-              "url": "https://mirrors.sustech.edu.cn/opensuse/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261216.install.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261216.install.iso",
-              "dir": "latest"
-            }
-          ]
-        },
-        "openSUSE-MicroOS-DVD-x86_64-Snapshot20261216-Media.iso": {
-          "version": "latest",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "lzu",
-              "name": "兰州大学镜像",
-              "region": "cn",
-              "url": "https://mirror.lzu.edu.cn/opensuse/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261216-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sustech",
-              "name": "南科大镜像",
-              "region": "cn",
-              "url": "https://mirrors.sustech.edu.cn/opensuse/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261216-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261216-Media.iso",
-              "dir": "latest"
-            }
-          ]
-        },
-        "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261216-Media.iso": {
-          "version": "latest",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "lzu",
-              "name": "兰州大学镜像",
-              "region": "cn",
-              "url": "https://mirror.lzu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261216-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sustech",
-              "name": "南科大镜像",
-              "region": "cn",
-              "url": "https://mirrors.sustech.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261216-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261216-Media.iso",
-              "dir": "latest"
-            }
-          ]
-        },
-        "openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261216-Media.iso": {
-          "version": "latest",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "lzu",
-              "name": "兰州大学镜像",
-              "region": "cn",
-              "url": "https://mirror.lzu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261216-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sustech",
-              "name": "南科大镜像",
-              "region": "cn",
-              "url": "https://mirrors.sustech.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261216-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261216-Media.iso",
-              "dir": "latest"
-            }
-          ]
-        },
-        "openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261216-Media.iso": {
-          "version": "latest",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "lzu",
-              "name": "兰州大学镜像",
-              "region": "cn",
-              "url": "https://mirror.lzu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261216-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sustech",
-              "name": "南科大镜像",
-              "region": "cn",
-              "url": "https://mirrors.sustech.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261216-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261216-Media.iso",
-              "dir": "latest"
-            }
-          ]
-        },
-        "openSUSE-Tumbleweed-NET-x86_64-Snapshot20261216-Media.iso": {
-          "version": "latest",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "lzu",
-              "name": "兰州大学镜像",
-              "region": "cn",
-              "url": "https://mirror.lzu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261216-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sustech",
-              "name": "南科大镜像",
-              "region": "cn",
-              "url": "https://mirrors.sustech.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261216-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261216-Media.iso",
-              "dir": "latest"
-            }
-          ]
-        },
-        "openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261216-Media.iso": {
-          "version": "latest",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "lzu",
-              "name": "兰州大学镜像",
-              "region": "cn",
-              "url": "https://mirror.lzu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261216-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sustech",
-              "name": "南科大镜像",
-              "region": "cn",
-              "url": "https://mirrors.sustech.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261216-Media.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261216-Media.iso",
+              "url": "https://download.opensuse.org/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261220.install.iso",
               "dir": "latest"
             }
           ]
@@ -17597,15 +16601,15 @@
             }
           ]
         },
-        "openSUSE-MicroOS-DVD-x86_64-Snapshot20261218-Media.iso": {
+        "openSUSE-MicroOS-DVD-x86_64-Snapshot20261219-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
           "links": [
             {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
+              "mirrorId": "lzu",
+              "name": "兰州大学镜像",
               "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261218-Media.iso",
+              "url": "https://mirror.lzu.edu.cn/opensuse/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Snapshot20261219-Media.iso",
               "dir": "latest"
             }
           ]
@@ -17649,15 +16653,15 @@
             }
           ]
         },
-        "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261218-Media.iso": {
+        "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261219-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
           "links": [
             {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
+              "mirrorId": "lzu",
+              "name": "兰州大学镜像",
               "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261218-Media.iso",
+              "url": "https://mirror.lzu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261219-Media.iso",
               "dir": "latest"
             }
           ]
@@ -17701,15 +16705,15 @@
             }
           ]
         },
-        "openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261218-Media.iso": {
+        "openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261219-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
           "links": [
             {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
+              "mirrorId": "lzu",
+              "name": "兰州大学镜像",
               "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261218-Media.iso",
+              "url": "https://mirror.lzu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Snapshot20261219-Media.iso",
               "dir": "latest"
             }
           ]
@@ -17753,15 +16757,15 @@
             }
           ]
         },
-        "openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261218-Media.iso": {
+        "openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261219-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
           "links": [
             {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
+              "mirrorId": "lzu",
+              "name": "兰州大学镜像",
               "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261218-Media.iso",
+              "url": "https://mirror.lzu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20261219-Media.iso",
               "dir": "latest"
             }
           ]
@@ -17805,15 +16809,15 @@
             }
           ]
         },
-        "openSUSE-Tumbleweed-NET-x86_64-Snapshot20261218-Media.iso": {
+        "openSUSE-Tumbleweed-NET-x86_64-Snapshot20261219-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
           "links": [
             {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
+              "mirrorId": "lzu",
+              "name": "兰州大学镜像",
               "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261218-Media.iso",
+              "url": "https://mirror.lzu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261219-Media.iso",
               "dir": "latest"
             }
           ]
@@ -17857,15 +16861,15 @@
             }
           ]
         },
-        "openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261218-Media.iso": {
+        "openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261219-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
           "links": [
             {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
+              "mirrorId": "lzu",
+              "name": "兰州大学镜像",
               "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261218-Media.iso",
+              "url": "https://mirror.lzu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Snapshot20261219-Media.iso",
               "dir": "latest"
             }
           ]
@@ -18039,15 +17043,28 @@
             }
           ]
         },
-        "openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261218-Media.iso": {
+        "openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261216-Media.iso": {
           "version": "latest",
           "arch": "x86_64",
           "links": [
             {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
+              "mirrorId": "huawei",
+              "name": "华为云镜像",
               "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261218-Media.iso",
+              "url": "https://mirrors.huaweicloud.com/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261216-Media.iso",
+              "dir": "latest"
+            }
+          ]
+        },
+        "openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261219-Media.iso": {
+          "version": "latest",
+          "arch": "x86_64",
+          "links": [
+            {
+              "mirrorId": "lzu",
+              "name": "兰州大学镜像",
+              "region": "cn",
+              "url": "https://mirror.lzu.edu.cn/opensuse/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Snapshot20261219-Media.iso",
               "dir": "latest"
             }
           ]
@@ -18403,15 +17420,28 @@
             }
           ]
         },
-        "TW-offline-installer-x86_64-Snapshot20261218.install.iso": {
+        "TW-offline-installer-x86_64-Snapshot20261216.install.iso": {
           "version": "latest",
           "arch": "x86_64",
           "links": [
             {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
+              "mirrorId": "huawei",
+              "name": "华为云镜像",
               "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/opensuse/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261218.install.iso",
+              "url": "https://mirrors.huaweicloud.com/opensuse/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261216.install.iso",
+              "dir": "latest"
+            }
+          ]
+        },
+        "TW-offline-installer-x86_64-Snapshot20261219.install.iso": {
+          "version": "latest",
+          "arch": "x86_64",
+          "links": [
+            {
+              "mirrorId": "lzu",
+              "name": "兰州大学镜像",
+              "region": "cn",
+              "url": "https://mirror.lzu.edu.cn/opensuse/tumbleweed/iso/TW-offline-installer-x86_64-Snapshot20261219.install.iso",
               "dir": "latest"
             }
           ]
@@ -22809,13 +21839,6 @@
               "dir": "latest"
             },
             {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/archlinux/iso/latest/archlinux-2026.12.01-x86_64.iso",
-              "dir": "latest"
-            },
-            {
               "mirrorId": "arch-official",
               "name": "官方源",
               "region": "global",
@@ -22948,13 +21971,6 @@
               "dir": "latest"
             },
             {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/archlinux/iso/latest/archlinux-x86_64.iso",
-              "dir": "latest"
-            },
-            {
               "mirrorId": "arch-official",
               "name": "官方源",
               "region": "global",
@@ -22986,6 +22002,27 @@
               "dir": "latest"
             },
             {
+              "mirrorId": "ustc",
+              "name": "中科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/gentoo/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261220T170102Z.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "aliyun",
+              "name": "阿里云镜像",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/gentoo/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261220T170102Z.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "tencent",
+              "name": "腾讯云镜像",
+              "region": "cn",
+              "url": "https://mirrors.cloud.tencent.com/gentoo/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261220T170102Z.iso",
+              "dir": "latest"
+            },
+            {
               "mirrorId": "huawei",
               "name": "华为云镜像",
               "region": "cn",
@@ -23004,6 +22041,13 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/gentoo/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261220T170102Z.iso",
+              "dir": "latest"
+            },
+            {
+              "mirrorId": "lzu",
+              "name": "兰州大学镜像",
+              "region": "cn",
+              "url": "https://mirror.lzu.edu.cn/gentoo/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261220T170102Z.iso",
               "dir": "latest"
             },
             {
@@ -23033,53 +22077,12 @@
               "region": "cn",
               "url": "https://mirrors.sdu.edu.cn/gentoo/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261220T170102Z.iso",
               "dir": "latest"
-            }
-          ]
-        },
-        "install-amd64-minimal-20261217T134558Z.iso": {
-          "version": "latest",
-          "arch": "x86_64",
-          "links": [
-            {
-              "mirrorId": "ustc",
-              "name": "中科大镜像",
-              "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/gentoo/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261217T134558Z.iso",
-              "dir": "latest"
             },
             {
-              "mirrorId": "aliyun",
-              "name": "阿里云镜像",
-              "region": "cn",
-              "url": "https://mirrors.aliyun.com/gentoo/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261217T134558Z.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "tencent",
-              "name": "腾讯云镜像",
-              "region": "cn",
-              "url": "https://mirrors.cloud.tencent.com/gentoo/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261217T134558Z.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "netease",
-              "name": "网易镜像",
-              "region": "cn",
-              "url": "https://mirrors.163.com/gentoo/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261217T134558Z.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "lzu",
-              "name": "兰州大学镜像",
-              "region": "cn",
-              "url": "https://mirror.lzu.edu.cn/gentoo/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261217T134558Z.iso",
-              "dir": "latest"
-            },
-            {
-              "mirrorId": "sohu",
-              "name": "搜狐镜像",
-              "region": "cn",
-              "url": "https://mirrors.sohu.com/gentoo/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261217T134558Z.iso",
+              "mirrorId": "gentoo-official",
+              "name": "官方源",
+              "region": "global",
+              "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261220T170102Z.iso",
               "dir": "latest"
             }
           ]
@@ -23139,6 +22142,13 @@
               "name": "哈工大镜像",
               "region": "cn",
               "url": "https://mirrors.hit.edu.cn/openwrt/releases/25.12.7/targets/x86/64/openwrt-25.12.7-x86-64-generic-ext4-combined-efi.img.gz",
+              "dir": "25.12.7"
+            },
+            {
+              "mirrorId": "sustech",
+              "name": "南科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.sustech.edu.cn/openwrt/releases/25.12.7/targets/x86/64/openwrt-25.12.7-x86-64-generic-ext4-combined-efi.img.gz",
               "dir": "25.12.7"
             },
             {
@@ -23204,6 +22214,13 @@
               "dir": "25.12.7"
             },
             {
+              "mirrorId": "sustech",
+              "name": "南科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.sustech.edu.cn/openwrt/releases/25.12.7/targets/x86/64/openwrt-25.12.7-x86-64-generic-ext4-combined.img.gz",
+              "dir": "25.12.7"
+            },
+            {
               "mirrorId": "openwrt-official",
               "name": "官方源",
               "region": "global",
@@ -23263,6 +22280,13 @@
               "name": "哈工大镜像",
               "region": "cn",
               "url": "https://mirrors.hit.edu.cn/openwrt/releases/25.12.7/targets/x86/64/openwrt-25.12.7-x86-64-generic-ext4-rootfs.img.gz",
+              "dir": "25.12.7"
+            },
+            {
+              "mirrorId": "sustech",
+              "name": "南科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.sustech.edu.cn/openwrt/releases/25.12.7/targets/x86/64/openwrt-25.12.7-x86-64-generic-ext4-rootfs.img.gz",
               "dir": "25.12.7"
             },
             {
@@ -23328,6 +22352,13 @@
               "dir": "25.12.7"
             },
             {
+              "mirrorId": "sustech",
+              "name": "南科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.sustech.edu.cn/openwrt/releases/25.12.7/targets/x86/64/openwrt-25.12.7-x86-64-generic-squashfs-combined-efi.img.gz",
+              "dir": "25.12.7"
+            },
+            {
               "mirrorId": "openwrt-official",
               "name": "官方源",
               "region": "global",
@@ -23387,6 +22418,13 @@
               "name": "哈工大镜像",
               "region": "cn",
               "url": "https://mirrors.hit.edu.cn/openwrt/releases/25.12.7/targets/x86/64/openwrt-25.12.7-x86-64-generic-squashfs-combined.img.gz",
+              "dir": "25.12.7"
+            },
+            {
+              "mirrorId": "sustech",
+              "name": "南科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.sustech.edu.cn/openwrt/releases/25.12.7/targets/x86/64/openwrt-25.12.7-x86-64-generic-squashfs-combined.img.gz",
               "dir": "25.12.7"
             },
             {
@@ -23452,62 +22490,17 @@
               "dir": "25.12.7"
             },
             {
+              "mirrorId": "sustech",
+              "name": "南科大镜像",
+              "region": "cn",
+              "url": "https://mirrors.sustech.edu.cn/openwrt/releases/25.12.7/targets/x86/64/openwrt-25.12.7-x86-64-generic-squashfs-rootfs.img.gz",
+              "dir": "25.12.7"
+            },
+            {
               "mirrorId": "openwrt-official",
               "name": "官方源",
               "region": "global",
               "url": "https://downloads.openwrt.org/releases/25.12.7/targets/x86/64/openwrt-25.12.7-x86-64-generic-squashfs-rootfs.img.gz",
-              "dir": "25.12.7"
-            }
-          ]
-        },
-        "openwrt-25.12.7-zynq-generic-avnet_zynq-zed-squashfs-sdcard.img.gz": {
-          "version": "25.12.7",
-          "arch": null,
-          "links": [
-            {
-              "mirrorId": "sustech",
-              "name": "南科大镜像",
-              "region": "cn",
-              "url": "https://mirrors.sustech.edu.cn/openwrt/releases/25.12.7/targets/zynq/generic/openwrt-25.12.7-zynq-generic-avnet_zynq-zed-squashfs-sdcard.img.gz",
-              "dir": "25.12.7"
-            }
-          ]
-        },
-        "openwrt-25.12.7-zynq-generic-digilent_zynq-zybo-squashfs-sdcard.img.gz": {
-          "version": "25.12.7",
-          "arch": null,
-          "links": [
-            {
-              "mirrorId": "sustech",
-              "name": "南科大镜像",
-              "region": "cn",
-              "url": "https://mirrors.sustech.edu.cn/openwrt/releases/25.12.7/targets/zynq/generic/openwrt-25.12.7-zynq-generic-digilent_zynq-zybo-squashfs-sdcard.img.gz",
-              "dir": "25.12.7"
-            }
-          ]
-        },
-        "openwrt-25.12.7-zynq-generic-digilent_zynq-zybo-z7-squashfs-sdcard.img.gz": {
-          "version": "25.12.7",
-          "arch": null,
-          "links": [
-            {
-              "mirrorId": "sustech",
-              "name": "南科大镜像",
-              "region": "cn",
-              "url": "https://mirrors.sustech.edu.cn/openwrt/releases/25.12.7/targets/zynq/generic/openwrt-25.12.7-zynq-generic-digilent_zynq-zybo-z7-squashfs-sdcard.img.gz",
-              "dir": "25.12.7"
-            }
-          ]
-        },
-        "openwrt-25.12.7-zynq-generic-xlnx_zynq-zc702-squashfs-sdcard.img.gz": {
-          "version": "25.12.7",
-          "arch": null,
-          "links": [
-            {
-              "mirrorId": "sustech",
-              "name": "南科大镜像",
-              "region": "cn",
-              "url": "https://mirrors.sustech.edu.cn/openwrt/releases/25.12.7/targets/zynq/generic/openwrt-25.12.7-zynq-generic-xlnx_zynq-zc702-squashfs-sdcard.img.gz",
               "dir": "25.12.7"
             }
           ]
@@ -27525,13 +26518,6 @@
               "region": "global",
               "url": "https://dl.rockylinux.org/pub/rocky/10.3/isos/x86_64/Rocky-10-latest-x86_64-boot.iso",
               "dir": "10.3"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/rocky/10.3/isos/x86_64/Rocky-10-latest-x86_64-boot.iso",
-              "dir": "10.3"
             }
           ]
         },
@@ -27600,13 +26586,6 @@
               "name": "官方源",
               "region": "global",
               "url": "https://dl.rockylinux.org/pub/rocky/10.3/isos/x86_64/Rocky-10-latest-x86_64-dvd.iso",
-              "dir": "10.3"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/rocky/10.3/isos/x86_64/Rocky-10-latest-x86_64-dvd.iso",
               "dir": "10.3"
             }
           ]
@@ -27677,13 +26656,6 @@
               "region": "global",
               "url": "https://dl.rockylinux.org/pub/rocky/10.3/isos/x86_64/Rocky-10-latest-x86_64-minimal.iso",
               "dir": "10.3"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/rocky/10.3/isos/x86_64/Rocky-10-latest-x86_64-minimal.iso",
-              "dir": "10.3"
             }
           ]
         },
@@ -27752,13 +26724,6 @@
               "name": "官方源",
               "region": "global",
               "url": "https://dl.rockylinux.org/pub/rocky/10.3/isos/x86_64/Rocky-10.3-20261112.0-x86_64-boot.iso",
-              "dir": "10.3"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/rocky/10.3/isos/x86_64/Rocky-10.3-20261112.0-x86_64-boot.iso",
               "dir": "10.3"
             }
           ]
@@ -27829,13 +26794,6 @@
               "region": "global",
               "url": "https://dl.rockylinux.org/pub/rocky/10.3/isos/x86_64/Rocky-10.3-20261112.0-x86_64-dvd1.iso",
               "dir": "10.3"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/rocky/10.3/isos/x86_64/Rocky-10.3-20261112.0-x86_64-dvd1.iso",
-              "dir": "10.3"
             }
           ]
         },
@@ -27904,13 +26862,6 @@
               "name": "官方源",
               "region": "global",
               "url": "https://dl.rockylinux.org/pub/rocky/10.3/isos/x86_64/Rocky-10.3-20261113.0-x86_64-minimal.iso",
-              "dir": "10.3"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/rocky/10.3/isos/x86_64/Rocky-10.3-20261113.0-x86_64-minimal.iso",
               "dir": "10.3"
             }
           ]
@@ -27981,13 +26932,6 @@
               "region": "global",
               "url": "https://dl.rockylinux.org/pub/rocky/10.3/isos/x86_64/Rocky-10.3-x86_64-boot.iso",
               "dir": "10.3"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/rocky/10.3/isos/x86_64/Rocky-10.3-x86_64-boot.iso",
-              "dir": "10.3"
             }
           ]
         },
@@ -28056,13 +27000,6 @@
               "name": "官方源",
               "region": "global",
               "url": "https://dl.rockylinux.org/pub/rocky/10.3/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso",
-              "dir": "10.3"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/rocky/10.3/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso",
               "dir": "10.3"
             }
           ]
@@ -28133,13 +27070,6 @@
               "region": "global",
               "url": "https://dl.rockylinux.org/pub/rocky/10.3/isos/x86_64/Rocky-10.3-x86_64-minimal.iso",
               "dir": "10.3"
-            },
-            {
-              "mirrorId": "mit",
-              "name": "MIT（国际）",
-              "region": "global",
-              "url": "https://mirrors.mit.edu/rocky/10.3/isos/x86_64/Rocky-10.3-x86_64-minimal.iso",
-              "dir": "10.3"
             }
           ]
         }
@@ -28199,13 +27129,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-amd64-memstick.img",
               "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-amd64-memstick.img",
-              "dir": "15.2"
             }
           ]
         },
@@ -28260,13 +27183,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-amd64-memstick.img.xz",
-              "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-amd64-memstick.img.xz",
               "dir": "15.2"
             }
           ]
@@ -28323,13 +27239,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-amd64-mini-memstick.img",
               "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-amd64-mini-memstick.img",
-              "dir": "15.2"
             }
           ]
         },
@@ -28384,13 +27293,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-amd64-mini-memstick.img.xz",
-              "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-amd64-mini-memstick.img.xz",
               "dir": "15.2"
             }
           ]
@@ -28447,13 +27349,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm-armv7-GENERICSD.img.xz",
               "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm-armv7-GENERICSD.img.xz",
-              "dir": "15.2"
             }
           ]
         },
@@ -28508,13 +27403,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-memstick.img",
-              "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-memstick.img",
               "dir": "15.2"
             }
           ]
@@ -28571,13 +27459,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-memstick.img.xz",
               "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-memstick.img.xz",
-              "dir": "15.2"
             }
           ]
         },
@@ -28632,13 +27513,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-mini-memstick.img",
-              "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-mini-memstick.img",
               "dir": "15.2"
             }
           ]
@@ -28695,13 +27569,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-mini-memstick.img.xz",
               "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-mini-memstick.img.xz",
-              "dir": "15.2"
             }
           ]
         },
@@ -28756,13 +27623,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-PINE64-LTS.img.xz",
-              "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-PINE64-LTS.img.xz",
               "dir": "15.2"
             }
           ]
@@ -28819,13 +27679,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-PINE64.img.xz",
               "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-PINE64.img.xz",
-              "dir": "15.2"
             }
           ]
         },
@@ -28880,13 +27733,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-PINEBOOK.img.xz",
-              "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-PINEBOOK.img.xz",
               "dir": "15.2"
             }
           ]
@@ -28943,13 +27789,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-ROCK64.img.xz",
               "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-ROCK64.img.xz",
-              "dir": "15.2"
             }
           ]
         },
@@ -29004,13 +27843,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-ROCKPRO64.img.xz",
-              "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-ROCKPRO64.img.xz",
               "dir": "15.2"
             }
           ]
@@ -29067,13 +27899,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-RPI.img.xz",
               "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-RPI.img.xz",
-              "dir": "15.2"
             }
           ]
         },
@@ -29128,13 +27953,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-riscv-riscv64-GENERICSD.img.xz",
-              "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-riscv-riscv64-GENERICSD.img.xz",
               "dir": "15.2"
             }
           ]
@@ -29191,13 +28009,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-riscv-riscv64-memstick.img",
               "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-riscv-riscv64-memstick.img",
-              "dir": "15.2"
             }
           ]
         },
@@ -29252,13 +28063,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-riscv-riscv64-memstick.img.xz",
-              "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-riscv-riscv64-memstick.img.xz",
               "dir": "15.2"
             }
           ]
@@ -29315,13 +28119,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-riscv-riscv64-mini-memstick.img",
               "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-riscv-riscv64-mini-memstick.img",
-              "dir": "15.2"
             }
           ]
         },
@@ -29377,13 +28174,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-riscv-riscv64-mini-memstick.img.xz",
               "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-riscv-riscv64-mini-memstick.img.xz",
-              "dir": "15.2"
             }
           ]
         },
@@ -29431,13 +28221,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-amd64-bootonly.iso",
-              "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-amd64-bootonly.iso",
               "dir": "15.2"
             }
           ]
@@ -29487,13 +28270,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-amd64-disc1.iso",
               "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-amd64-disc1.iso",
-              "dir": "15.2"
             }
           ]
         },
@@ -29541,13 +28317,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-amd64-dvd1.iso",
-              "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-amd64-dvd1.iso",
               "dir": "15.2"
             }
           ]
@@ -29597,13 +28366,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-bootonly.iso",
               "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-bootonly.iso",
-              "dir": "15.2"
             }
           ]
         },
@@ -29651,13 +28413,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-disc1.iso",
-              "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-disc1.iso",
               "dir": "15.2"
             }
           ]
@@ -29707,13 +28462,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-dvd1.iso",
               "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-dvd1.iso",
-              "dir": "15.2"
             }
           ]
         },
@@ -29761,13 +28509,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-powerpc-powerpc64-bootonly.iso",
-              "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-powerpc-powerpc64-bootonly.iso",
               "dir": "15.2"
             }
           ]
@@ -29817,13 +28558,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-powerpc-powerpc64-disc1.iso",
               "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-powerpc-powerpc64-disc1.iso",
-              "dir": "15.2"
             }
           ]
         },
@@ -29871,13 +28605,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-powerpc-powerpc64le-bootonly.iso",
-              "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-powerpc-powerpc64le-bootonly.iso",
               "dir": "15.2"
             }
           ]
@@ -29927,13 +28654,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-powerpc-powerpc64le-disc1.iso",
               "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-powerpc-powerpc64le-disc1.iso",
-              "dir": "15.2"
             }
           ]
         },
@@ -29981,13 +28701,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-riscv-riscv64-bootonly.iso",
-              "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-riscv-riscv64-bootonly.iso",
               "dir": "15.2"
             }
           ]
@@ -30037,13 +28750,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-riscv-riscv64-disc1.iso",
               "dir": "15.2"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-riscv-riscv64-disc1.iso",
-              "dir": "15.2"
             }
           ]
         },
@@ -30063,13 +28769,6 @@
               "name": "火山引擎镜像",
               "region": "cn",
               "url": "https://mirrors.volces.com/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RC2-powerpc-powerpc64le-disc1.iso",
-              "dir": "15.2"
-            },
-            {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RC2-powerpc-powerpc64le-disc1.iso",
               "dir": "15.2"
             }
           ]
@@ -30091,13 +28790,6 @@
               "region": "cn",
               "url": "https://mirrors.volces.com/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RC2-riscv-riscv64-bootonly.iso",
               "dir": "15.2"
-            },
-            {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RC2-riscv-riscv64-bootonly.iso",
-              "dir": "15.2"
             }
           ]
         },
@@ -30117,13 +28809,6 @@
               "name": "火山引擎镜像",
               "region": "cn",
               "url": "https://mirrors.volces.com/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RC2-riscv-riscv64-disc1.iso",
-              "dir": "15.2"
-            },
-            {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RC2-riscv-riscv64-disc1.iso",
               "dir": "15.2"
             }
           ]
@@ -30145,13 +28830,6 @@
               "region": "cn",
               "url": "https://mirrors.volces.com/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RC2-riscv-riscv64-GENERICSD.img.xz",
               "dir": "15.2"
-            },
-            {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RC2-riscv-riscv64-GENERICSD.img.xz",
-              "dir": "15.2"
             }
           ]
         },
@@ -30171,13 +28849,6 @@
               "name": "火山引擎镜像",
               "region": "cn",
               "url": "https://mirrors.volces.com/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RC2-riscv-riscv64-memstick.img",
-              "dir": "15.2"
-            },
-            {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RC2-riscv-riscv64-memstick.img",
               "dir": "15.2"
             }
           ]
@@ -30199,13 +28870,6 @@
               "region": "cn",
               "url": "https://mirrors.volces.com/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RC2-riscv-riscv64-memstick.img.xz",
               "dir": "15.2"
-            },
-            {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RC2-riscv-riscv64-memstick.img.xz",
-              "dir": "15.2"
             }
           ]
         },
@@ -30226,13 +28890,6 @@
               "region": "cn",
               "url": "https://mirrors.volces.com/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RC2-riscv-riscv64-mini-memstick.img",
               "dir": "15.2"
-            },
-            {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RC2-riscv-riscv64-mini-memstick.img",
-              "dir": "15.2"
             }
           ]
         },
@@ -30252,13 +28909,6 @@
               "name": "火山引擎镜像",
               "region": "cn",
               "url": "https://mirrors.volces.com/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RC2-riscv-riscv64-mini-memstick.img.xz",
-              "dir": "15.2"
-            },
-            {
-              "mirrorId": "nju",
-              "name": "南京大学镜像",
-              "region": "cn",
-              "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RC2-riscv-riscv64-mini-memstick.img.xz",
               "dir": "15.2"
             }
           ]
@@ -30315,13 +28965,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-memstick.img",
               "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-memstick.img",
-              "dir": "15.1"
             }
           ]
         },
@@ -30376,13 +29019,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-memstick.img.xz",
-              "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-memstick.img.xz",
               "dir": "15.1"
             }
           ]
@@ -30439,13 +29075,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-mini-memstick.img",
               "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-mini-memstick.img",
-              "dir": "15.1"
             }
           ]
         },
@@ -30500,13 +29129,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-mini-memstick.img.xz",
-              "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-mini-memstick.img.xz",
               "dir": "15.1"
             }
           ]
@@ -30563,13 +29185,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm-armv7-GENERICSD.img.xz",
               "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm-armv7-GENERICSD.img.xz",
-              "dir": "15.1"
             }
           ]
         },
@@ -30624,13 +29239,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-memstick.img",
-              "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-memstick.img",
               "dir": "15.1"
             }
           ]
@@ -30687,13 +29295,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-memstick.img.xz",
               "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-memstick.img.xz",
-              "dir": "15.1"
             }
           ]
         },
@@ -30748,13 +29349,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-mini-memstick.img",
-              "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-mini-memstick.img",
               "dir": "15.1"
             }
           ]
@@ -30811,13 +29405,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-mini-memstick.img.xz",
               "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-mini-memstick.img.xz",
-              "dir": "15.1"
             }
           ]
         },
@@ -30872,13 +29459,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-PINE64-LTS.img.xz",
-              "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-PINE64-LTS.img.xz",
               "dir": "15.1"
             }
           ]
@@ -30935,13 +29515,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-PINE64.img.xz",
               "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-PINE64.img.xz",
-              "dir": "15.1"
             }
           ]
         },
@@ -30996,13 +29569,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-PINEBOOK.img.xz",
-              "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-PINEBOOK.img.xz",
               "dir": "15.1"
             }
           ]
@@ -31059,13 +29625,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-ROCK64.img.xz",
               "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-ROCK64.img.xz",
-              "dir": "15.1"
             }
           ]
         },
@@ -31120,13 +29679,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-ROCKPRO64.img.xz",
-              "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-ROCKPRO64.img.xz",
               "dir": "15.1"
             }
           ]
@@ -31183,13 +29735,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-RPI.img.xz",
               "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-RPI.img.xz",
-              "dir": "15.1"
             }
           ]
         },
@@ -31244,13 +29789,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-riscv-riscv64-GENERICSD.img.xz",
-              "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-riscv-riscv64-GENERICSD.img.xz",
               "dir": "15.1"
             }
           ]
@@ -31307,13 +29845,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-riscv-riscv64-memstick.img",
               "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-riscv-riscv64-memstick.img",
-              "dir": "15.1"
             }
           ]
         },
@@ -31368,13 +29899,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-riscv-riscv64-memstick.img.xz",
-              "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-riscv-riscv64-memstick.img.xz",
               "dir": "15.1"
             }
           ]
@@ -31431,13 +29955,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-riscv-riscv64-mini-memstick.img",
               "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-riscv-riscv64-mini-memstick.img",
-              "dir": "15.1"
             }
           ]
         },
@@ -31493,13 +30010,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-riscv-riscv64-mini-memstick.img.xz",
               "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-riscv-riscv64-mini-memstick.img.xz",
-              "dir": "15.1"
             }
           ]
         },
@@ -31547,13 +30057,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-bootonly.iso",
-              "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-bootonly.iso",
               "dir": "15.1"
             }
           ]
@@ -31603,13 +30106,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-disc1.iso",
               "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-disc1.iso",
-              "dir": "15.1"
             }
           ]
         },
@@ -31657,13 +30153,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso",
-              "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso",
               "dir": "15.1"
             }
           ]
@@ -31713,13 +30202,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-bootonly.iso",
               "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-bootonly.iso",
-              "dir": "15.1"
             }
           ]
         },
@@ -31767,13 +30249,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-disc1.iso",
-              "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-disc1.iso",
               "dir": "15.1"
             }
           ]
@@ -31823,13 +30298,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-dvd1.iso",
               "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-dvd1.iso",
-              "dir": "15.1"
             }
           ]
         },
@@ -31877,13 +30345,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-powerpc-powerpc64-bootonly.iso",
-              "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-powerpc-powerpc64-bootonly.iso",
               "dir": "15.1"
             }
           ]
@@ -31933,13 +30394,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-powerpc-powerpc64-disc1.iso",
               "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-powerpc-powerpc64-disc1.iso",
-              "dir": "15.1"
             }
           ]
         },
@@ -31987,13 +30441,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-powerpc-powerpc64le-bootonly.iso",
-              "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-powerpc-powerpc64le-bootonly.iso",
               "dir": "15.1"
             }
           ]
@@ -32043,13 +30490,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-powerpc-powerpc64le-disc1.iso",
               "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-powerpc-powerpc64le-disc1.iso",
-              "dir": "15.1"
             }
           ]
         },
@@ -32098,13 +30538,6 @@
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-riscv-riscv64-bootonly.iso",
               "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-riscv-riscv64-bootonly.iso",
-              "dir": "15.1"
             }
           ]
         },
@@ -32152,13 +30585,6 @@
               "name": "南京大学镜像",
               "region": "cn",
               "url": "https://mirrors.nju.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-riscv-riscv64-disc1.iso",
-              "dir": "15.1"
-            },
-            {
-              "mirrorId": "freebsd-official",
-              "name": "官方源",
-              "region": "global",
-              "url": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-riscv-riscv64-disc1.iso",
               "dir": "15.1"
             }
           ]

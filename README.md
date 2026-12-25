@@ -66,6 +66,6 @@ server/
 
 ## 许可
 
-[MIT License](./LICENSE)
+[MITNC-1.0（MIT + NO CLAUDE License）](./LICENSE)
 
 注意：本站仅提供指向官方/教育网镜像的下载导航，不存储任何文件；各发行版名称与镜像内容归其各自项目所有。

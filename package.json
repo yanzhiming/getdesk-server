@@ -2,7 +2,7 @@
   "name": "getdesk-server",
   "version": "0.1.0",
   "private": true,
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "scripts": {
     "dev": "node --watch index.js",

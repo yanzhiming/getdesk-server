@@ -1,26 +1,30 @@
-# getdesk 版本数据流水线
-# 1) push 触发：代码更新后立即刷新一次数据
-# 2) 定时触发：每天 21:30 UTC（北京时间 05:30）自动更新，与原进程内 cron 同时段
-# 数据有变化时由机器人身份提交并推回 main（提交带 [ci skip] 防循环触发）
-main:
+ref::
   push:
-    - name: getdesk-data-update
-      runner:
-        tags: cnb:arch:amd64
-        cpus: 2
-      timeout: 30m
+    github_sync:
+      imports:
+        - https://cnb.cool/FlatpakCN/config-vault/-/blob/main/github.yml
       stages:
-        - name: update-data
-          image: node:22
-          script: bash scripts/pipeline-update.sh
+        - name: 同步到 GitHub
+          image: tencentcom/git-sync
+          settings:
+            target_url: https://github.com/yanzhiming/getdesk-server.git
+            auth_type: https
+            username: ${GITHUB_USERNAME}
+            password: ${GITHUB_TOKEN}
+            force: true
+            push_tags: true
 
-  "crontab: 30 21 * * *":
-    - name: getdesk-data-update
-      runner:
-        tags: cnb:arch:amd64
-        cpus: 2
-      timeout: 30m
+  tag_push:
+    github_sync:
+      imports:
+        - https://cnb.cool/FlatpakCN/config-vault/-/blob/main/github.yml
       stages:
-        - name: update-data
-          image: node:22
-          script: bash scripts/pipeline-update.sh
+        - name: 同步标签到 GitHub
+          image: tencentcom/git-sync
+          settings:
+            target_url: https://github.com/yanzhiming/getdesk-server.git
+            auth_type: https
+            username: ${GITHUB_USERNAME}
+            password: ${GITHUB_TOKEN}
+            force: true
+            push_tags: true

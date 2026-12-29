@@ -230,7 +230,7 @@ export class MemoryRepository {
     return art.mirrors.filter((m) => !this.isBlocked('binding', m.bindingId) && !this.isBlocked('binding', m.url));
   }
 
-  resolveArtifact(artifactId, { publicationId = null, nowMs = Date.now() } = {}) {
+  resolveArtifact(artifactId, { publicationId = null, bindingId = null, nowMs = Date.now() } = {}) {
     if (publicationId && this.activePubId && publicationId !== this.activePubId) {
       return { status: 409, body: { action: 'unavailable', reason: 'stale_publication', message: '版本已更新，请刷新页面。' } };
     }
@@ -274,6 +274,7 @@ export class MemoryRepository {
     // 3. Identity match + probe status + freshness + validUntil
     const candidates = [];
     for (const m of art.mirrors ?? []) {
+      if (bindingId && m.bindingId !== bindingId) continue;
       if (this.isBlocked('binding', m.bindingId) || this.isBlocked('binding', m.url)) continue;
       if (m.linkKind !== 'direct_file' && m.linkKind !== 'compressed_archive') continue;
 
@@ -311,12 +312,14 @@ export class MemoryRepository {
     return {
       status: 200,
       body: {
-        action: 'official_page',
-        reason: 'no_fresh_verified_mirror',
+        action: bindingId ? 'unavailable' : 'official_page',
+        reason: bindingId ? 'selected_mirror_unavailable' : 'no_fresh_verified_mirror',
         artifactId,
         directUrl: null,
         officialUrl: art.officialUrl,
-        message: '暂无 24 小时内有效探测且身份匹配的镜像，请前往官方入口下载。',
+        message: bindingId
+          ? '所选镜像目前无法确认可用，请重新选源或前往官方入口。'
+          : '暂无 24 小时内有效探测且身份匹配的镜像，请前往官方入口下载。',
       },
     };
   }

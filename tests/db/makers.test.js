@@ -381,6 +381,12 @@ test('Cloud Function catch-all serves public API and protects internal write rou
   const fixture = await buildFixture();
   const { publication, items, distroRows, picked, healthRows } = fixture;
   const artifactId = picked.art.id;
+  const alternate = new URL(picked.loc.url);
+  alternate.hostname = 'alternate-mirror.example.test';
+  const alternateUrl = alternate.href;
+  picked.art.locations.push({ ...picked.loc, url: alternateUrl, bindingId: 'alternate-binding' });
+  healthRows.push({ ...healthRows[0], url: alternateUrl, normalized_url: alternateUrl });
+
   const mock = installMockFetch(apiRoutes({ publication, items, distroRows, healthRows }));
   try {
     const list = await apiFunction({ request: new Request('https://app.test/api/distros'), env: ENV });
@@ -402,6 +408,25 @@ test('Cloud Function catch-all serves public API and protects internal write rou
     assert.equal(resolve.status, 200);
     const resolveBody = await resolve.json();
     assert.equal(resolveBody.action, 'direct');
+    assert.equal(resolveBody.directUrl, picked.loc.url);
+
+    const selected = await apiFunction({
+      request: new Request(`https://app.test/api/artifacts/${artifactId}/resolve?publication=${publication.id}&binding=alternate-binding`),
+      env: ENV,
+    });
+    assert.equal(selected.status, 200);
+    const selectedBody = await selected.json();
+    assert.equal(selectedBody.directUrl, alternateUrl);
+    assert.equal(selectedBody.bindingId, 'alternate-binding');
+
+    const invalidSelection = await apiFunction({
+      request: new Request(`https://app.test/api/artifacts/${artifactId}/resolve?binding=unknown-binding`),
+      env: ENV,
+    });
+    const invalidBody = await invalidSelection.json();
+    assert.equal(invalidBody.action, 'unavailable');
+    assert.equal(invalidBody.reason, 'selected_mirror_unavailable');
+    assert.equal(invalidBody.directUrl, null);
 
     const unauthorized = await apiFunction({
       request: new Request('https://app.test/api/internal/runs', {

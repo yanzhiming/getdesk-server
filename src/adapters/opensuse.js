@@ -9,13 +9,12 @@ import {
   makeUnavailableTrack,
   makeRelease,
   makeArtifact,
-  fetchDir,
   fetchDigests,
   extractHrefs,
 } from './_helpers.js';
 
 const LEAP_PAGE = 'https://get.opensuse.org/leap/';
-const TW_ISO_DIR = 'https://download.opensuse.org/tumbleweed/iso/';
+const TW_PAGE = 'https://get.opensuse.org/tumbleweed/';
 
 export default {
   slug: 'opensuse',
@@ -29,32 +28,42 @@ export default {
   async discover(ctx) {
     // Leap track
     let leapTrack;
-    const leapObs = await ctx.http.getText(LEAP_PAGE, { allowedHosts: ['get.opensuse.org', 'download.opensuse.org'] });
+    let leapObs = await ctx.http.getText(LEAP_PAGE, { allowedHosts: ['get.opensuse.org', 'download.opensuse.org'] });
+    let leapSource = LEAP_PAGE;
+    if (leapObs.ok) {
+      const versionPath = extractHrefs(leapObs.text, /^\/leap\/[\d.]+\/$/)
+        .sort((a, b) => compareVersions(b.split('/')[2], a.split('/')[2]))[0];
+      if (versionPath) {
+        leapSource = new URL(versionPath, LEAP_PAGE).href;
+        leapObs = await ctx.http.getText(leapSource, { allowedHosts: ['get.opensuse.org'] });
+      }
+    }
     if (!leapObs.ok) {
       leapTrack = makeUnavailableTrack('leap', 'openSUSE Leap', leapObs.error || `HTTP ${leapObs.status}`);
     } else {
-      const isoHrefs = extractHrefs(leapObs.text, /Leap-[\d.]+-(?:offline|online)-installer-(?:x86_64|aarch64)\.install\.iso$/i);
+      const isoHrefs = extractHrefs(leapObs.text, /^https:\/\/download\.opensuse\.org\/distribution\/leap\/.+\.iso$/);
       const byVer = new Map();
       for (const href of isoHrefs) {
         const filename = href.split('/').pop();
-        const m = filename.match(/^Leap-([\d.]+)-(offline|online)-installer-(x86_64|aarch64)\.install\.iso$/i);
-        if (!m) continue;
-        const [, ver, mode, arch] = m;
-        const isOffline = mode.toLowerCase() === 'offline';
-        const checksumUrl = isOffline ? `${href}.sha512` : `${href}.sha256`;
+        const installer = filename.match(/^Leap-([\d.]+)-(offline|online)-installer-(x86_64|aarch64|ppc64le|s390x)\.install\.iso$/);
+        const appliance = filename.match(/^Leap-([\d.]+)-(Immutable|OEM)\.(x86_64|aarch64)-([\w-]+)\.iso$/);
+        if (!installer && !appliance) continue;
+        const [, ver, mode, arch, profile] = installer || appliance;
+        const isOffline = mode !== 'online';
+        const checksumUrl = href + (appliance ? '.sha256' : '.sha512');
         const digests = await fetchDigests(ctx, checksumUrl, filename, {
           allowedHosts: ['download.opensuse.org', 'get.opensuse.org'],
-          defaultAlgorithm: isOffline ? 'sha512' : 'sha256',
+          defaultAlgorithm: appliance ? 'sha256' : 'sha512',
         });
         if (!byVer.has(ver)) byVer.set(ver, []);
         byVer.get(ver).push(makeArtifact({
-          variant: isOffline ? '离线完整安装包' : '网络安装引导盘',
+          variant: appliance ? mode + ' · ' + profile : isOffline ? '离线完整安装包' : '网络安装引导盘',
           archRaw: arch,
           medium: isOffline ? 'offline_iso' : 'online_iso',
           filename,
           digests,
-          auxLinks: { checksumUrl, signatureUrl: isOffline ? `${href}.sha512.asc` : `${href}.sha256.asc` },
-          locations: [{ mirrorCode: 'opensuse-official', url: href, linkKind: 'direct_file', evidence: LEAP_PAGE }],
+          auxLinks: { checksumUrl, signatureUrl: leapObs.text.includes(checksumUrl + '.asc') ? checksumUrl + '.asc' : null },
+          locations: [{ mirrorCode: 'opensuse-official', url: href, linkKind: 'direct_file', evidence: leapSource }],
           requiredPathSegments: [ver],
         }));
       }
@@ -70,7 +79,7 @@ export default {
           channel: 'stable',
           supportKind: 'standard',
           artifacts,
-          evidence: { sourceUrl: LEAP_PAGE, fetchedAt: leapObs.checkedAt, locator: 'leap_iso_links' },
+          evidence: { sourceUrl: leapSource, fetchedAt: leapObs.checkedAt, locator: 'leap_iso_links' },
         }));
 
       leapTrack = releases.length
@@ -80,22 +89,24 @@ export default {
 
     // Tumbleweed track
     let twTrack;
-    const twListing = await fetchDir(ctx, TW_ISO_DIR, { allowedHosts: ['download.opensuse.org'] });
+    const twListing = await ctx.http.getText(TW_PAGE, { allowedHosts: ['get.opensuse.org'] });
     if (!twListing.ok) {
-      twTrack = makeUnavailableTrack('tumbleweed', 'openSUSE Tumbleweed', twListing.obs.error || `HTTP ${twListing.obs.status}`);
+      twTrack = makeUnavailableTrack('tumbleweed', 'openSUSE Tumbleweed', twListing.error || `HTTP ${twListing.obs.status}`);
     } else {
       const twArtifacts = [];
-      for (const f of twListing.files) {
-        const m = f.match(/^openSUSE-Tumbleweed-(DVD|NET)-(x86_64|aarch64)-Current\.iso$/i);
-        if (!m) continue;
-        const isDvd = m[1].toUpperCase() === 'DVD';
+      for (const url of extractHrefs(twListing.text, /^https:\/\/download\.opensuse\.org\/.+\.iso$/)) {
+        const filename = url.split('/').pop();
+        const current = filename.match(/^openSUSE-Tumbleweed-(?:LegacyX86-)?(DVD|NET|GNOME-Live|KDE-Live|XFCE-Live|Rescue-CD)-(x86_64|aarch64|i586|ppc64le|s390x)-Current\.iso$/);
+        const oem = filename.match(/^Tumbleweed-OEM\.(x86_64)-(GNOME|KDE)\.iso$/);
+        if (!current && !oem) continue;
+        const kind = current?.[1];
+        const checksumUrl = ['.sha256', '.sha512'].map(ext => url + ext).find(u => twListing.text.includes(u));
         twArtifacts.push(makeArtifact({
-          variant: isDvd ? 'DVD 离线安装' : 'NET 网络安装',
-          archRaw: m[2],
-          medium: isDvd ? 'dvd_iso' : 'netinst_iso',
-          filename: f,
-          auxLinks: { checksumUrl: twListing.files.includes(`${f}.sha256`) ? `${TW_ISO_DIR}${f}.sha256` : null },
-          locations: [{ mirrorCode: 'opensuse-official', url: `${TW_ISO_DIR}${f}`, linkKind: 'direct_file', evidence: TW_ISO_DIR }],
+          variant: oem ? 'OEM · ' + oem[2] : kind === 'DVD' ? 'DVD 离线安装' : kind === 'NET' ? 'NET 网络安装' : kind,
+          archRaw: current?.[2] ?? oem[1],
+          medium: oem ? 'desktop_iso' : kind === 'DVD' ? 'dvd_iso' : kind === 'NET' ? 'netinst_iso' : 'live_iso',
+          filename, auxLinks: { checksumUrl },
+          locations: [{ mirrorCode: 'opensuse-official', url, linkKind: 'direct_file', evidence: TW_PAGE }],
           requiredPathSegments: ['tumbleweed', 'iso'],
         }));
       }
@@ -106,15 +117,15 @@ export default {
             status: 'complete',
             coverage: { scoped: true },
             releases: [makeRelease({
-              versionKey: 'tumbleweed',
+              versionKey: 'Tumbleweed (rolling)',
               versionRaw: 'Tumbleweed (rolling)',
               series: 'tumbleweed',
               buildKey: 'current',
               channel: 'stable',
               supportKind: 'rolling',
               artifacts: twArtifacts,
-              entrypoints: [{ kind: 'directory', url: TW_ISO_DIR, requiresLogin: false }],
-              evidence: { sourceUrl: TW_ISO_DIR, fetchedAt: twListing.obs.checkedAt, locator: 'directory_listing' },
+              entrypoints: [{ kind: 'release_page', url: TW_PAGE, requiresLogin: false }],
+              evidence: { sourceUrl: TW_PAGE, fetchedAt: twListing.checkedAt, locator: 'tumbleweed_iso_links' },
             })],
           })
         : makeUnavailableTrack('tumbleweed', 'openSUSE Tumbleweed', 'no Tumbleweed ISO found');

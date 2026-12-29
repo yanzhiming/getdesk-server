@@ -34,7 +34,7 @@ export default {
     const releases = [];
     for (const ver of topVers) {
       const artifacts = [];
-      for (const arch of ['amd64', 'arm64']) {
+      for (const arch of ['amd64', 'arm64', 'loong64', 'riscv64']) {
         const dirUrl = `${BASE}${ver}/${arch}/`;
         const listing = await fetchDir(ctx, dirUrl, { allowedHosts: ['cdimage.deepin.com'] });
         if (!listing.ok) continue;

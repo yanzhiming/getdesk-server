@@ -71,3 +71,45 @@ for (const [slug, check] of CASES) {
     check(active.releases[0], active, res);
   });
 }
+
+test('Fedora keeps atomic names across releases and separates Spins and Labs', async () => {
+  const { tracks } = await ADAPTERS.fedora.discover(makeOfflineCtx());
+  const [current, previous] = tracks[0].releases;
+  for (const name of ['Sway Atomic', 'Budgie Atomic', 'Silverblue', 'Kinoite', 'COSMIC Atomic', 'Xfce（Spin）', 'Security（Labs）']) {
+    assert.ok(current.artifacts.some(a => a.variant.startsWith(name)), name);
+  }
+  for (const name of ['Sericea', 'Onyx']) {
+    assert.ok(previous.artifacts.some(a => a.variant.startsWith(name)), name);
+  }
+  assert.ok(current.artifacts.every(a => !/Server|Everything|IoT|netinst/.test(a.filename)));
+});
+
+test('Debian Live includes lightweight desktops and Junior', async () => {
+  const { tracks } = await ADAPTERS.debian.discover(makeOfflineCtx());
+  const live = tracks.find(t => t.code === 'live').releases[0];
+  for (const name of ['lxde', 'lxqt', 'debian-junior']) {
+    assert.ok(live.artifacts.some(a => a.filename.endsWith('-' + name + '.iso')), name);
+  }
+});
+
+test('official desktop variants remain distinct across architecture and delivery method', async () => {
+  const discover = async slug => (await ADAPTERS[slug].discover(makeOfflineCtx())).tracks;
+  const [leap, rolling] = await discover('opensuse');
+  assert.equal(leap.releases[0].artifacts.length, 15);
+  assert.equal(rolling.releases[0].artifacts.length, 20);
+  assert.equal(leap.releases[0].artifacts.filter(a => a.variant.startsWith('Immutable')).length, 5);
+  const ubuntu = await discover('ubuntu');
+  assert.deepEqual(ubuntu[0].releases[0].artifacts.map(a => a.arch).sort(), ['arm64', 'riscv64', 'x86_64', 'x86_64']);
+  assert.equal(ubuntu.find(t => t.code === 'xubuntu').releases[0].artifacts.filter(a => a.variant === 'Minimal').length, 2);
+  const kali = (await discover('kali-linux'))[0].releases[0];
+  assert.equal(kali.entrypoints.filter(e => e.url.endsWith('.iso.torrent')).length, 4);
+  assert.ok(kali.artifacts.every(a => a.filename.endsWith('.iso')));
+  const images = (await discover('bazzite')).find(t => t.code === 'stable').releases[0].artifacts;
+  assert.equal(images.length, 10);
+  assert.ok(images.every(a => a.digests.some(d => d.algorithm === 'sha256')));
+  assert.equal((await discover('zorin-os'))[0].releases[0].artifacts.length, 3);
+  assert.equal((await discover('gxde-os'))[0].releases[0].artifacts.length, 6);
+  assert.equal((await discover('deepin'))[0].releases[0].artifacts.length, 4);
+  assert.equal((await discover('linuxfx'))[0].releases[0].artifacts.length, 1);
+  assert.equal((await discover('linux-mint'))[1].releases[1].artifacts.length, 2);
+});

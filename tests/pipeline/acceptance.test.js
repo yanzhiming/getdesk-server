@@ -62,7 +62,7 @@ test('empty baseline, migration and subsequent run produce consistent file ident
 
 test('current aliases and SourceForge preserve all candidate files without broad exceptions', async()=>{
   const result = await run({prevState:{},catalogPath:null});
-  for (const [slug,count] of [['mx-linux',2],['debian',1],['void-linux',14]]) {
+  for (const [slug,count] of [['mx-linux',2],['debian',23],['void-linux',14]]) {
     const a = files(result.repo.getDistro(slug));
     assert.equal(a.length,count);
     assert.ok(a.every(f=>f.locations.every(l=>new URL(l.url).protocol==='https:')));
@@ -106,11 +106,12 @@ test('Ubuntu waits with virtual clock, saves daily deferral and resumes without 
     assert.equal(calls.length,1);
     time+=86400000;
     assert.equal((await collect(1)).status,'complete');
-    assert.equal(calls.length,2);
+    assert.equal(calls.length,3);
+    assert.equal(calls[2][1], 'https://cdimage.ubuntu.com/releases/26.10/release/');
     assert.ok(calls[1][1].endsWith('26.10/'));
     time+=86400000;
     assert.equal((await collect(10)).status,'complete');
-    assert.equal(calls[3][0]-calls[2][0],60000);
+    assert.equal(calls[4][0]-calls[3][0],60000);
   } finally {
     rmSync(dir,{recursive:true,force:true});
   }

@@ -2,7 +2,9 @@ import { compareVersions } from '../core/version.js';
 import { makeTrackResult, makeUnavailableTrack, makeRelease, makeArtifact, fetchDir, fetchDigests } from './_helpers.js';
 
 const ROOT = 'https://iso.builds.garudalinux.org/iso/garuda/';
-const EDITIONS = [['dr460nized', 'Dr460nized'], ['gnome', 'GNOME'], ['xfce', 'Xfce'], ['kde-lite', 'KDE Lite']];
+const EDITIONS = [['dr460nized', 'Dr460nized'], ['gnome', 'GNOME'], ['xfce', 'Xfce'], ['kde-lite', 'KDE Lite'],
+  ['dr460nized-gaming', 'Dr460nized Gaming'], ['cinnamon', 'Cinnamon'], ['hyprland', 'Hyprland'],
+  ['i3', 'i3'], ['mokka', 'Mokka'], ['sway', 'Sway']];
 export default {
   slug: 'garuda', name: 'Garuda Linux',
   tracks: EDITIONS.map(([code, label]) => ({ code, label: `Garuda ${label}`, model: 'rolling' })),

@@ -42,7 +42,10 @@ export function createApiHandler({ repo, internalToken = null }) {
     const resolveMatch = cleanPath.match(/^\/api\/artifacts\/([^/]+)\/resolve$/);
     if (m === 'GET' && resolveMatch) {
       const artifactId = decodeURIComponent(resolveMatch[1]);
-      const res = await repo.resolveArtifact(artifactId, { publicationId: query.publication ?? null });
+      const res = await repo.resolveArtifact(artifactId, {
+        publicationId: query.publication ?? null,
+        bindingId: query.binding ?? null,
+      });
       return { status: res.status, headers: { 'Cache-Control': 'no-store' }, body: res.body };
     }
 

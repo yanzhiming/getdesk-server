@@ -1,3 +1,4 @@
+import { DEBIAN_LIVE } from '../../src/adapters/_desktopVariants.js';
 import { USTC, listDir, buildFile, top2ByMajor } from '../lib.js';
 
 export default async function () {
@@ -26,10 +27,7 @@ export default async function () {
         const dirPath = `${root}${newest}-live/amd64/iso-hybrid/`;
         const { files } = await listDir(USTC, dirPath);
         // 文件名格式: debian-live-13.6.0-amd64-gnome.iso（架构在前、桌面在后）
-        for (const [desk, label] of [
-          ['gnome', 'GNOME'], ['kde', 'KDE Plasma'], ['xfce', 'XFCE'],
-          ['cinnamon', 'Cinnamon'], ['mate', 'MATE'],
-        ]) {
+        for (const [desk, label] of DEBIAN_LIVE) {
           const iso = files.find((f) => f.endsWith(`-amd64-${desk}.iso`));
           if (iso) ver.files.push(buildFile({
             variant: `Live (${label} 桌面)`, arch: 'amd64',

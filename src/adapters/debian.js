@@ -1,3 +1,4 @@
+import { DEBIAN_LIVE } from './_desktopVariants.js';
 /**
  * Debian adapter.
  * - Strictly separates netinst_iso, dvd_iso, and live_iso (fixes old "DVD (netinst)" mislabel).
@@ -30,11 +31,10 @@ export default {
     let detectedVersion = null;
     let evidenceAt = null;
 
-    const specs = [
-      ['amd64/iso-cd/', 'netinst 网络安装', 'amd64', 'netinst_iso', /^debian-(\d+\.\d+\.\d+)-amd64-netinst\.iso$/],
-      ['arm64/iso-cd/', 'netinst 网络安装', 'arm64', 'netinst_iso', /^debian-(\d+\.\d+\.\d+)-arm64-netinst\.iso$/],
-      ['amd64/iso-dvd/', 'DVD-1 完整安装盘', 'amd64', 'dvd_iso', /^debian-(\d+\.\d+\.\d+)-amd64-DVD-1\.iso$/],
-    ];
+    const specs = ['amd64', 'arm64', 'armhf', 'ppc64el', 'riscv64', 's390x'].flatMap(arch => [
+      [arch + '/iso-cd/', 'netinst 网络安装', arch, 'netinst_iso', /^debian-([\d.]+)-[\w]+-netinst\.iso$/],
+      [arch + '/iso-dvd/', 'DVD-1 完整安装盘', arch, 'dvd_iso', /^debian-([\d.]+)-[\w]+-DVD-1\.iso$/],
+    ]);
 
     for (const [sub, variant, arch, medium, re] of specs) {
       const dirUrl = `${CURRENT_ROOT}/${sub}`;
@@ -44,7 +44,11 @@ export default {
         continue;
       }
       const match = listing.files.map((f) => ({ f, m: f.match(re) })).find((x) => x.m);
-      if (!match) continue;
+      if (!match || !match.f.includes('-' + arch + '-')) continue;
+      if (detectedVersion && detectedVersion !== match.m[1]) {
+        errors.push(sub + ' version mismatch');
+        continue;
+      }
       detectedVersion = match.m[1];
       evidenceAt = listing.obs.checkedAt;
 
@@ -59,6 +63,16 @@ export default {
           })
         : [];
 
+      const extras = listing.files.filter(f => arch === 'amd64' && medium === 'netinst_iso' &&
+        ['edu', 'mac'].some(kind => f === 'debian-' + kind + '-' + detectedVersion + '-amd64-netinst.iso'));
+      for (const filename of extras) {
+        installerArtifacts.push(makeArtifact({
+          variant: filename.startsWith('debian-edu-') ? 'Debian Edu' : 'Mac netinst',
+          archRaw: arch, medium, filename, auxLinks: { checksumUrl, signatureUrl },
+          locations: [{ mirrorCode: 'debian-official', url: dirUrl + filename, linkKind: 'direct_file', evidence: dirUrl }],
+          requiredPathSegments: [detectedVersion, arch],
+        }));
+      }
       installerArtifacts.push(makeArtifact({
         variant,
         archRaw: arch,
@@ -80,7 +94,8 @@ export default {
       ? makeTrackResult({
           code: 'installer',
           label: 'Debian 安装镜像',
-          status: errors.length ? 'partial' : 'complete',
+          // Only /current/ was inspected. Keep the previous major from the archive.
+          status: 'partial',
           coverage: { scoped: true },
           releases: [makeRelease({
             versionKey: detectedVersion,
@@ -104,16 +119,19 @@ export default {
     } else {
       const liveArtifacts = [];
       let liveVer = null;
-      for (const [desk, label] of [['gnome', 'GNOME'], ['kde', 'KDE Plasma'], ['xfce', 'XFCE'], ['cinnamon', 'Cinnamon'], ['mate', 'MATE']]) {
+      for (const [desk, label] of DEBIAN_LIVE) {
         const re = new RegExp(`^debian-live-(\\d+\\.\\d+\\.\\d+)-amd64-${desk}\\.iso$`);
         const hit = liveListing.files.map((f) => ({ f, m: f.match(re) })).find((x) => x.m);
-        if (!hit) continue;
+        if (!hit || (liveVer && liveVer !== hit.m[1])) continue;
         liveVer = hit.m[1];
         liveArtifacts.push(makeArtifact({
-          variant: `Live（${label} 桌面）`,
+          variant: desk === 'standard' ? 'Live Standard（无桌面）' : `Live（${label} 桌面）`,
           archRaw: 'amd64',
           medium: 'live_iso',
           filename: hit.f,
+          digests: liveListing.files.includes('SHA256SUMS')
+            ? await fetchDigests(ctx, liveUrl + 'SHA256SUMS', hit.f, { allowedHosts: ['cdimage.debian.org'] })
+            : [],
           auxLinks: {
             checksumUrl: liveListing.files.includes('SHA256SUMS') ? `${liveUrl}SHA256SUMS` : null,
             signatureUrl: liveListing.files.includes('SHA256SUMS.sign') ? `${liveUrl}SHA256SUMS.sign` : null,

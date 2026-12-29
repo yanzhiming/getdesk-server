@@ -102,10 +102,9 @@ async function discoverLmde(ctx) {
   }
 
   const matches = listing.files
-    .map((f) => ({ filename: f, m: f.match(/^lmde-(\d+(?:\.\d+)?)-cinnamon-64bit\.iso$/) }))
+    .map((f) => ({ filename: f, m: f.match(/^lmde-(\d+(?:\.\d+)?)-cinnamon-(32|64)bit\.iso$/) }))
     .filter((x) => x.m)
-    .sort((a, b) => compareVersions(b.m[1], a.m[1]))
-    .slice(0, 2);
+    .sort((a, b) => compareVersions(b.m[1], a.m[1]));
 
   const hasSums = listing.files.includes('sha256sum.txt');
   const hasSig = listing.files.includes('sha256sum.txt.gpg');
@@ -113,23 +112,18 @@ async function discoverLmde(ctx) {
   const signatureUrl = hasSig ? `${dirUrl}sha256sum.txt.gpg` : null;
 
   const releases = [];
-  for (const item of matches) {
-    const num = item.m[1];
-    const digests = checksumUrl
-      ? await fetchDigests(ctx, checksumUrl, item.filename, {
-          allowedHosts: ['mirrors.edge.kernel.org'],
-          signatureStatus: hasSig ? 'present_unverified' : 'unsigned',
-        })
-      : [];
-    releases.push(makeRelease({
-      versionKey: `LMDE-${num}`,
-      versionRaw: `LMDE ${num}`,
-      series: `LMDE-${num}`,
-      channel: 'stable',
-      supportKind: 'standard',
-      artifacts: [makeArtifact({
+  for (const num of [...new Set(matches.map(x => x.m[1]))].slice(0, 2)) {
+    const artifacts = [];
+    for (const item of matches.filter(x => x.m[1] === num)) {
+      const digests = checksumUrl
+        ? await fetchDigests(ctx, checksumUrl, item.filename, {
+            allowedHosts: ['mirrors.edge.kernel.org'],
+            signatureStatus: hasSig ? 'present_unverified' : 'unsigned',
+          })
+        : [];
+      artifacts.push(makeArtifact({
         variant: 'Cinnamon',
-        archRaw: 'amd64',
+        archRaw: item.m[2] === '32' ? 'i386' : 'amd64',
         medium: 'desktop_iso',
         filename: item.filename,
         digests,
@@ -141,7 +135,15 @@ async function discoverLmde(ctx) {
           evidence: dirUrl,
         }],
         requiredPathSegments: ['debian'],
-      })],
+      }));
+    }
+    releases.push(makeRelease({
+      versionKey: num,
+      versionRaw: `LMDE ${num}`,
+      series: `LMDE-${num}`,
+      channel: 'stable',
+      supportKind: 'standard',
+      artifacts,
       evidence: { sourceUrl: dirUrl, fetchedAt: listing.obs.checkedAt, locator: 'directory_listing' },
     }));
   }

@@ -13,18 +13,21 @@ export default {
     const releases = [];
     for (const ver of topVers) {
       const artifacts = [];
-      for (const arch of ['amd64', 'arm64']) {
+      for (const arch of ['amd64', 'arm64', 'loong64', 'riscv64', 'arm64-hisi9000c', 'arm64-pangu-m900']) {
         const dirUrl = `${ROOT}${ver}/${arch}/`;
         const listing = await fetchDir(ctx, dirUrl, { allowedHosts: ['repo.gxde.top'] });
         if (!listing.ok) continue;
         const checksumUrl = listing.files.includes('sha256sum') ? `${dirUrl}sha256sum` : null;
         for (const f of listing.files.filter((x) => /^GXDE-OS_.*\.iso$/i.test(x) && !isPreviewString(x))) {
+          if (!f.startsWith('GXDE-OS_' + ver) || !f.endsWith('_' + arch.split('-')[0] + '.iso')) continue;
           const digests = checksumUrl ? await fetchDigests(ctx, checksumUrl, f, { allowedHosts: ['repo.gxde.top'], defaultAlgorithm: 'sha256' }) : [];
           artifacts.push(makeArtifact({
-            variant: 'GXDE Desktop', archRaw: arch, medium: 'live_iso', filename: f, digests,
+            variant: arch.startsWith('arm64-') ? 'GXDE Desktop · ' + arch.slice(6) : 'GXDE Desktop',
+            archRaw: arch.split('-')[0], device: arch.startsWith('arm64-') ? arch.slice(6) : 'generic', medium: 'live_iso', filename: f, digests,
             auxLinks: { checksumUrl },
             locations: [{ mirrorCode: 'gxde-official', url: `${dirUrl}${f}`, linkKind: 'direct_file', evidence: dirUrl }],
-            requiredPathSegments: [ver, arch],
+            // SourceForge publishes the same arch-qualified filenames directly under the version.
+            requiredPathSegments: arch.startsWith('arm64-') ? [ver, arch] : [ver],
           }));
         }
       }

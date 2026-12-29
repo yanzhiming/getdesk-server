@@ -111,6 +111,24 @@ async function discoverMainline(ctx) {
       }));
     }
 
+    // Additional desktop architectures are published separately on cdimage.
+    const extraUrl = CDIMAGE_BASE + '/releases/' + series + '/release/';
+    const extra = await fetchDir(ctx, extraUrl, { allowedHosts: ['cdimage.ubuntu.com'] });
+    if (extra.ok) {
+      for (const filename of extra.files) {
+        const m = filename.match(/^ubuntu-([\d.]+)-desktop-(arm64|riscv64|amd64v3)\.iso$/);
+        if (!m || m[1] !== releaseVer || artifacts.some(a => a.filename === filename)) continue;
+        const checksumUrl = extra.files.includes('SHA256SUMS') ? extraUrl + 'SHA256SUMS' : null;
+        const digests = checksumUrl ? await fetchDigests(ctx, checksumUrl, filename, { allowedHosts: ['cdimage.ubuntu.com'] }) : [];
+        artifacts.push(makeArtifact({
+          variant: m[2] === 'amd64v3' ? 'Desktop（x86-64-v3）' : 'Desktop',
+          archRaw: m[2] === 'amd64v3' ? 'amd64' : m[2], medium: 'desktop_iso', filename, digests,
+          auxLinks: { checksumUrl, torrentUrl: extra.files.includes(filename + '.torrent') ? extraUrl + filename + '.torrent' : null },
+          locations: [{ mirrorCode: 'ubuntu-official', url: extraUrl + filename, linkKind: 'direct_file', evidence: extraUrl }],
+          requiredPathSegments: ['releases', series, 'release'],
+        }));
+      }
+    }
     releases.push(makeRelease({
       versionKey: releaseVer,
       versionRaw: releaseVer,
@@ -153,10 +171,10 @@ async function discoverFlavor(ctx, code, label) {
       errors.push(`${dirName}: ${listing.obs.error || `HTTP ${listing.obs.status}`}`);
       continue;
     }
-    const isoRe = new RegExp(`^${code}-(\\d{2}\\.\\d{2}(?:\\.\\d+)?)-desktop-(amd64|arm64)\\.iso$`);
+    const isoRe = new RegExp(`^${code}-(\\d{2}\\.\\d{2}(?:\\.\\d+)?)-(desktop|minimal)-(amd64|arm64|riscv64)\\.iso$`);
     const matches = listing.files
       .map((f) => ({ filename: f, m: f.match(isoRe) }))
-      .filter((x) => x.m)
+      .filter((x) => x.m && x.m[1].split('.').slice(0, 2).join('.') === dirName.split('.').slice(0, 2).join('.'))
       .sort((a, b) => compareVersions(b.m[1], a.m[1]));
     if (!matches.length) continue;
 
@@ -166,14 +184,10 @@ async function discoverFlavor(ctx, code, label) {
     const checksumUrl = hasSums ? `${dirUrl}SHA256SUMS` : null;
     const signatureUrl = hasSig ? `${dirUrl}SHA256SUMS.gpg` : null;
 
-    const byArch = new Map();
-    for (const item of matches) {
-      if (item.m[1] !== latestVer) continue;
-      if (!byArch.has(item.m[2])) byArch.set(item.m[2], item.filename);
-    }
-
     const artifacts = [];
-    for (const [arch, filename] of byArch) {
+    for (const { filename, m } of matches) {
+      if (m[1] !== latestVer) continue;
+      const arch = m[3];
       const digests = checksumUrl
         ? await fetchDigests(ctx, checksumUrl, filename, {
             allowedHosts: ['cdimage.ubuntu.com'],
@@ -181,7 +195,7 @@ async function discoverFlavor(ctx, code, label) {
           })
         : [];
       artifacts.push(makeArtifact({
-        variant: 'Desktop',
+        variant: m[2] === 'minimal' ? 'Minimal' : 'Desktop',
         archRaw: arch,
         medium: 'desktop_iso',
         filename,

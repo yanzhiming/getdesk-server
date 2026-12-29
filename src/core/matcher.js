@@ -47,9 +47,18 @@ export function matchMirrorCandidate(artifact, release, candidate, opts = {}) {
   for (const seg of requiredSegments) {
     // Only these two official aliases encode the version in the ISO basename.
     const host = parsed.hostname;
-    const current = (host === 'cdimage.debian.org' && /^\/debian-(?:cd|live)\/current\//.test(urlPath)) ||
+    const current = (host === 'cdimage.debian.org' && /^\/debian-(?:cd\/current(?:-live)?|live\/current)\//.test(urlPath)) ||
       (host === 'repo-default.voidlinux.org' && urlPath.startsWith('/live/current/'));
     if (current && seg === release.versionKey && candFilename.split('-').includes(seg)) continue;
+    // Debian mirrors append "-live" to the exact point release directory.
+    if (seg === release.versionKey && candFilename.startsWith('debian-live-' + seg + '-') &&
+        pathParts.includes(seg + '-live')) continue;
+    // Series/current aliases are safe only with the full release in the exact filename.
+    if (host === 'releases.ubuntu.com' && seg === release.versionKey &&
+        candFilename.startsWith('ubuntu-' + seg + '-desktop-') &&
+        pathParts.includes(seg.split('.').slice(0, 2).join('.'))) continue;
+    if (seg === 'kali-' + release.versionKey && candFilename.startsWith('kali-linux-' + release.versionKey + '-') &&
+        urlPath.endsWith('/kali-images/current/' + candFilename)) continue;
     if (!pathParts.includes(seg)) {
       return { matched: false, verdict: 'mismatch', reasons: [`missing_path_segment:${seg}`] };
     }

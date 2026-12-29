@@ -4,6 +4,7 @@
  * - Preserves compose IDs (e.g. 45-1.4) in buildKey.
  * - Captures official sha256 and sizeBytes from JSON entries.
  */
+import { fedoraVariant } from './_desktopVariants.js';
 import { isPreviewString, compareVersions } from '../core/version.js';
 import {
   makeTrackResult,
@@ -13,16 +14,6 @@ import {
 } from './_helpers.js';
 
 const RELEASES_JSON_URL = 'https://fedoraproject.org/releases.json';
-const ALLOWED_VARIANTS = new Map([
-  ['Workstation', 'Workstation'],
-  ['KDE', 'KDE Plasma'],
-  ['Silverblue', 'Silverblue（原子·GNOME）'],
-  ['Kinoite', 'Kinoite（原子·KDE Plasma）'],
-  ['Sericea', 'Sericea（原子·Sway）'],
-  ['Onyx', 'Onyx（原子·Budgie）'],
-  ['COSMIC-Atomic', 'COSMIC Atomic（原子·COSMIC）'],
-]);
-
 function extractComposeBuild(filename) {
   const m = String(filename).match(/-(\d+-\d+\.\d+)\./);
   return m ? m[1] : 'none';
@@ -63,14 +54,12 @@ export default {
       if (item?.test === true) continue;
 
       const variantKey = item?.variant;
-      const variantLabel = ALLOWED_VARIANTS.get(variantKey);
-      if (!variantLabel) continue;
-
       const link = String(item?.link ?? '');
       if (!link.endsWith('.iso') || /netinst|server|container|oci/i.test(link)) continue;
 
       const filename = link.split('/').pop();
-      const buildKey = extractComposeBuild(filename);
+      const variantLabel = fedoraVariant(variantKey, item.subvariant, filename);
+      if (!variantLabel) continue;
       const sizeNum = item?.size != null ? Number(item.size) : null;
       const sizeBytes = Number.isInteger(sizeNum) && sizeNum > 0 ? sizeNum : null;
       const sha256 = typeof item?.sha256 === 'string' && /^[0-9a-f]{64}$/i.test(item.sha256)

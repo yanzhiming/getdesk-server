@@ -306,6 +306,7 @@ export class MakersDataStore {
 }
 
 export class MakersRepository {
+  /** @param {{ db?: ReturnType<typeof import('./makers.js').createMakersClient> | null, store?: MakersDataStore | null, now?: () => number }} [options] */
   constructor({ db = null, store = null, now = () => Date.now() } = {}) {
     if (!store && !db) throw new Error('MakersRepository requires a Makers client (db) or a store');
     this.store = store ?? new MakersDataStore(db);
@@ -460,7 +461,11 @@ export class MakersRepository {
     return entry.art.locations.filter((loc) => !this._isBindingBlocked(state, loc)).map(toMirror);
   }
 
-  async resolveArtifact(artifactId, { publicationId = null, nowMs = null } = {}) {
+  /**
+   * @param {string} artifactId
+   * @param {{ publicationId?: string | null, bindingId?: string | null, nowMs?: number | null }} [options]
+   */
+  async resolveArtifact(artifactId, { publicationId = null, bindingId = null, nowMs = null } = {}) {
     const state = await this._loadState();
     const now = nowMs ?? state.nowMs;
     const meta = metaOf(state.publication, state.distros.length);
@@ -518,6 +523,7 @@ export class MakersRepository {
 
     const candidates = [];
     for (const loc of art.locations ?? []) {
+      if (bindingId && loc.bindingId !== bindingId) continue;
       if (this._isBindingBlocked(state, loc)) continue;
       if (loc.linkKind !== 'direct_file' && loc.linkKind !== 'compressed_archive') continue;
 
@@ -562,14 +568,16 @@ export class MakersRepository {
       status: 200,
       body: {
         meta,
-        action: 'official_page',
-        reason: 'no_fresh_verified_mirror',
+        action: bindingId ? 'unavailable' : 'official_page',
+        reason: bindingId ? 'selected_mirror_unavailable' : 'no_fresh_verified_mirror',
         artifactId,
         filename: art.filename,
         directUrl: null,
         officialUrl: art.officialUrl,
         ...entryInfo,
-        message: '暂无 24 小时内有效探测且身份匹配的镜像，请前往官方入口下载。',
+        message: bindingId
+          ? '所选镜像目前无法确认可用，请重新选源或前往官方入口。'
+          : '暂无 24 小时内有效探测且身份匹配的镜像，请前往官方入口下载。',
       },
     };
   }

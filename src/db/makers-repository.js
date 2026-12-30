@@ -549,6 +549,7 @@ export class MakersRepository {
         body: {
           meta,
           action: 'direct',
+          arch: art.arch,
           artifactId,
           bindingId: picked.bindingId,
           filename: art.filename,

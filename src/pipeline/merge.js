@@ -45,7 +45,7 @@ function mergeArtifact(prevArt, nextArt) {
   };
 }
 
-function mergeRelease(prevRel, nextRel) {
+function mergeRelease(prevRel, nextRel, complete = false) {
   if (!prevRel) return structuredClone(nextRel);
 
   const artMap = new Map((prevRel.artifacts ?? []).map((a) => [artifactKey(a), a]));
@@ -59,7 +59,11 @@ function mergeRelease(prevRel, nextRel) {
         artMap.set(k,old[0][1]);
       }
     }
-    artMap.set(k, mergeArtifact(artMap.get(k), art));
+    const prior = artMap.get(k);
+    // Keep historical checksums for conflict detection, never inherit old links
+    // or probe results when the upstream listing is complete.
+    const base = complete && prior ? { ...prior, locations: [], auxLinks: {} } : prior;
+    artMap.set(k, mergeArtifact(base, art));
   }
 
   const epMap = new Map((prevRel.entrypoints ?? []).map((e) => [`${e.kind}::${e.url}`, e]));
@@ -74,8 +78,8 @@ function mergeRelease(prevRel, nextRel) {
     releasedOn: nextRel.releasedOn ?? prevRel.releasedOn ?? null,
     supportedUntil: nextRel.supportedUntil ?? prevRel.supportedUntil ?? null,
     codename: nextRel.codename ?? prevRel.codename ?? null,
-    artifacts: [...artMap.values()],
-    entrypoints: [...epMap.values()],
+    artifacts: complete ? (nextRel.artifacts ?? []).map(a => artMap.get(artifactKey(a))) : [...artMap.values()],
+    entrypoints: complete ? (nextRel.entrypoints ?? []) : [...epMap.values()],
   };
 }
 
@@ -136,7 +140,7 @@ export function mergeDistroResults(prevState = {}, incomingResults = []) {
           const key = releaseKey(rel);
           const prior = prevRelMap.get(key);
           prevRelMap.delete(key);
-          return prior ? mergeRelease(prior,rel) : rel;
+          return prior ? mergeRelease(prior, rel, true) : rel;
         });
         // Missing editions remain available for audit, never re-publish stale URLs.
         // Keep the full build key: two NixOS channels can have identical basenames.

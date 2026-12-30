@@ -297,6 +297,7 @@ export class MemoryRepository {
         status: 200,
         body: {
           action: 'direct',
+          arch: art.arch,
           artifactId,
           bindingId: picked.bindingId,
           filename: art.filename,

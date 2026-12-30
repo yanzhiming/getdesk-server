@@ -140,6 +140,11 @@ test('Cloud Functions API enforces auth, idempotent parts, epoch locking, and li
   const rOk = await api({ method: 'GET', path: `/api/artifacts/${artifactId}/resolve` });
   assert.equal(rOk.status, 200);
   assert.equal(rOk.body.action, 'direct');
+  const resolveArch = arch => api({ method: 'GET', path: '/api/artifacts/' + artifactId + '/resolve', query: { arch } });
+  assert.equal((await resolveArch('amd64')).body.action, 'direct');
+  const wrongArch = await resolveArch('arm64');
+  assert.equal(wrongArch.status, 400);
+  assert.equal(wrongArch.body.directUrl, null);
 
   // Block artifact -> immediately returns 410
   await api({ method: 'POST', path: '/api/internal/blocks', headers: authHeaders, body: { targetType: 'artifact', targetId: artifactId, reason: 'withdrawn upstream' } });

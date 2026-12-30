@@ -173,3 +173,20 @@ test('full offline end-to-end pipeline runs all stages cleanly', async () => {
   assert.ok(summary.matchedLocations > 0);
   assert.ok(summary.simulatedPublication?.epoch === 1);
 });
+
+test('complete update drops removed files, links and stale probe data while retaining digest evidence', () => {
+  const file = { arch: 'x86_64', medium: 'desktop_iso', filename: 'desktop.iso' };
+  const old = { ...file, locations: [{ url: 'old' }, { url: 'same', reachable: true }],
+    auxLinks: { torrentUrl: 'old.torrent' }, digests: [{ algorithm: 'sha256', digest: 'abc' }] };
+  const previous = { versionKey: '1', artifacts: [old, { ...old, arch: 'arm64' }], entrypoints: [{ url: 'old' }] };
+  const track = { code: 'mainline', status: 'complete', releases: [previous] };
+  const baseline = { ubuntu: { tracks: { mainline: track } } };
+  const fresh = { versionKey: '1', artifacts: [{ ...file, locations: [{ url: 'same' }] }] };
+  const { state } = mergeDistroResults(baseline, [{ slug: 'ubuntu', tracks: [{ ...track, releases: [fresh] }] }]);
+  const release = state.ubuntu.tracks.mainline.releases[0];
+  assert.equal(release.artifacts.length, 1);
+  assert.deepEqual(release.artifacts[0].locations, [{ url: 'same' }]);
+  assert.equal(release.artifacts[0].auxLinks.torrentUrl, null);
+  assert.deepEqual(release.artifacts[0].digests, old.digests);
+  assert.deepEqual(release.entrypoints, []);
+});

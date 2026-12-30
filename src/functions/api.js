@@ -3,6 +3,7 @@
  * Can be mounted directly on EdgeOne Pages Cloud Functions or local Node HTTP/Express.
  * Repository methods may be synchronous (MemoryRepository) or asynchronous (MakersRepository).
  */
+import { normalizeArch } from '../core/schema.js';
 import { verifyInternalAuth } from './_lib/auth.js';
 
 function notImplemented() {
@@ -46,6 +47,11 @@ export function createApiHandler({ repo, internalToken = null }) {
         publicationId: query.publication ?? null,
         bindingId: query.binding ?? null,
       });
+      if (query.arch && res.body.action === 'direct' &&
+          (typeof query.arch !== 'string' || !res.body.arch || normalizeArch(query.arch) !== normalizeArch(res.body.arch))) {
+        return { status: 400, headers: { 'Cache-Control': 'no-store' },
+          body: { action: 'unavailable', reason: 'architecture_mismatch', directUrl: null } };
+      }
       return { status: res.status, headers: { 'Cache-Control': 'no-store' }, body: res.body };
     }
 

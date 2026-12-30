@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
   "updatedAt": "2026-12-30",
-  "note": "Official data sources derived from GetDesk-32个发行版数据源登记表.md. All requests must pass through RateLimiter (concurrency=1, interval>=60s, dailyLimit<=10).",
+  "note": "Official data sources derived from GetDesk adapter registry. All requests must pass through RateLimiter (concurrency=1, interval>=60s, dailyLimit<=10).",
   "sources": [
     { "id": "cachyos-iso", "slug": "cachyos", "kind": "directory", "url": "https://mirror.cachyos.org/ISO/", "allowedHosts": ["mirror.cachyos.org", "cdn77.cachyos.org", "cachyos.org"], "cadence": "weekly" },
     { "id": "linux-mint-download", "slug": "linux-mint", "kind": "html_page", "url": "https://linuxmint.com/download_all.php", "allowedHosts": ["linuxmint.com", "mirrors.edge.kernel.org"], "cadence": "daily" },
@@ -36,6 +36,20 @@
     { "id": "haiku-page", "slug": "haiku", "kind": "html_page", "url": "https://www.haiku-os.org/get-haiku/", "allowedHosts": ["www.haiku-os.org"], "cadence": "weekly" },
     { "id": "ghostbsd-page", "slug": "ghostbsd", "kind": "html_page", "url": "https://ghostbsd.org/download", "allowedHosts": ["ghostbsd.org", "download.ghostbsd.org"], "cadence": "weekly" },
     { "id": "kaihongos-manual", "slug": "kaihongos", "kind": "manual", "url": "https://developer.kaihong.com/freedownload", "allowedHosts": ["developer.kaihong.com"], "cadence": "manual" },
-    { "id": "nomadbsd-page", "slug": "nomadbsd", "kind": "html_page", "url": "https://nomadbsd.org/download.html", "allowedHosts": ["nomadbsd.org"], "cadence": "weekly" }
+    { "id": "nomadbsd-page", "slug": "nomadbsd", "kind": "html_page", "url": "https://nomadbsd.org/download.html", "allowedHosts": ["nomadbsd.org"], "cadence": "weekly" },
+    {"id":"linux-lite-desktop","slug":"linux-lite","kind":"directory","url":"https://repo.linuxliteos.com/linuxlite/isos/","allowedHosts":["repo.linuxliteos.com","sourceforge.net"],"cadence":"daily"},
+    {"id":"antix-desktop","slug":"antix","kind":"html_page","url":"https://antixlinux.com/download/","allowedHosts":["antixlinux.com","mirrors.dotsrc.org"],"cadence":"daily"},
+    {"id":"q4os-desktop","slug":"q4os","kind":"html_page","url":"https://sourceforge.net/projects/q4os/files/stable/","allowedHosts":["sourceforge.net"],"cadence":"daily"},
+    {"id":"bluefin-desktop","slug":"bluefin","kind":"api_json","url":"https://api.github.com/repos/ublue-os/bluefin/releases/latest","allowedHosts":["api.github.com","projectbluefin.dev"],"cadence":"daily"},
+    {"id":"raspberry-pi-os-desktop","slug":"raspberry-pi-os","kind":"api_json","url":"https://downloads.raspberrypi.com/os_list_imagingutility_v4.json","allowedHosts":["downloads.raspberrypi.com","mirrors.tuna.tsinghua.edu.cn"],"cadence":"daily"},
+    {"id":"gentoo-desktop","slug":"gentoo","kind":"directory","url":"https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/","allowedHosts":["distfiles.gentoo.org","mirrors.tuna.tsinghua.edu.cn"],"cadence":"daily"},
+    {"id":"puppy-linux-desktop","slug":"puppy-linux","kind":"html_page","url":"https://sourceforge.net/projects/pb-gh-releases/files/TrixiePup64Wayland_release/","allowedHosts":["sourceforge.net"],"cadence":"daily"},
+    {"id":"bodhi-linux-desktop","slug":"bodhi-linux","kind":"html_page","url":"https://www.bodhilinux.com/download/","allowedHosts":["www.bodhilinux.com","downloads.sourceforge.net","dl.sourceforge.net"],"cadence":"daily"},
+    {"id":"peppermint-os-desktop","slug":"peppermint-os","kind":"html_page","url":"https://sourceforge.net/projects/peppermintos/files/isos/XFCE/","allowedHosts":["sourceforge.net"],"cadence":"daily"},
+    {"id":"nobara-desktop","slug":"nobara","kind":"html_page","url":"https://nobaraproject.org/download.html","allowedHosts":["nobaraproject.org"],"cadence":"daily"},
+    {"id":"pikaos-desktop","slug":"pikaos","kind":"api_json","url":"https://git.pika-os.com/api/v1/repos/website/site/contents/src/lib/content/isos.ts","allowedHosts":["git.pika-os.com","iso.pika-os.com"],"cadence":"daily"},
+    {"id":"aurora-desktop","slug":"aurora","kind":"api_json","url":"https://api.github.com/repos/ublue-os/aurora/releases/latest","allowedHosts":["api.github.com","dl.getaurora.dev"],"cadence":"daily"},
+    {"id":"fydeos-desktop","slug":"fydeos","kind":"html_page","url":"https://fydeos.com/download/pc/intel-iris/","allowedHosts":["fydeos.com"],"cadence":"daily"},
+    {"id":"porteus-desktop","slug":"porteus","kind":"checksum","url":"https://mirrors.dotsrc.org/porteus/x86_64/current/sha256sums.txt","allowedHosts":["mirrors.dotsrc.org"],"cadence":"daily"}
   ]
 }

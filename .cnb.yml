@@ -1,4 +1,11 @@
 main:
+  "crontab: 25 4 * * *":
+    - name: refresh-desktop-releases
+      timeout: 35m
+      stages:
+        - name: collect-and-validate
+          image: node:24
+          script: bash scripts/refresh-desktops.sh
   push:
     github_sync:
       imports:

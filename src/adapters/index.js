@@ -1,6 +1,8 @@
 /**
- * Unified adapter registry for all 32 GetDesk distributions.
+ * Unified adapter registry for all GetDesk distributions.
  */
+import { readFileSync } from 'node:fs';
+import { desktopAdapter, desktopSources } from './desktop.js';
 import ubuntu from './ubuntu.js';
 import fedora from './fedora.js';
 import linuxMint from './linux-mint.js';
@@ -67,6 +69,8 @@ export const ADAPTER_LIST = [
   ghostbsd,
   kaihongos,
   nomadbsd,
+  ...JSON.parse(readFileSync(new URL('../registry/distros.json',import.meta.url),'utf8'))
+    .filter(d => Object.hasOwn(desktopSources,d.slug)).map(desktopAdapter),
 ];
 
 export const ADAPTERS = Object.fromEntries(ADAPTER_LIST.map((a) => [a.slug, a]));

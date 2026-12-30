@@ -4,10 +4,10 @@ import { ADAPTER_LIST, ADAPTERS } from '../../src/adapters/index.js';
 import { validateAdapterResult } from '../../src/core/schema.js';
 import { HttpClient } from '../../src/core/http.js';
 
-test('adapter registry contains all 32 distributions', () => {
-  assert.equal(ADAPTER_LIST.length, 32);
+test('adapter registry contains all 46 distributions', () => {
+  assert.equal(ADAPTER_LIST.length, 46);
   const slugs = new Set(ADAPTER_LIST.map((a) => a.slug));
-  assert.equal(slugs.size, 32);
+  assert.equal(slugs.size, 46);
 });
 
 test('pilot: Ubuntu excludes beta ISOs and isolates flavor failure', async () => {

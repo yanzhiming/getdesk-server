@@ -475,7 +475,7 @@ test('Seed plan and sealed publication payload are derived from registry and sna
     snapshot: fixture.snapshot,
     existing: null,
   });
-  assert.equal(plan.distros.insert.length, 32);
+  assert.equal(plan.distros.insert.length, 46);
   assert.equal(plan.tracks.insert.length, fixture.items.length);
   assert.equal(plan.mirrors.insert.length, fixture.mirrorsConfig.mirrors.length);
   assert.equal(plan.tracks.insert[0].model.length > 0, true);

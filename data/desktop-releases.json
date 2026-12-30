@@ -1,0 +1,1518 @@
+{
+  "generatedAt": "2026-12-30T14:08:05.275Z",
+  "distros": [
+    {
+      "slug": "linux-lite",
+      "releases": [
+        {
+          "trackCode": "desktop",
+          "trackLabel": "Linux Lite",
+          "versionKey": "8.2",
+          "versionRaw": "8.2",
+          "series": "8.2",
+          "buildKey": "none",
+          "channel": "stable",
+          "supportKind": "unknown",
+          "releasedOn": null,
+          "supportedUntil": null,
+          "codename": null,
+          "sortKey": [
+            8,
+            2
+          ],
+          "artifacts": [
+            {
+              "variant": "Xfce",
+              "arch": "x86_64",
+              "archRaw": "x86_64",
+              "device": "generic",
+              "medium": "desktop_iso",
+              "filename": "linux-lite-8.2-64bit.iso",
+              "format": "iso",
+              "sizeBytes": null,
+              "digests": [
+                {
+                  "algorithm": "sha256",
+                  "digest": "c0967038ec23522648285d306021829bf4602327a137ecb1bdc3d4be4026e9b0",
+                  "scope": "download",
+                  "signatureStatus": "unknown",
+                  "sourceUrl": "https://repo.linuxliteos.com/linuxlite/isos/8.2/linux-lite-8.2-64bit.iso.sha256"
+                }
+              ],
+              "auxLinks": {
+                "checksumUrl": "https://repo.linuxliteos.com/linuxlite/isos/8.2/linux-lite-8.2-64bit.iso.sha256",
+                "signatureUrl": null,
+                "torrentUrl": null
+              },
+              "locations": [
+                {
+                  "url": "https://repo.linuxliteos.com/linuxlite/isos/8.2/linux-lite-8.2-64bit.iso",
+                  "mirrorCode": "official",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.277Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "fb500cdefff4ef7baf29ef873dd87326"
+                },
+                {
+                  "url": "https://downloads.sourceforge.net/project/linux-lite/8.2/linux-lite-8.2-64bit.iso",
+                  "mirrorCode": "downloads.sourceforge.net",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.277Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "a15a18cffd10d15163fb1ca9942a324e"
+                }
+              ],
+              "requiredPathSegments": [],
+              "id": "d9612996bf1ecb2ca0d37ef33e309508",
+              "legacy": false
+            }
+          ],
+          "entrypoints": [
+            {
+              "kind": "release_page",
+              "url": "https://www.linuxliteos.com/download.php"
+            }
+          ],
+          "evidence": {
+            "sourceUrl": "https://repo.linuxliteos.com/linuxlite/isos/",
+            "fetchedAt": "2026-12-30T14:08:05.277Z",
+            "locator": "official_release"
+          },
+          "id": "linux-lite/desktop@8.2#none",
+          "legacy": false
+        }
+      ]
+    },
+    {
+      "slug": "antix",
+      "releases": [
+        {
+          "trackCode": "desktop",
+          "trackLabel": "antiX",
+          "versionKey": "26.1",
+          "versionRaw": "26.1",
+          "series": "26.1",
+          "buildKey": "none",
+          "channel": "stable",
+          "supportKind": "unknown",
+          "releasedOn": null,
+          "supportedUntil": null,
+          "codename": null,
+          "sortKey": [
+            26,
+            1
+          ],
+          "artifacts": [
+            {
+              "variant": "Full · IceWM",
+              "arch": "x86_64",
+              "archRaw": "x86_64",
+              "device": "generic",
+              "medium": "desktop_iso",
+              "filename": "antiX-26.1_x64-full.iso",
+              "format": "iso",
+              "sizeBytes": null,
+              "digests": [
+                {
+                  "algorithm": "sha256",
+                  "digest": "293381af0b7c48399abe015da8f67d41fd34372b73c4aafcf53747fbaed22371",
+                  "scope": "download",
+                  "signatureStatus": "unknown",
+                  "sourceUrl": "https://antixlinux.com/download/"
+                }
+              ],
+              "auxLinks": {
+                "checksumUrl": "https://antixlinux.com/download/",
+                "signatureUrl": null,
+                "torrentUrl": null
+              },
+              "locations": [
+                {
+                  "url": "https://downloads.sourceforge.net/project/antix-linux/Final/antiX-26.1/antiX-26.1_x64-full.iso",
+                  "mirrorCode": "official",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.288Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "7a2ca85f07119be32c9447694a29b63f"
+                },
+                {
+                  "url": "https://mirrors.dotsrc.org/mx-isos/ANTIX/Final/antiX-26.1/antiX-26.1_x64-full.iso",
+                  "mirrorCode": "mirrors.dotsrc.org",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.288Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "ef9a20bca6e923f10e753e3094f0cf95"
+                }
+              ],
+              "requiredPathSegments": [],
+              "id": "ab68335bc2dcf247e43beb33d77ea12b",
+              "legacy": false
+            },
+            {
+              "variant": "Full · IceWM",
+              "arch": "i386",
+              "archRaw": "i386",
+              "device": "generic",
+              "medium": "desktop_iso",
+              "filename": "antiX-26.1_386-full.iso",
+              "format": "iso",
+              "sizeBytes": null,
+              "digests": [
+                {
+                  "algorithm": "sha256",
+                  "digest": "6ec6f6522c69b4411d32f61e853709cdaf94df709c264b2a4d7de9724ce57fbc",
+                  "scope": "download",
+                  "signatureStatus": "unknown",
+                  "sourceUrl": "https://antixlinux.com/download/"
+                }
+              ],
+              "auxLinks": {
+                "checksumUrl": "https://antixlinux.com/download/",
+                "signatureUrl": null,
+                "torrentUrl": null
+              },
+              "locations": [
+                {
+                  "url": "https://downloads.sourceforge.net/project/antix-linux/Final/antiX-26.1/antiX-26.1_386-full.iso",
+                  "mirrorCode": "official",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.288Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "fb32ecabd13deeac5eafe95dfe12fa13"
+                },
+                {
+                  "url": "https://mirrors.dotsrc.org/mx-isos/ANTIX/Final/antiX-26.1/antiX-26.1_386-full.iso",
+                  "mirrorCode": "mirrors.dotsrc.org",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.288Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "7cbe351a3c7c89af498ae475213ca210"
+                }
+              ],
+              "requiredPathSegments": [],
+              "id": "a6ee4423d8390ab0f789c321ddb54c6e",
+              "legacy": false
+            }
+          ],
+          "entrypoints": [
+            {
+              "kind": "release_page",
+              "url": "https://antixlinux.com/download/"
+            }
+          ],
+          "evidence": {
+            "sourceUrl": "https://antixlinux.com/download/",
+            "fetchedAt": "2026-12-30T14:08:05.288Z",
+            "locator": "official_release"
+          },
+          "id": "antix/desktop@26.1#none",
+          "legacy": false
+        }
+      ]
+    },
+    {
+      "slug": "q4os",
+      "releases": [
+        {
+          "trackCode": "desktop",
+          "trackLabel": "Q4OS",
+          "versionKey": "6.11.r2",
+          "versionRaw": "6.11.r2",
+          "series": "6.11",
+          "buildKey": "2",
+          "channel": "stable",
+          "supportKind": "unknown",
+          "releasedOn": null,
+          "supportedUntil": null,
+          "codename": null,
+          "sortKey": [
+            6,
+            11,
+            "r",
+            2
+          ],
+          "artifacts": [
+            {
+              "variant": "KDE Plasma",
+              "arch": "x86_64",
+              "archRaw": "x86_64",
+              "device": "generic",
+              "medium": "desktop_iso",
+              "filename": "q4os-6.11-x64.r2.iso",
+              "format": "iso",
+              "sizeBytes": null,
+              "digests": [
+                {
+                  "algorithm": "sha256",
+                  "digest": "b2bfb7dcc51be15526a1b0d62ac1e448ffd78fcad93e954d9a758115f2c5fef0",
+                  "scope": "download",
+                  "signatureStatus": "unknown",
+                  "sourceUrl": "https://sourceforge.net/projects/q4os/files/stable/"
+                }
+              ],
+              "auxLinks": {
+                "checksumUrl": "https://sourceforge.net/projects/q4os/files/stable/",
+                "signatureUrl": null,
+                "torrentUrl": null
+              },
+              "locations": [
+                {
+                  "url": "https://downloads.sourceforge.net/project/q4os/stable/q4os-6.11-x64.r2.iso",
+                  "mirrorCode": "official",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.288Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "afd1f70c96b10dbcda315bf860060376"
+                }
+              ],
+              "requiredPathSegments": [],
+              "id": "df3cb430fa462c13defe68241840469d",
+              "legacy": false
+            },
+            {
+              "variant": "Trinity",
+              "arch": "x86_64",
+              "archRaw": "x86_64",
+              "device": "generic",
+              "medium": "desktop_iso",
+              "filename": "q4os-6.11-x64-tde.r2.iso",
+              "format": "iso",
+              "sizeBytes": null,
+              "digests": [
+                {
+                  "algorithm": "sha256",
+                  "digest": "b7b36a65408827ac0a300b9afcccea0fa063c57e51988ba81fab68314365c717",
+                  "scope": "download",
+                  "signatureStatus": "unknown",
+                  "sourceUrl": "https://sourceforge.net/projects/q4os/files/stable/"
+                }
+              ],
+              "auxLinks": {
+                "checksumUrl": "https://sourceforge.net/projects/q4os/files/stable/",
+                "signatureUrl": null,
+                "torrentUrl": null
+              },
+              "locations": [
+                {
+                  "url": "https://downloads.sourceforge.net/project/q4os/stable/q4os-6.11-x64-tde.r2.iso",
+                  "mirrorCode": "official",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.288Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "54220b0920e54acbb4c916ca0547135f"
+                }
+              ],
+              "requiredPathSegments": [],
+              "id": "04d1502434a4fc2f538355d104df3a58",
+              "legacy": false
+            }
+          ],
+          "entrypoints": [
+            {
+              "kind": "release_page",
+              "url": "https://q4os.org/downloads1.html"
+            }
+          ],
+          "evidence": {
+            "sourceUrl": "https://sourceforge.net/projects/q4os/files/stable/",
+            "fetchedAt": "2026-12-30T14:08:05.288Z",
+            "locator": "official_release"
+          },
+          "id": "q4os/desktop@6.11.r2#2",
+          "legacy": false
+        }
+      ]
+    },
+    {
+      "slug": "bluefin",
+      "releases": [
+        {
+          "trackCode": "desktop",
+          "trackLabel": "Bluefin",
+          "versionKey": "stable-20261229",
+          "versionRaw": "stable-20261229",
+          "series": "stable-20261229",
+          "buildKey": "d9a1e9dd13b562b3",
+          "channel": "stable",
+          "supportKind": "unknown",
+          "releasedOn": null,
+          "supportedUntil": null,
+          "codename": null,
+          "sortKey": [
+            "stable",
+            20261229
+          ],
+          "artifacts": [
+            {
+              "variant": "GNOME",
+              "arch": "x86_64",
+              "archRaw": "x86_64",
+              "device": "generic",
+              "medium": "desktop_iso",
+              "filename": "bluefin-stable-x86_64.iso",
+              "format": "iso",
+              "sizeBytes": null,
+              "digests": [
+                {
+                  "algorithm": "sha256",
+                  "digest": "d9a1e9dd13b562b32d73fa03de1ae0c89df60550be424ad133a99a1c52080de4",
+                  "scope": "download",
+                  "signatureStatus": "unknown",
+                  "sourceUrl": "https://projectbluefin.dev/bluefin-stable-x86_64.iso-CHECKSUM"
+                }
+              ],
+              "auxLinks": {
+                "checksumUrl": "https://projectbluefin.dev/bluefin-stable-x86_64.iso-CHECKSUM",
+                "signatureUrl": null,
+                "torrentUrl": null
+              },
+              "locations": [
+                {
+                  "url": "https://projectbluefin.dev/bluefin-stable-x86_64.iso",
+                  "mirrorCode": "official",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.288Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "3d60b1a0406c5cd135a7c49871704239"
+                }
+              ],
+              "requiredPathSegments": [],
+              "id": "b81fa24b1d19197952abf9f736880687",
+              "legacy": false
+            }
+          ],
+          "entrypoints": [
+            {
+              "kind": "release_page",
+              "url": "https://docs.projectbluefin.io/downloads/"
+            }
+          ],
+          "evidence": {
+            "sourceUrl": "https://api.github.com/repos/ublue-os/bluefin/releases/latest",
+            "fetchedAt": "2026-12-30T14:08:05.288Z",
+            "locator": "official_release"
+          },
+          "id": "bluefin/desktop@stable-20261229#d9a1e9dd13b562b3",
+          "legacy": false
+        }
+      ]
+    },
+    {
+      "slug": "raspberry-pi-os",
+      "releases": [
+        {
+          "trackCode": "desktop",
+          "trackLabel": "Raspberry Pi OS",
+          "versionKey": "2026-12-30",
+          "versionRaw": "2026-12-30",
+          "series": "2026-12-30",
+          "buildKey": "none",
+          "channel": "stable",
+          "supportKind": "unknown",
+          "releasedOn": null,
+          "supportedUntil": null,
+          "codename": null,
+          "sortKey": [
+            2026,
+            12,
+            30
+          ],
+          "artifacts": [
+            {
+              "variant": "Raspberry Pi Desktop",
+              "arch": "armhf",
+              "archRaw": "armhf",
+              "device": "raspberry-pi",
+              "medium": "compressed_img",
+              "filename": "2026-12-30-raspios-trixie-armhf.img.xz",
+              "format": "img.xz",
+              "sizeBytes": 1158117960,
+              "digests": [
+                {
+                  "algorithm": "sha256",
+                  "digest": "50aa0a2003a4f5421ad07c55f0e5c20cf8d3d919226c982d7f2f3caa3b2d6029",
+                  "scope": "download",
+                  "signatureStatus": "unknown",
+                  "sourceUrl": "https://downloads.raspberrypi.com/raspios_armhf/images/raspios_armhf-2026-12-30/2026-12-30-raspios-trixie-armhf.img.xz.sha256"
+                }
+              ],
+              "auxLinks": {
+                "checksumUrl": "https://downloads.raspberrypi.com/raspios_armhf/images/raspios_armhf-2026-12-30/2026-12-30-raspios-trixie-armhf.img.xz.sha256",
+                "signatureUrl": null,
+                "torrentUrl": null
+              },
+              "locations": [
+                {
+                  "url": "https://downloads.raspberrypi.com/raspios_armhf/images/raspios_armhf-2026-12-30/2026-12-30-raspios-trixie-armhf.img.xz",
+                  "mirrorCode": "official",
+                  "linkKind": "compressed_archive",
+                  "listedAt": "2026-12-30T14:08:05.289Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "ec9e0d11708eb1b88f37c04bbefdf732"
+                }
+              ],
+              "requiredPathSegments": [],
+              "id": "13285089ee117197092ee1149935c14e",
+              "legacy": false
+            }
+          ],
+          "entrypoints": [
+            {
+              "kind": "release_page",
+              "url": "https://www.raspberrypi.com/software/operating-systems/"
+            }
+          ],
+          "evidence": {
+            "sourceUrl": "https://downloads.raspberrypi.com/os_list_imagingutility_v4.json",
+            "fetchedAt": "2026-12-30T14:08:05.289Z",
+            "locator": "official_release"
+          },
+          "id": "raspberry-pi-os/desktop@2026-12-30#none",
+          "legacy": false
+        },
+        {
+          "trackCode": "desktop",
+          "trackLabel": "Raspberry Pi OS",
+          "versionKey": "2026-12-24",
+          "versionRaw": "2026-12-24",
+          "series": "2026-12-24",
+          "buildKey": "none",
+          "channel": "stable",
+          "supportKind": "unknown",
+          "releasedOn": null,
+          "supportedUntil": null,
+          "codename": null,
+          "sortKey": [
+            2026,
+            12,
+            24
+          ],
+          "artifacts": [
+            {
+              "variant": "Raspberry Pi Desktop",
+              "arch": "arm64",
+              "archRaw": "arm64",
+              "device": "raspberry-pi",
+              "medium": "compressed_img",
+              "filename": "2026-12-24-raspios-trixie-arm64.img.xz",
+              "format": "img.xz",
+              "sizeBytes": 1186986032,
+              "digests": [
+                {
+                  "algorithm": "sha256",
+                  "digest": "c41ddb690dc64454da76f1f2bd0995f193009a237b2e778251926c5c9b1ebe29",
+                  "scope": "download",
+                  "signatureStatus": "unknown",
+                  "sourceUrl": "https://downloads.raspberrypi.com/raspios_arm64/images/raspios_arm64-2026-12-24/2026-12-24-raspios-trixie-arm64.img.xz.sha256"
+                }
+              ],
+              "auxLinks": {
+                "checksumUrl": "https://downloads.raspberrypi.com/raspios_arm64/images/raspios_arm64-2026-12-24/2026-12-24-raspios-trixie-arm64.img.xz.sha256",
+                "signatureUrl": null,
+                "torrentUrl": null
+              },
+              "locations": [
+                {
+                  "url": "https://downloads.raspberrypi.com/raspios_arm64/images/raspios_arm64-2026-12-24/2026-12-24-raspios-trixie-arm64.img.xz",
+                  "mirrorCode": "official",
+                  "linkKind": "compressed_archive",
+                  "listedAt": "2026-12-30T14:08:05.289Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "4955e1f14ed63addc2958f1fc1ef2512"
+                },
+                {
+                  "url": "https://mirrors.tuna.tsinghua.edu.cn/raspberry-pi-os-images/raspios_arm64/images/raspios_arm64-2026-12-24/2026-12-24-raspios-trixie-arm64.img.xz",
+                  "mirrorCode": "mirrors.tuna.tsinghua.edu.cn",
+                  "linkKind": "compressed_archive",
+                  "listedAt": "2026-12-30T14:08:05.289Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "b539b583218eb3b4b14b4dff25b3fd51"
+                }
+              ],
+              "requiredPathSegments": [],
+              "id": "9fdb01e291d92ca5de5eedbedd358808",
+              "legacy": false
+            }
+          ],
+          "entrypoints": [
+            {
+              "kind": "release_page",
+              "url": "https://www.raspberrypi.com/software/operating-systems/"
+            }
+          ],
+          "evidence": {
+            "sourceUrl": "https://downloads.raspberrypi.com/os_list_imagingutility_v4.json",
+            "fetchedAt": "2026-12-30T14:08:05.289Z",
+            "locator": "official_release"
+          },
+          "id": "raspberry-pi-os/desktop@2026-12-24#none",
+          "legacy": false
+        }
+      ]
+    },
+    {
+      "slug": "gentoo",
+      "releases": [
+        {
+          "trackCode": "desktop",
+          "trackLabel": "Gentoo LiveGUI",
+          "versionKey": "20261227T170109Z",
+          "versionRaw": "20261227T170109Z",
+          "series": "20261227T170109Z",
+          "buildKey": "none",
+          "channel": "stable",
+          "supportKind": "unknown",
+          "releasedOn": null,
+          "supportedUntil": null,
+          "codename": null,
+          "sortKey": [
+            20261227,
+            "t",
+            170109,
+            "z"
+          ],
+          "artifacts": [
+            {
+              "variant": "LiveGUI KDE",
+              "arch": "x86_64",
+              "archRaw": "x86_64",
+              "device": "generic",
+              "medium": "desktop_iso",
+              "filename": "livegui-amd64-20261227T170109Z.iso",
+              "format": "iso",
+              "sizeBytes": null,
+              "digests": [
+                {
+                  "algorithm": "sha512",
+                  "digest": "8265b27e85d8034cc1603862178d79ca27f505e79ce049f7c66702e849192012fef13c6b4d1161ea4b3f5a7308914e48e8563c17f516ff97a9fe0a35d0334e94",
+                  "scope": "download",
+                  "signatureStatus": "unknown",
+                  "sourceUrl": "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261227T170109Z.iso.DIGESTS"
+                }
+              ],
+              "auxLinks": {
+                "checksumUrl": "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261227T170109Z.iso.DIGESTS",
+                "signatureUrl": null,
+                "torrentUrl": null
+              },
+              "locations": [
+                {
+                  "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261227T170109Z.iso",
+                  "mirrorCode": "official",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.289Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "9aa9642e5a6202424b02179f47424526"
+                },
+                {
+                  "url": "https://mirrors.tuna.tsinghua.edu.cn/gentoo/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261227T170109Z.iso",
+                  "mirrorCode": "mirrors.tuna.tsinghua.edu.cn",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.289Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "0cccf055b74c67455333bb637a2f0533"
+                }
+              ],
+              "requiredPathSegments": [],
+              "id": "692d968e8a6e88d5e4f2e7d795fa4b28",
+              "legacy": false
+            }
+          ],
+          "entrypoints": [
+            {
+              "kind": "release_page",
+              "url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/"
+            }
+          ],
+          "evidence": {
+            "sourceUrl": "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/",
+            "fetchedAt": "2026-12-30T14:08:05.289Z",
+            "locator": "official_release"
+          },
+          "id": "gentoo/desktop@20261227T170109Z#none",
+          "legacy": false
+        }
+      ]
+    },
+    {
+      "slug": "puppy-linux",
+      "releases": [
+        {
+          "trackCode": "desktop",
+          "trackLabel": "Puppy Linux",
+          "versionKey": "2606-261203",
+          "versionRaw": "2606-261203",
+          "series": "2606-261203",
+          "buildKey": "32168b6042a89054",
+          "channel": "stable",
+          "supportKind": "unknown",
+          "releasedOn": null,
+          "supportedUntil": null,
+          "codename": null,
+          "sortKey": [
+            2606,
+            261203
+          ],
+          "artifacts": [
+            {
+              "variant": "TrixiePup64 Wayland",
+              "arch": "x86_64",
+              "archRaw": "x86_64",
+              "device": "generic",
+              "medium": "desktop_iso",
+              "filename": "TrixiePup64-Wayland-2606-261203.iso",
+              "format": "iso",
+              "sizeBytes": null,
+              "digests": [
+                {
+                  "algorithm": "sha256",
+                  "digest": "32168b6042a890544ef29c7eef1443f6e9a4e873e8e8b0e0cd67de41318aba3f",
+                  "scope": "download",
+                  "signatureStatus": "unknown",
+                  "sourceUrl": "https://sourceforge.net/projects/pb-gh-releases/files/TrixiePup64Wayland_release/"
+                }
+              ],
+              "auxLinks": {
+                "checksumUrl": "https://sourceforge.net/projects/pb-gh-releases/files/TrixiePup64Wayland_release/",
+                "signatureUrl": null,
+                "torrentUrl": null
+              },
+              "locations": [
+                {
+                  "url": "https://downloads.sourceforge.net/project/pb-gh-releases/TrixiePup64Wayland_release/TrixiePup64-Wayland-2606-261203.iso",
+                  "mirrorCode": "official",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.289Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "9b210947b3233c214720d7c3f91a6a9b"
+                }
+              ],
+              "requiredPathSegments": [],
+              "id": "28ab16419f68b6a312c7e0b459903514",
+              "legacy": false
+            }
+          ],
+          "entrypoints": [
+            {
+              "kind": "release_page",
+              "url": "https://puppylinux-woof-ce.github.io/"
+            }
+          ],
+          "evidence": {
+            "sourceUrl": "https://sourceforge.net/projects/pb-gh-releases/files/TrixiePup64Wayland_release/",
+            "fetchedAt": "2026-12-30T14:08:05.289Z",
+            "locator": "official_release"
+          },
+          "id": "puppy-linux/desktop@2606-261203#32168b6042a89054",
+          "legacy": false
+        }
+      ]
+    },
+    {
+      "slug": "bodhi-linux",
+      "releases": [
+        {
+          "trackCode": "desktop",
+          "trackLabel": "Bodhi Linux",
+          "versionKey": "7.0.0",
+          "versionRaw": "7.0.0",
+          "series": "7.0",
+          "buildKey": "none",
+          "channel": "stable",
+          "supportKind": "unknown",
+          "releasedOn": null,
+          "supportedUntil": null,
+          "codename": null,
+          "sortKey": [
+            7,
+            0,
+            0
+          ],
+          "artifacts": [
+            {
+              "variant": "Moksha Standard",
+              "arch": "x86_64",
+              "archRaw": "x86_64",
+              "device": "generic",
+              "medium": "desktop_iso",
+              "filename": "bodhi-7.0.0-64.iso",
+              "format": "iso",
+              "sizeBytes": null,
+              "digests": [
+                {
+                  "algorithm": "sha256",
+                  "digest": "0ddfc1d917b496fade58f141ef1b07ab798b41cc2d23c8e1b5ad9b288f27c538",
+                  "scope": "download",
+                  "signatureStatus": "unknown",
+                  "sourceUrl": "https://downloads.sourceforge.net/project/bodhilinux/7.0.0/bodhi-7.0.0-64.iso.sha256"
+                }
+              ],
+              "auxLinks": {
+                "checksumUrl": "https://downloads.sourceforge.net/project/bodhilinux/7.0.0/bodhi-7.0.0-64.iso.sha256",
+                "signatureUrl": null,
+                "torrentUrl": null
+              },
+              "locations": [
+                {
+                  "url": "https://downloads.sourceforge.net/project/bodhilinux/7.0.0/bodhi-7.0.0-64.iso",
+                  "mirrorCode": "official",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.290Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "d515ff922ac23ace3277593d36b835ab"
+                }
+              ],
+              "requiredPathSegments": [],
+              "id": "9168990ccfd68dc65461b8005f6ae739",
+              "legacy": false
+            }
+          ],
+          "entrypoints": [
+            {
+              "kind": "release_page",
+              "url": "https://www.bodhilinux.com/download/"
+            }
+          ],
+          "evidence": {
+            "sourceUrl": "https://www.bodhilinux.com/download/",
+            "fetchedAt": "2026-12-30T14:08:05.290Z",
+            "locator": "official_release"
+          },
+          "id": "bodhi-linux/desktop@7.0.0#none",
+          "legacy": false
+        }
+      ]
+    },
+    {
+      "slug": "peppermint-os",
+      "releases": [
+        {
+          "trackCode": "desktop",
+          "trackLabel": "Peppermint OS",
+          "versionKey": "2026-12-06",
+          "versionRaw": "2026-12-06",
+          "series": "2026-12-06",
+          "buildKey": "d8155685fc7634c4",
+          "channel": "stable",
+          "supportKind": "unknown",
+          "releasedOn": null,
+          "supportedUntil": null,
+          "codename": null,
+          "sortKey": [
+            2026,
+            12,
+            6
+          ],
+          "artifacts": [
+            {
+              "variant": "Debian Xfce",
+              "arch": "x86_64",
+              "archRaw": "x86_64",
+              "device": "generic",
+              "medium": "desktop_iso",
+              "filename": "peppermint_debian-amd64.iso",
+              "format": "iso",
+              "sizeBytes": null,
+              "digests": [
+                {
+                  "algorithm": "sha256",
+                  "digest": "d8155685fc7634c4df5e4d47af82f0928e01e6595cd3326ec228bdabb1dd5bbc",
+                  "scope": "download",
+                  "signatureStatus": "unknown",
+                  "sourceUrl": "https://sourceforge.net/projects/peppermintos/files/isos/XFCE/"
+                }
+              ],
+              "auxLinks": {
+                "checksumUrl": "https://sourceforge.net/projects/peppermintos/files/isos/XFCE/",
+                "signatureUrl": null,
+                "torrentUrl": null
+              },
+              "locations": [
+                {
+                  "url": "https://downloads.sourceforge.net/project/peppermintos/isos/XFCE/peppermint_debian-amd64.iso",
+                  "mirrorCode": "official",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.290Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "24938526a5d757305013293e3c720970"
+                }
+              ],
+              "requiredPathSegments": [],
+              "id": "f24af75b84c96ba209b47fadc7266a14",
+              "legacy": false
+            }
+          ],
+          "entrypoints": [
+            {
+              "kind": "release_page",
+              "url": "https://peppermintos.com/download-and-install/"
+            }
+          ],
+          "evidence": {
+            "sourceUrl": "https://sourceforge.net/projects/peppermintos/files/isos/XFCE/",
+            "fetchedAt": "2026-12-30T14:08:05.290Z",
+            "locator": "official_release"
+          },
+          "id": "peppermint-os/desktop@2026-12-06#d8155685fc7634c4",
+          "legacy": false
+        }
+      ]
+    },
+    {
+      "slug": "nobara",
+      "releases": [
+        {
+          "trackCode": "desktop",
+          "trackLabel": "Nobara Linux",
+          "versionKey": "44-2026-12-11",
+          "versionRaw": "44-2026-12-11",
+          "series": "44-2026-12-11",
+          "buildKey": "none",
+          "channel": "stable",
+          "supportKind": "unknown",
+          "releasedOn": null,
+          "supportedUntil": null,
+          "codename": null,
+          "sortKey": [
+            44,
+            2026,
+            12,
+            11
+          ],
+          "artifacts": [
+            {
+              "variant": "Desktop",
+              "arch": "x86_64",
+              "archRaw": "x86_64",
+              "device": "generic",
+              "medium": "desktop_iso",
+              "filename": "Nobara-44-Desktop-2026-12-11.iso",
+              "format": "iso",
+              "sizeBytes": null,
+              "digests": [
+                {
+                  "algorithm": "sha256",
+                  "digest": "a52d86db184c71b3ad8e407ee26019b12af4866f00691668213ad8c13d7542af",
+                  "scope": "download",
+                  "signatureStatus": "unknown",
+                  "sourceUrl": "https://nobaraproject.org/download.html"
+                }
+              ],
+              "auxLinks": {
+                "checksumUrl": "https://nobaraproject.org/download.html",
+                "signatureUrl": null,
+                "torrentUrl": null
+              },
+              "locations": [
+                {
+                  "url": "https://nobara-images.nobaraproject.org/Nobara-44-Desktop-2026-12-11.iso",
+                  "mirrorCode": "official",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.290Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "f74666c27d7d9322575420c69127570e"
+                }
+              ],
+              "requiredPathSegments": [],
+              "id": "8abeb3d3e38cc04659d2f1c5d09b2ca6",
+              "legacy": false
+            }
+          ],
+          "entrypoints": [
+            {
+              "kind": "release_page",
+              "url": "https://nobaraproject.org/"
+            }
+          ],
+          "evidence": {
+            "sourceUrl": "https://nobaraproject.org/download.html",
+            "fetchedAt": "2026-12-30T14:08:05.290Z",
+            "locator": "official_release"
+          },
+          "id": "nobara/desktop@44-2026-12-11#none",
+          "legacy": false
+        }
+      ]
+    },
+    {
+      "slug": "pikaos",
+      "releases": [
+        {
+          "trackCode": "desktop",
+          "trackLabel": "PikaOS",
+          "versionKey": "4.0-2026-12-29",
+          "versionRaw": "4.0-2026-12-29",
+          "series": "4.0-2026-12-29",
+          "buildKey": "PikaOS-Nest-Full-4.0-amd64-v3-26.12.29-66",
+          "channel": "stable",
+          "supportKind": "unknown",
+          "releasedOn": null,
+          "supportedUntil": null,
+          "codename": null,
+          "sortKey": [
+            4,
+            0,
+            2026,
+            12,
+            29
+          ],
+          "artifacts": [
+            {
+              "variant": "Nest Full · x86-64-v3",
+              "arch": "x86_64",
+              "archRaw": "x86_64",
+              "device": "generic",
+              "medium": "desktop_iso",
+              "filename": "PikaOS-Nest-Full-4.0-amd64-v3-26.12.29-66.iso",
+              "format": "iso",
+              "sizeBytes": 6508058624,
+              "digests": [],
+              "auxLinks": {
+                "checksumUrl": "https://iso.pika-os.com/PikaOS-Nest-Full-4.0-amd64-v3-26.12.29-66.sha256",
+                "signatureUrl": null,
+                "torrentUrl": null
+              },
+              "locations": [
+                {
+                  "url": "https://iso.pika-os.com/PikaOS-Nest-Full-4.0-amd64-v3-26.12.29-66.iso?v=6508058624",
+                  "mirrorCode": "official",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.290Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "c8000d95ccdb570ea68bc0aee56bea80"
+                }
+              ],
+              "requiredPathSegments": [],
+              "id": "65fe8ab660f0f98178cf9bbf6f59da96",
+              "legacy": false
+            }
+          ],
+          "entrypoints": [
+            {
+              "kind": "release_page",
+              "url": "https://pika-os.com/"
+            }
+          ],
+          "evidence": {
+            "sourceUrl": "https://git.pika-os.com/api/v1/repos/website/site/contents/src/lib/content/isos.ts",
+            "fetchedAt": "2026-12-30T14:08:05.290Z",
+            "locator": "official_release"
+          },
+          "id": "pikaos/desktop@4.0-2026-12-29#PikaOS-Nest-Full-4.0-amd64-v3-26.12.29-66",
+          "legacy": false
+        }
+      ]
+    },
+    {
+      "slug": "aurora",
+      "releases": [
+        {
+          "trackCode": "desktop",
+          "trackLabel": "Aurora",
+          "versionKey": "stable-20261229.1",
+          "versionRaw": "stable-20261229.1",
+          "series": "stable-20261229.1",
+          "buildKey": "8472a96f1765e57a",
+          "channel": "stable",
+          "supportKind": "unknown",
+          "releasedOn": null,
+          "supportedUntil": null,
+          "codename": null,
+          "sortKey": [
+            "stable",
+            20261229,
+            1
+          ],
+          "artifacts": [
+            {
+              "variant": "KDE Plasma",
+              "arch": "x86_64",
+              "archRaw": "x86_64",
+              "device": "generic",
+              "medium": "desktop_iso",
+              "filename": "aurora-stable-x86_64.iso",
+              "format": "iso",
+              "sizeBytes": null,
+              "digests": [
+                {
+                  "algorithm": "sha256",
+                  "digest": "8472a96f1765e57ace3221c7ae70a72cbbbb8db19e8963a28f7e62747d2d7055",
+                  "scope": "download",
+                  "signatureStatus": "unknown",
+                  "sourceUrl": "https://dl.getaurora.dev/aurora-stable-x86_64.iso-CHECKSUM"
+                }
+              ],
+              "auxLinks": {
+                "checksumUrl": "https://dl.getaurora.dev/aurora-stable-x86_64.iso-CHECKSUM",
+                "signatureUrl": null,
+                "torrentUrl": null
+              },
+              "locations": [
+                {
+                  "url": "https://dl.getaurora.dev/aurora-stable-x86_64.iso",
+                  "mirrorCode": "official",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.290Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "db4bd1ad1f42b17cb7ce59f478d03db3"
+                }
+              ],
+              "requiredPathSegments": [],
+              "id": "30247706a437bc27fc47bdaa4834409f",
+              "legacy": false
+            }
+          ],
+          "entrypoints": [
+            {
+              "kind": "release_page",
+              "url": "https://getaurora.dev/"
+            }
+          ],
+          "evidence": {
+            "sourceUrl": "https://api.github.com/repos/ublue-os/aurora/releases/latest",
+            "fetchedAt": "2026-12-30T14:08:05.290Z",
+            "locator": "official_release"
+          },
+          "id": "aurora/desktop@stable-20261229.1#8472a96f1765e57a",
+          "legacy": false
+        }
+      ]
+    },
+    {
+      "slug": "fydeos",
+      "releases": [
+        {
+          "trackCode": "desktop",
+          "trackLabel": "FydeOS",
+          "versionKey": "23.2",
+          "versionRaw": "23.2",
+          "series": "23.2",
+          "buildKey": "none",
+          "channel": "stable",
+          "supportKind": "unknown",
+          "releasedOn": null,
+          "supportedUntil": null,
+          "codename": null,
+          "sortKey": [
+            23,
+            2
+          ],
+          "artifacts": [
+            {
+              "variant": "Modern Intel · Iris",
+              "arch": "x86_64",
+              "archRaw": "x86_64",
+              "device": "intel-iris",
+              "medium": "compressed_img",
+              "filename": "FydeOS_for_PC_iris_v23.2-com.bin.zip",
+              "format": "zip",
+              "sizeBytes": null,
+              "digests": [
+                {
+                  "algorithm": "sha256",
+                  "digest": "8875fc53ba4ab88cfb97daab4c088b9f7094ae6939cf46f659f710f9b2376e80",
+                  "scope": "download",
+                  "signatureStatus": "unknown",
+                  "sourceUrl": "https://fydeos.com/download/pc/intel-iris/"
+                }
+              ],
+              "auxLinks": {
+                "checksumUrl": "https://fydeos.com/download/pc/intel-iris/",
+                "signatureUrl": null,
+                "torrentUrl": null
+              },
+              "locations": [
+                {
+                  "url": "https://download.fydeos.io/v23.2/FydeOS_for_PC_iris_v23.2-com.bin.zip",
+                  "mirrorCode": "official",
+                  "linkKind": "compressed_archive",
+                  "listedAt": "2026-12-30T14:08:05.290Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "886088d6327a889df7bf57ed02730978"
+                }
+              ],
+              "requiredPathSegments": [],
+              "id": "b7108e2cc9c1457eeb70818d2d2dfbde",
+              "legacy": false
+            }
+          ],
+          "entrypoints": [
+            {
+              "kind": "release_page",
+              "url": "https://fydeos.com/download/"
+            }
+          ],
+          "evidence": {
+            "sourceUrl": "https://fydeos.com/download/pc/intel-iris/",
+            "fetchedAt": "2026-12-30T14:08:05.290Z",
+            "locator": "official_release"
+          },
+          "id": "fydeos/desktop@23.2#none",
+          "legacy": false
+        }
+      ]
+    },
+    {
+      "slug": "porteus",
+      "releases": [
+        {
+          "trackCode": "desktop",
+          "trackLabel": "Porteus",
+          "versionKey": "5.01",
+          "versionRaw": "5.01",
+          "series": "5.01",
+          "buildKey": "none",
+          "channel": "stable",
+          "supportKind": "unknown",
+          "releasedOn": null,
+          "supportedUntil": null,
+          "codename": null,
+          "sortKey": [
+            5,
+            1
+          ],
+          "artifacts": [
+            {
+              "variant": "CINNAMON",
+              "arch": "x86_64",
+              "archRaw": "x86_64",
+              "device": "generic",
+              "medium": "desktop_iso",
+              "filename": "Porteus-CINNAMON-v5.01-x86_64.iso",
+              "format": "iso",
+              "sizeBytes": null,
+              "digests": [
+                {
+                  "algorithm": "sha256",
+                  "digest": "585bee9c1724f1aba52c4ca1fe85fcb79b423e53a32991de900e31f01c16afc3",
+                  "scope": "download",
+                  "signatureStatus": "unknown",
+                  "sourceUrl": "https://mirrors.dotsrc.org/porteus/x86_64/current/sha256sums.txt"
+                }
+              ],
+              "auxLinks": {
+                "checksumUrl": "https://mirrors.dotsrc.org/porteus/x86_64/current/sha256sums.txt",
+                "signatureUrl": null,
+                "torrentUrl": null
+              },
+              "locations": [
+                {
+                  "url": "https://mirrors.dotsrc.org/porteus/x86_64/current/Porteus-CINNAMON-v5.01-x86_64.iso",
+                  "mirrorCode": "official",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.290Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "14a1fa36889d34457ad7c5b68fc4ea24"
+                }
+              ],
+              "requiredPathSegments": [],
+              "id": "c4bc00d65c511af301bf29d15905bd40",
+              "legacy": false
+            },
+            {
+              "variant": "GNOME",
+              "arch": "x86_64",
+              "archRaw": "x86_64",
+              "device": "generic",
+              "medium": "desktop_iso",
+              "filename": "Porteus-GNOME-v5.01-x86_64.iso",
+              "format": "iso",
+              "sizeBytes": null,
+              "digests": [
+                {
+                  "algorithm": "sha256",
+                  "digest": "cf11b499e354fe139082ebb7338f0691b0fbdd8f51076b88b667a33431fd649e",
+                  "scope": "download",
+                  "signatureStatus": "unknown",
+                  "sourceUrl": "https://mirrors.dotsrc.org/porteus/x86_64/current/sha256sums.txt"
+                }
+              ],
+              "auxLinks": {
+                "checksumUrl": "https://mirrors.dotsrc.org/porteus/x86_64/current/sha256sums.txt",
+                "signatureUrl": null,
+                "torrentUrl": null
+              },
+              "locations": [
+                {
+                  "url": "https://mirrors.dotsrc.org/porteus/x86_64/current/Porteus-GNOME-v5.01-x86_64.iso",
+                  "mirrorCode": "official",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.290Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "4bf56f0245594c6f6741f08b27695817"
+                }
+              ],
+              "requiredPathSegments": [],
+              "id": "f0a156b980a09c1878a8318062723a51",
+              "legacy": false
+            },
+            {
+              "variant": "KDE",
+              "arch": "x86_64",
+              "archRaw": "x86_64",
+              "device": "generic",
+              "medium": "desktop_iso",
+              "filename": "Porteus-KDE-v5.01-x86_64.iso",
+              "format": "iso",
+              "sizeBytes": null,
+              "digests": [
+                {
+                  "algorithm": "sha256",
+                  "digest": "bc9eb2a7c1d865d8f7c6edf8ab069a830a3ce1782e08dcfd7823dfed471c5610",
+                  "scope": "download",
+                  "signatureStatus": "unknown",
+                  "sourceUrl": "https://mirrors.dotsrc.org/porteus/x86_64/current/sha256sums.txt"
+                }
+              ],
+              "auxLinks": {
+                "checksumUrl": "https://mirrors.dotsrc.org/porteus/x86_64/current/sha256sums.txt",
+                "signatureUrl": null,
+                "torrentUrl": null
+              },
+              "locations": [
+                {
+                  "url": "https://mirrors.dotsrc.org/porteus/x86_64/current/Porteus-KDE-v5.01-x86_64.iso",
+                  "mirrorCode": "official",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.290Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "d7bd245a986d7b57bc1c853a0c6911bd"
+                }
+              ],
+              "requiredPathSegments": [],
+              "id": "4b5e4ced44492728df7ee312a6c44a44",
+              "legacy": false
+            },
+            {
+              "variant": "LXDE",
+              "arch": "x86_64",
+              "archRaw": "x86_64",
+              "device": "generic",
+              "medium": "desktop_iso",
+              "filename": "Porteus-LXDE-v5.01-x86_64.iso",
+              "format": "iso",
+              "sizeBytes": null,
+              "digests": [
+                {
+                  "algorithm": "sha256",
+                  "digest": "1f26185ac86d0f4f58fd9fa517aa6d0473c6d4eadbdc9967fd09cc411fbd02d6",
+                  "scope": "download",
+                  "signatureStatus": "unknown",
+                  "sourceUrl": "https://mirrors.dotsrc.org/porteus/x86_64/current/sha256sums.txt"
+                }
+              ],
+              "auxLinks": {
+                "checksumUrl": "https://mirrors.dotsrc.org/porteus/x86_64/current/sha256sums.txt",
+                "signatureUrl": null,
+                "torrentUrl": null
+              },
+              "locations": [
+                {
+                  "url": "https://mirrors.dotsrc.org/porteus/x86_64/current/Porteus-LXDE-v5.01-x86_64.iso",
+                  "mirrorCode": "official",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.290Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "5fb41b3476fd77c9f3e83e846f34df54"
+                }
+              ],
+              "requiredPathSegments": [],
+              "id": "9696ec0bec011457a568e7ca5db6c918",
+              "legacy": false
+            },
+            {
+              "variant": "LXQT",
+              "arch": "x86_64",
+              "archRaw": "x86_64",
+              "device": "generic",
+              "medium": "desktop_iso",
+              "filename": "Porteus-LXQT-v5.01-x86_64.iso",
+              "format": "iso",
+              "sizeBytes": null,
+              "digests": [
+                {
+                  "algorithm": "sha256",
+                  "digest": "724ca5ae920d48a1fd3294ff3ee7fdcebd6a382f299b410b3e4363eaf5ef4eea",
+                  "scope": "download",
+                  "signatureStatus": "unknown",
+                  "sourceUrl": "https://mirrors.dotsrc.org/porteus/x86_64/current/sha256sums.txt"
+                }
+              ],
+              "auxLinks": {
+                "checksumUrl": "https://mirrors.dotsrc.org/porteus/x86_64/current/sha256sums.txt",
+                "signatureUrl": null,
+                "torrentUrl": null
+              },
+              "locations": [
+                {
+                  "url": "https://mirrors.dotsrc.org/porteus/x86_64/current/Porteus-LXQT-v5.01-x86_64.iso",
+                  "mirrorCode": "official",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.290Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "8f83a6821e20728125ffe6e0ca45020e"
+                }
+              ],
+              "requiredPathSegments": [],
+              "id": "c3d2e4738ceae94d6f7770ba78ba9617",
+              "legacy": false
+            },
+            {
+              "variant": "MATE",
+              "arch": "x86_64",
+              "archRaw": "x86_64",
+              "device": "generic",
+              "medium": "desktop_iso",
+              "filename": "Porteus-MATE-v5.01-x86_64.iso",
+              "format": "iso",
+              "sizeBytes": null,
+              "digests": [
+                {
+                  "algorithm": "sha256",
+                  "digest": "725bec3a40c9d58cea9914a7352298e6583f3a236716b5fe2ffaacdfaf2fb951",
+                  "scope": "download",
+                  "signatureStatus": "unknown",
+                  "sourceUrl": "https://mirrors.dotsrc.org/porteus/x86_64/current/sha256sums.txt"
+                }
+              ],
+              "auxLinks": {
+                "checksumUrl": "https://mirrors.dotsrc.org/porteus/x86_64/current/sha256sums.txt",
+                "signatureUrl": null,
+                "torrentUrl": null
+              },
+              "locations": [
+                {
+                  "url": "https://mirrors.dotsrc.org/porteus/x86_64/current/Porteus-MATE-v5.01-x86_64.iso",
+                  "mirrorCode": "official",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.290Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "0637ae1d03c6eb3bea598f92aadc1337"
+                }
+              ],
+              "requiredPathSegments": [],
+              "id": "6a86437b664f426e35b378d744183974",
+              "legacy": false
+            },
+            {
+              "variant": "OPENBOX",
+              "arch": "x86_64",
+              "archRaw": "x86_64",
+              "device": "generic",
+              "medium": "desktop_iso",
+              "filename": "Porteus-OPENBOX-v5.01-x86_64.iso",
+              "format": "iso",
+              "sizeBytes": null,
+              "digests": [
+                {
+                  "algorithm": "sha256",
+                  "digest": "625f8e14c208cdc9a01816630141239b94586db883294fc9ef3715bcd677662f",
+                  "scope": "download",
+                  "signatureStatus": "unknown",
+                  "sourceUrl": "https://mirrors.dotsrc.org/porteus/x86_64/current/sha256sums.txt"
+                }
+              ],
+              "auxLinks": {
+                "checksumUrl": "https://mirrors.dotsrc.org/porteus/x86_64/current/sha256sums.txt",
+                "signatureUrl": null,
+                "torrentUrl": null
+              },
+              "locations": [
+                {
+                  "url": "https://mirrors.dotsrc.org/porteus/x86_64/current/Porteus-OPENBOX-v5.01-x86_64.iso",
+                  "mirrorCode": "official",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.290Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "e48785a547a481db8edaeba9cd1d67a9"
+                }
+              ],
+              "requiredPathSegments": [],
+              "id": "51f85485f40cd36ad922225336a05037",
+              "legacy": false
+            },
+            {
+              "variant": "XFCE",
+              "arch": "x86_64",
+              "archRaw": "x86_64",
+              "device": "generic",
+              "medium": "desktop_iso",
+              "filename": "Porteus-XFCE-v5.01-x86_64.iso",
+              "format": "iso",
+              "sizeBytes": null,
+              "digests": [
+                {
+                  "algorithm": "sha256",
+                  "digest": "e38384ce9bb1d9a679796cbe7c497b2f0503915252936abb965e6a0c56fd51d2",
+                  "scope": "download",
+                  "signatureStatus": "unknown",
+                  "sourceUrl": "https://mirrors.dotsrc.org/porteus/x86_64/current/sha256sums.txt"
+                }
+              ],
+              "auxLinks": {
+                "checksumUrl": "https://mirrors.dotsrc.org/porteus/x86_64/current/sha256sums.txt",
+                "signatureUrl": null,
+                "torrentUrl": null
+              },
+              "locations": [
+                {
+                  "url": "https://mirrors.dotsrc.org/porteus/x86_64/current/Porteus-XFCE-v5.01-x86_64.iso",
+                  "mirrorCode": "official",
+                  "linkKind": "direct_file",
+                  "listedAt": "2026-12-30T14:08:05.290Z",
+                  "probeStatus": "unknown",
+                  "matchVerdict": "exact",
+                  "bindingId": "b030bcae0987e617a044b3b365c5a070"
+                }
+              ],
+              "requiredPathSegments": [],
+              "id": "c2acae17bea5fd39cfc95db1d822240c",
+              "legacy": false
+            }
+          ],
+          "entrypoints": [
+            {
+              "kind": "release_page",
+              "url": "https://www.porteus.org/downloads"
+            }
+          ],
+          "evidence": {
+            "sourceUrl": "https://mirrors.dotsrc.org/porteus/x86_64/current/sha256sums.txt",
+            "fetchedAt": "2026-12-30T14:08:05.290Z",
+            "locator": "official_release"
+          },
+          "id": "porteus/desktop@5.01#none",
+          "legacy": false
+        }
+      ]
+    }
+  ]
+}

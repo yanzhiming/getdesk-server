@@ -17,6 +17,7 @@
     "seed:makers": "node scripts/seed-makers.js",
     "publish:makers": "node scripts/publish-makers.js",
     "import:legacy": "node scripts/import-legacy.js",
+    "update:desktops": "node scripts/update-desktops.js",
     "pipeline:offline": "node src/pipeline/run.js --fixtures tests/fixtures/official-32.json --out data/pipeline-out",
     "update": "node src/pipeline/run.js --fixtures tests/fixtures/official-32.json --out data/pipeline-out",
     "update:legacy": "node updater/update-versions.js"

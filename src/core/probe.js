@@ -19,7 +19,9 @@ export function parseContentRangeTotal(header) {
   return Number.isSafeInteger(total) && total > 0 ? total : null;
 }
 
-/** Classify a probe response without making network assumptions (pure function for easy testing). */
+/** Classify a bounded response without performing network I/O.
+ * @param {{status:number, headers?:Record<string,string>, firstBytes?:Uint8Array|null, expectedSizeBytes?:number|null, finalUrl?:string|null}} options
+ */
 export function classifyProbeResponse({ status, headers = {}, firstBytes = null, expectedSizeBytes = null, finalUrl = null }) {
   const ct = String(headers['content-type'] ?? headers['Content-Type'] ?? '').toLowerCase();
   const contentRange = headers['content-range'] ?? headers['Content-Range'] ?? null;

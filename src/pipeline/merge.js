@@ -89,6 +89,8 @@ export function mergeDistroResults(prevState = {}, incomingResults = []) {
 
   for (const result of incomingResults) {
     const slug = result.slug;
+    // A failed first discovery must not publish an empty directory entry.
+    if (!next[slug] && !result.tracks?.some(t=>t.releases?.length || t.status === 'withdrawn')) continue;
     if (!next[slug]) next[slug] = { slug, tracks: {} };
     const prevTracks = next[slug].tracks;
 

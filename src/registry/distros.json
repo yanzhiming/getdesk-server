@@ -917,5 +917,313 @@
       "versionSpecs": []
     },
     "enabled": true
+  },
+  {
+    "slug": "linux-lite",
+    "name": "Linux Lite",
+    "homepage": "https://www.linuxliteos.com/download.php",
+    "description": "沿用 Windows 用户熟悉的菜单和任务栏，内置软件安装与系统维护工具，适合把旧笔记本改作日常办公机。",
+    "releaseModel": "以官方发布为准",
+    "rolling": false,
+    "tags": [
+      "desktop",
+      "beginner",
+      "stable",
+      "lightweight"
+    ],
+    "logo": "/logos/linux-lite.jpg",
+    "editorial": {
+      "specs": {
+        "desktop": "Xfce",
+        "base": "Ubuntu LTS"
+      },
+      "versionSpecs": []
+    },
+    "enabled": true
+  },
+  {
+    "slug": "antix",
+    "name": "antiX",
+    "homepage": "https://antixlinux.com/download/",
+    "description": "为内存有限的电脑提供轻量窗口管理器，可从 U 盘运行并保存改动。下载时先区分 32 位与 64 位，再选择预装软件的多少。",
+    "releaseModel": "以官方发布为准",
+    "rolling": false,
+    "tags": [
+      "desktop",
+      "lightweight",
+      "portable"
+    ],
+    "logo": "/logos/antix.png",
+    "editorial": {
+      "specs": {
+        "desktop": "IceWM / Fluxbox",
+        "base": "Debian"
+      },
+      "versionSpecs": []
+    },
+    "enabled": true
+  },
+  {
+    "slug": "q4os",
+    "name": "Q4OS",
+    "homepage": "https://q4os.org/downloads1.html",
+    "description": "喜欢传统 Windows 布局可选轻巧的 Trinity，想细调窗口、面板和快捷键可选 Plasma。两种桌面都有可先试用的 Live 镜像。",
+    "releaseModel": "以官方发布为准",
+    "rolling": false,
+    "tags": [
+      "desktop",
+      "beginner",
+      "lightweight",
+      "stable"
+    ],
+    "logo": "/logos/q4os.png",
+    "editorial": {
+      "specs": {
+        "desktop": "Trinity / KDE Plasma",
+        "base": "Debian"
+      },
+      "versionSpecs": []
+    },
+    "enabled": true
+  },
+  {
+    "slug": "bluefin",
+    "name": "Bluefin",
+    "homepage": "https://docs.projectbluefin.io/downloads/",
+    "description": "以 GNOME 为日常工作桌面，系统按镜像更新，桌面应用和开发容器分开管理。适合希望减少主机环境改动的开发者。",
+    "releaseModel": "以官方发布为准",
+    "rolling": false,
+    "tags": [
+      "desktop",
+      "immutable",
+      "developer"
+    ],
+    "logo": "/logos/bluefin.svg",
+    "editorial": {
+      "specs": {
+        "desktop": "GNOME",
+        "base": "Fedora Atomic"
+      },
+      "versionSpecs": []
+    },
+    "enabled": true
+  },
+  {
+    "slug": "raspberry-pi-os",
+    "name": "Raspberry Pi OS",
+    "homepage": "https://www.raspberrypi.com/software/operating-systems/",
+    "description": "树莓派官方系统，适合单板电脑上的编程、学习和日常浏览。按板型选择带桌面的系统镜像，Lite 版不含图形桌面。",
+    "releaseModel": "以官方发布为准",
+    "rolling": false,
+    "tags": [
+      "desktop",
+      "beginner",
+      "developer"
+    ],
+    "logo": "/logos/raspberry-pi-os.png",
+    "editorial": {
+      "specs": {
+        "desktop": "Raspberry Pi Desktop",
+        "base": "Debian"
+      },
+      "versionSpecs": []
+    },
+    "enabled": true
+  },
+  {
+    "slug": "gentoo",
+    "name": "Gentoo LiveGUI",
+    "homepage": "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/",
+    "description": "LiveGUI 提供可直接启动的图形环境，方便查阅安装手册、分区和维护磁盘。安装完整 Gentoo 仍需自行配置系统与软件包。",
+    "releaseModel": "滚动更新",
+    "rolling": true,
+    "tags": [
+      "desktop",
+      "advanced",
+      "rolling"
+    ],
+    "logo": "/logos/gentoo.png",
+    "editorial": {
+      "specs": {
+        "desktop": "KDE Plasma",
+        "base": "Gentoo"
+      },
+      "versionSpecs": []
+    },
+    "enabled": true
+  },
+  {
+    "slug": "puppy-linux",
+    "name": "Puppy Linux",
+    "homepage": "https://puppylinux-woof-ce.github.io/",
+    "description": "面向单人使用的轻量系统，可从移动介质启动，把个人设置存入保存文件。不同分支的软件来源各异，选包前先确认分支。",
+    "releaseModel": "以官方发布为准",
+    "rolling": false,
+    "tags": [
+      "desktop",
+      "portable",
+      "lightweight"
+    ],
+    "logo": "/logos/puppy-linux.png",
+    "editorial": {
+      "specs": {
+        "desktop": "JWM",
+        "base": "Puppy Linux"
+      },
+      "versionSpecs": []
+    },
+    "enabled": true
+  },
+  {
+    "slug": "bodhi-linux",
+    "name": "Bodhi Linux",
+    "homepage": "https://www.bodhilinux.com/download/",
+    "description": "Moksha 桌面保留丰富的主题和面板设置，基础版仅提供少量应用。喜欢自行配软件可选标准版，希望开箱办公可选 AppPack。",
+    "releaseModel": "以官方发布为准",
+    "rolling": false,
+    "tags": [
+      "desktop",
+      "lightweight"
+    ],
+    "logo": "/logos/bodhi-linux.png",
+    "editorial": {
+      "specs": {
+        "desktop": "Moksha",
+        "base": "Ubuntu"
+      },
+      "versionSpecs": []
+    },
+    "enabled": true
+  },
+  {
+    "slug": "peppermint-os",
+    "name": "Peppermint OS",
+    "homepage": "https://peppermintos.com/download-and-install/",
+    "description": "从精简的 Xfce 桌面开始，浏览器和办公工具可按需添加。提供 Debian 与 Devuan 分支，方便按系统服务管理方式选择。",
+    "releaseModel": "以官方发布为准",
+    "rolling": false,
+    "tags": [
+      "desktop",
+      "lightweight"
+    ],
+    "logo": "/logos/peppermint-os.png",
+    "editorial": {
+      "specs": {
+        "desktop": "Xfce",
+        "base": "Debian / Devuan"
+      },
+      "versionSpecs": []
+    },
+    "enabled": true
+  },
+  {
+    "slug": "nobara",
+    "name": "Nobara Linux",
+    "homepage": "https://nobaraproject.org/",
+    "description": "面向游戏、直播和视频制作，整合常用驱动与多媒体组件。选镜像时先确认显卡型号，再挑选桌面布局。",
+    "releaseModel": "以官方发布为准",
+    "rolling": false,
+    "tags": [
+      "desktop",
+      "gaming",
+      "performance"
+    ],
+    "logo": "/logos/nobara.png",
+    "editorial": {
+      "specs": {
+        "desktop": "KDE Plasma / GNOME",
+        "base": "Fedora"
+      },
+      "versionSpecs": []
+    },
+    "enabled": true
+  },
+  {
+    "slug": "pikaos",
+    "name": "PikaOS",
+    "homepage": "https://pika-os.com/",
+    "description": "围绕桌面游戏调整内核和图形驱动，提供游戏工具安装入口。适合想在 Debian 软件生态中玩游戏的用户。",
+    "releaseModel": "以官方发布为准",
+    "rolling": false,
+    "tags": [
+      "desktop",
+      "gaming",
+      "performance"
+    ],
+    "logo": "/logos/pikaos.svg",
+    "editorial": {
+      "specs": {
+        "desktop": "Zoolander / Otter Shell",
+        "base": "Debian"
+      },
+      "versionSpecs": []
+    },
+    "enabled": true
+  },
+  {
+    "slug": "aurora",
+    "name": "Aurora",
+    "homepage": "https://getaurora.dev/",
+    "description": "将 KDE Plasma 的桌面定制能力与整套系统镜像更新结合。应用可通过 Flatpak 安装，开发依赖可放入独立容器。",
+    "releaseModel": "以官方发布为准",
+    "rolling": false,
+    "tags": [
+      "desktop",
+      "immutable",
+      "developer"
+    ],
+    "logo": "/logos/aurora.svg",
+    "editorial": {
+      "specs": {
+        "desktop": "KDE Plasma",
+        "base": "Fedora Atomic"
+      },
+      "versionSpecs": []
+    },
+    "enabled": true
+  },
+  {
+    "slug": "fydeos",
+    "name": "FydeOS",
+    "homepage": "https://fydeos.com/download/",
+    "description": "以浏览器和网页应用为中心，部分设备支持 Android 与 Linux 应用。PC、虚拟机和开发板镜像分别提供，安装前请核对硬件与授权条款。",
+    "releaseModel": "以官方发布为准",
+    "rolling": false,
+    "tags": [
+      "desktop",
+      "beginner",
+      "china"
+    ],
+    "logo": "/logos/fydeos.png",
+    "editorial": {
+      "specs": {
+        "desktop": "ChromiumOS",
+        "base": "ChromiumOS"
+      },
+      "versionSpecs": []
+    },
+    "enabled": true
+  },
+  {
+    "slug": "porteus",
+    "name": "Porteus",
+    "homepage": "https://www.porteus.org/downloads",
+    "description": "适合随 U 盘携带的模块化桌面，可按需加载软件模块。外出使用时可选择保留个人设置，或在重启后恢复干净环境。",
+    "releaseModel": "以官方发布为准",
+    "rolling": false,
+    "tags": [
+      "desktop",
+      "lightweight",
+      "portable"
+    ],
+    "logo": "/logos/porteus.png",
+    "editorial": {
+      "specs": {
+        "desktop": "Xfce / LXQt / KDE Plasma",
+        "base": "Slackware"
+      },
+      "versionSpecs": []
+    },
+    "enabled": true
   }
 ]
